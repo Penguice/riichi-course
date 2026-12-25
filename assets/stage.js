@@ -222,7 +222,7 @@
     ["0005-calling", "Mở tay", "Khi nào pon, chii, khi nào để trôi qua", "777z"], ["0006-hand-value", "Tăng giá trị tay", "Xếp han, đọc bảng điểm", "340p"],
     ["0007-yaku-map", "Bản đồ yaku", "Nhận diện yaku, chọn hướng tay", "567z"], ["0008-defense-2", "Phòng thủ 2", "Kabe, đánh vòng, đọc tay mở", "333s"],
     ["0009-reading-discards", "Đọc sông bài", "Đoán tay đối thủ từ lá họ bỏ", "8m3s6m"], ["0010-hand-direction", "Chọn hướng tay", "Tay thường, chiitoitsu, toitoi, honitsu", "11m99p"],
-    ["0011-bad-hands", "Tay xấu", "Chạy, đắt hay thủ", "1m5p4z"], ["0012-placement", "Chiến lược thứ hạng", "Điểm rank, ván cuối, sudden death", "1234z"],
+    ["0011-bad-hands", "Tay xấu", "Chạy, đắt hay thủ", "1m5p4z"], ["0012-placement", "Chiến lược thứ hạng", "Uma, ván cuối, sudden death", "1234z"],
     ["0013-advanced-efficiency", "Hiệu quả nâng cao", "1-shanten nào ra chờ tốt", "667s"], ["0014-self-review", "Tự phân tích", "Máy phân tích, sổ lỗi, kiểm tra tổng hợp", "0m0p0s"]
   ];
   var getProg = function () { try { return JSON.parse(localStorage.getItem("mj-progress") || "{}"); } catch (e) { return {}; } };
@@ -230,7 +230,7 @@
   function chrome() {
     var cur = (location.pathname.match(/(\d{4}-[^/.]*)/) || [])[1], prog = getProg();
     var bar = h("div", "topbar"), in_ = h("div"); bar.appendChild(in_);
-    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Mục lục khoá học"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi lên rank")); in_.appendChild(home);
+    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Mục lục khoá học"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi lên trình")); in_.appendChild(home);
     var nav = h("nav"); nav.setAttribute("aria-label", "Bài học");
     LESSONS.forEach(function (l, i) {
       var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), i + 1); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Bài " + (i + 1) + ": " + l[1]; nav.appendChild(a);

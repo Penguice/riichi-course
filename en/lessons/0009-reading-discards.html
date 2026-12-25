@@ -8,14 +8,14 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -54,7 +54,7 @@
 <li><strong>A middle-tile tedashi after several quiet turns:</strong> the hand just moved forward. Data from Tenhou's Houou room also shows middle-tile tedashi with the highest tenpai chance of all tedashi.<a class="cite" href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">[Path of Houou]</a></li>
 <li><strong>A late honor tedashi:</strong> usually a safe tile held for a long time. This player is being careful, or no longer needs it.</li>
 </ol>
-<p class="aside">Tenhou dims tsumogiri tiles. I haven't confirmed whether Hololive Mahjong marks them. If not, watch where the tile leaves the hand: the one set apart at the right edge is the tile just drawn.</p>
+<p class="aside">Tenhou dims tsumogiri tiles. If your game doesn't mark them, or you play at a real table, watch where the tile leaves the hand: the tile set apart at the right edge is the one just drawn.</p>
 
 <h2>What does breaking a taatsu say?</h2>
 <p>Two nearby tiles of one suit thrown back to back are an abandoned block. The better the abandoned block, the better what remains:</p>
@@ -76,7 +76,7 @@
 
 <div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §8.1.2 (guessing tenpai) and §8.4 (open hands, pages 208–214). <br><span class="meta">With data: <a href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">Tenpai chance by tedashis</a>, <a href="https://pathofhouou.blogspot.com/2025/11/analysis-taatsu-otoshi.html">Taatsu otoshi</a>. The six cases at the top were built for this course to show each sign clearly; real hands are rarely that clear.</span></div>
 
-<div class="callout ask"><strong>Bring a real game.</strong> Screenshot a set of discards that puzzled you and write down your guess. We will read it together.</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> Take a screenshot of a confusing discard pile and write down your guess. When the opponent shows their hand at the end, compare: which signs were right, and which fooled you?</div>
 
 <footer>
 Previous: <a href="0008-defense-2.html">Lesson 8 · Defense 2</a> · Next: <a href="0010-hand-direction.html">Lesson 10 · Choosing a direction</a> · <a href="../reference/reading.html">Reference</a> · <a href="../index.html">Index</a>
@@ -105,7 +105,7 @@ MJ.scene(document.getElementById("teda"), {
 MJ.mcq(document.getElementById("review"), [
   { q: 'All 4 copies of <span data-tile="7p"></span> are visible. Which tiles are no-chance?', opts: ["8p and 9p", "5p and 6p"], answer: 0, why: "A kabe protects the two tiles outside it (lesson 8)." },
   { q: "You are 1-shanten, about 2000 points, facing riichi. The spare is a non-suji 5s. Cut it?", opts: ["No, switch to a safe tile", "Yes, there is still a chance"], answer: 0, why: "1-shanten may only go down to rank C unless mangan is guaranteed (lesson 8)." },
-  { q: "Open honitsu with a yakuhai triplet and 1 dora. How many points in Hololive Mahjong for a non-dealer?", opts: ["8000", "3900"], answer: 0, why: "2 + 1 + 1 = 4 han 30 fu, and kiriage makes it mangan (lesson 6)." }
+  { q: "Open honitsu with a yakuhai triplet and 1 dora. Non-dealer, with kiriage mangan: how many points?", opts: ["8000", "3900"], answer: 0, why: "2 + 1 + 1 = 4 han 30 fu, and kiriage makes it mangan (lesson 6)." }
 ]);
 MJ.mcq(document.getElementById("a"), [
   { q: 'Turn 6, nothing called. Discards:<span data-hand="5m6p4m5p3m7p" data-small></span>', opts: ["Collecting sou", "A fast standard hand"], answer: 0, why: "Even middle man and pin tiles were thrown from the start, and not one sou. The hand is closed, so this could be an expensive honitsu." },

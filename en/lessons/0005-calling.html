@@ -8,14 +8,14 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/calls.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/calls.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -65,7 +65,7 @@
 
 <h3>Habits of strong players</h3>
 <ul>
-<li><strong>Decide before the tile appears.</strong> Hololive Mahjong gives you only 5 seconds per turn plus a 20-second reserve per hand (refilled each hand). Before each turn, ask: which tiles will I call, and what do I cut afterwards? If you can't name the discard, you usually shouldn't call. Set the auto-call button accordingly.</li>
+<li><strong>Decide before the tile comes.</strong> Online games usually give you only a few seconds per turn, plus a small reserve for the hand. Before each turn, ask yourself: which tiles would I call, and what would I cut afterwards? If you can't name the discard, you usually shouldn't call. If your game has a button to turn calls off, use it once you've decided to stay closed.</li>
 <li><strong>Mind the seating.</strong> Calling pon on the player opposite skips the player on your left. Every time you pon, the player on your right gets an extra draw. So call less when the player on your right is the dealer or the leader.</li>
 </ul>
 
@@ -80,9 +80,7 @@
 <strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chapter 9: Melding judgement</em>, §9.1, §9.2 and §9.4 (pages 216–234). Skip §9.3 (kan) the first time. <br><span class="meta">The Practice B situations were written for this course from chapter 9's principles. All shanten and ukeire numbers are computed, not estimated.</span>
 </div>
 
-<div class="callout ask">
-<strong>Something unclear? Ask.</strong> For example "is it always right to pon the first dragon?" or "should this hand go for honitsu?". A screenshot of a moment when you hesitated to call in Hololive Mahjong is the best material. Share your Practice B score (e.g. "B: 7/10").
-</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> Take a screenshot whenever a pon/chii button appears and you hesitate. After the game, answer three questions: where is the yaku, what do I cut afterwards, and how many steps faster is it?</div>
 
 <footer>
 Previous: <a href="0004-defense-basics.html">Lesson 4 · Push or fold</a> · Next: <a href="0006-hand-value.html">Lesson 6 · Raising hand value</a> · <a href="../reference/calling.html">Reference</a> · <a href="../index.html">Index</a>
@@ -95,7 +93,7 @@ MJ.cards(document.getElementById("k-when"), [{ t: "1. Remove a bad wait and reac
   { t: "3. Lock in a yaku", tag: "call", p: "Call to secure ittsu or honitsu, even if you are only completing a ryanmen.", f: [ { hand: "123p 789p 56p 99s 23m 9m", in: "4p", good: "4p", say: "4p gives ittsu, 7p doesn't" }, { hand: "123p 789p 99s 23m", meld: "456p", river: "9m", say: "Ittsu is locked in: you have a yaku, tenpai on 1m, 4m" } ] },
   { t: "4. You hold a closed yakuhai triplet", tag: "calling is fine", p: "Those three tiles are both a yaku and three safe tiles against riichi. Even a cheap, slow hand may call, as long as the call moves it forward.", f: [ { hand: "666z 13m 46p 88s 57s 19p", in: "2m", good: "2m6z", say: "The closed Hatsu triplet is your safety net" }, { hand: "666z 46p 88s 57s 1p", meld: "123m", river: "9p", good: "6z", say: "If someone riichis, you still have three Hatsu to cut" } ] }]);
 
-MJ.cards(document.getElementById("k-cost"), [{ t: "You need a yaku", tag: "the most common mistake", p: "An open hand without a yaku <em>can't ron and can't tsumo</em>. Common yaku for open hands: yakuhai, tanyao (Hololive Mahjong allows open tanyao), toitoi, honitsu.", f: [ { hand: "123m 678p 99m 45s", meld: "555p", say: "Pon 5p, then tenpai on 3s, 6s" }, { hand: "123m 678p 99m 45s", meld: "555p", in: "6s", hot: "6s", say: "Someone cuts 6s. You can't ron!", l: { in: "The tile you need" } }, { hand: "123m 678p 99m 45s", meld: "777z", in: "6s", good: "6s7z", say: "If the called triplet were Chun, you could ron", l: { in: "The tile you need" } } ] },
+MJ.cards(document.getElementById("k-cost"), [{ t: "You need a yaku", tag: "the most common mistake", p: "An open hand without a yaku <em>can't ron, and can't tsumo either</em>. Common yaku for open hands: yakuhai, tanyao (most rules allow it open), toitoi, honitsu.", f: [ { hand: "123m 678p 99m 45s", meld: "555p", say: "Pon 5p, then tenpai on 3s, 6s" }, { hand: "123m 678p 99m 45s", meld: "555p", in: "6s", hot: "6s", say: "Someone cuts 6s. You can't ron!", l: { in: "The tile you need" } }, { hand: "123m 678p 99m 45s", meld: "777z", in: "6s", good: "6s7z", say: "If the called triplet were Chun, you could ron", l: { in: "The tile you need" } } ] },
   { t: "You lose safe tiles", p: "One call puts 3 tiles on the table and leaves 10 in hand. After three calls you have only 4 tiles to choose from against riichi (lesson 4).", f: [ { hand: "13479m258p14s234z", say: "Closed: 13 tiles to find a way out" }, { hand: "3479m58p4s", meld: "234p 888s", say: "Two calls: 7 tiles" }, { hand: "47m58p", meld: "234p 888s 555m", hot: "47m58p", say: "Three calls: 4 tiles, all dangerous" } ] }]);
 
 MJ.cards(document.getElementById("k-terms"), [{ t: "Pon", p: "Take a tile from anyone and combine it with a pair in your hand to make a triplet.", f: [ { hand: "55p 23m 678s", in: "5p", good: "5p", say: "Someone cuts 5p and you have a pair of 5p", l: { in: "The discarded tile" } }, { hand: "23m 678s", meld: "555p", say: "Pon! The triplet lies face up on the table" } ] },

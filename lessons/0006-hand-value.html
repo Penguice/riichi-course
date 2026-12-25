@@ -8,14 +8,14 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -77,7 +77,7 @@ Ron nhà con = điểm cơ bản × 4 · Ron nhà cái = × 6 · làm tròn lên
 <div><span>6 han</span><i style="width:75%"></i><b>12000</b></div>
 <div><span>8 han</span><i style="width:100%"></i><b>16000</b></div>
 </div>
-<div class="aside"><strong>Trong Hololive Mahjong (game bạn chơi):</strong> phòng xếp hạng bật luật <em>切り上げ満貫</em> (kiriage mangan): tay 4 han 30 fu và 3 han 60 fu được <strong>làm tròn lên mangan</strong>. Nhà con được 8000 thay vì 7700, nhà cái 12000 thay vì 11600. Hệ quả: từ 3 lên 4 han được +4100, còn từ 4 lên 5 han <strong>không thêm gì</strong>. Bảng và biểu đồ ở trên dùng luật chuẩn (không làm tròn, như Mahjong Soul) để thấy rõ quy luật nhân đôi; khi chơi Holojan, nhớ thay 7700 bằng 8000 và 11600 bằng 12000.</div>
+<div class="aside"><strong>Luật khác nhau tuỳ nơi chơi: kiriage mangan (<em>切り上げ満貫</em>).</strong> Khi bật luật này, tay 4 han 30 fu và 3 han 60 fu được <strong>làm tròn lên mangan</strong>. Nhà con được 8000 thay vì 7700, nhà cái 12000 thay vì 11600. Hệ quả: từ 3 lên 4 han được +4100, còn từ 4 lên 5 han <strong>không thêm gì</strong>. Bảng và biểu đồ ở trên dùng luật chuẩn (không làm tròn) để thấy rõ quy luật nhân đôi.<br><strong>Có làm tròn:</strong> luật thi đấu WRC và EMA, Hololive Mahjong. <strong>Không làm tròn:</strong> Tenhou, Mahjong Soul. Chơi ở nơi khác thì xem mục luật của phòng. Bài tập trong khoá học ghi rõ khi nào có làm tròn.</div>
 <p class="meta">Thanh dài gấp đôi qua mỗi han từ 1 đến 4, rồi gần như đứng yên từ 4 sang 5. Sau mangan, điểm đi theo bậc cố định (haneman, baiman…) chứ không nhân đôi nữa.</p>
 
 <h3>Bước 3 · Fu là gì, và mốc 5200 từ đâu ra?</h3>
@@ -107,7 +107,7 @@ Ron nhà con = điểm cơ bản × 4 · Ron nhà cái = × 6 · làm tròn lên
 <h3>Tự thử: máy tính điểm</h3>
 <p class="meta">Đổi luật, han, fu, vị trí và cách thắng để xem điểm và cách tính. Thử 4 han 30 fu với cả hai luật.</p>
 <div class="calc">
-<label>Luật <select id="c-rule"><option value="kiri">Hololive Mahjong (切り上げ満貫)</option><option value="ms">Không làm tròn (Mahjong Soul)</option></select></label>
+<label>Luật <select id="c-rule"><option value="kiri">Có kiriage mangan (WRC, EMA)</option><option value="ms">Không làm tròn (Tenhou, Mahjong Soul)</option></select></label>
 <label>Han <select id="c-han"></select></label>
 <label>Fu <select id="c-fu"><option value="25">25 (chiitoitsu)</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option></select></label>
 <label>Bạn là <select id="c-seat"><option value="0">nhà con</option><option value="1">nhà cái</option></select></label>
@@ -154,9 +154,7 @@ Ron nhà con = điểm cơ bản × 4 · Ron nhà cái = × 6 · làm tròn lên
 <br><span class="meta">Muốn luyện đọc điểm nhanh: <a href="https://scoringtrainer.konbamwa.net/">Scoring Trainer</a>.</span>
 </div>
 
-<div class="callout ask">
-<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "sao 4 han lên 5 han lại gần như không thêm gì?" hay "khi nào bỏ lá đỏ được?". Báo điểm giúp mình nhé, kể cả chỉ một dòng "A 4/5, B 3/3, C 4/6". Bài 7 là <strong>Bản đồ yaku</strong>, rồi Bài 8 là <strong>Phòng thủ 2</strong>.
-</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Khi tenpai, tự đoán han và điểm trước khi thắng, rồi so với bảng kết quả của game. Lệch ở đâu thì ôn lại đúng chỗ đó.</div>
 
 <footer>
 Trước: <a href="0005-calling.html">Bài 5 · Mở tay</a> · Tiếp theo: <a href="0007-yaku-map.html">Bài 7 · Bản đồ yaku</a> · <a href="../reference/hand-value.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -199,9 +197,9 @@ MJ.mcq(document.getElementById("points"), [
   { q: "Nhà con, ron tay 2 han 30 fu. Được bao nhiêu?",
     opts: ["2000", "2600"], answer: 0, why: "2 han 30 fu = 2000. 2600 là mức 40 fu." },
   { q: "Tay riichi + pinfu + 1 lá đỏ (3 han). Bốc thêm 1 dora thì tay thành bao nhiêu?",
-    opts: ["8000, hơn gấp đôi", "5200, thêm khoảng 30%"], answer: 0,
-    why: "3 han 3900 → 4 han 30 fu: luật chuẩn là 7700, Hololive Mahjong làm tròn lên mangan 8000. Một han ở mức này là hơn gấp đôi điểm." },
-  { q: "Trên Hololive Mahjong, tay đang 4 han 30 fu. Thêm 1 han nữa thì sao?",
+    opts: ["Khoảng 8000, gấp đôi", "5200, thêm khoảng 30%"], answer: 0,
+    why: "3 han 3900 → 4 han 30 fu: 7700, hoặc 8000 nếu có kiriage mangan. Một han ở mức này là khoảng gấp đôi điểm." },
+  { q: "Luật có kiriage mangan, tay đang 4 han 30 fu. Thêm 1 han nữa thì sao?",
     opts: ["Vẫn 8000, không thêm gì", "Thành 16000, gấp đôi"], answer: 0,
     why: "4 han 30 fu đã được làm tròn lên mangan, mà 5 han cũng là mangan. Thêm han vô ích, nên ưu tiên tốc độ." },
   { q: "Nhà cái ron 3 han 30 fu. Được bao nhiêu?",

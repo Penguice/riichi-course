@@ -8,14 +8,14 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/calls.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/calls.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -66,7 +66,7 @@
 
 <h3>Thói quen của người chơi giỏi</h3>
 <ul>
-<li><strong>Quyết trước khi lá tới.</strong> Hololive Mahjong chỉ cho 5 giây mỗi lượt, cộng 20 giây dự trữ cho cả ván (hồi lại mỗi ván). Trước mỗi lượt, tự hỏi: lá nào mình sẽ gọi, gọi xong đánh lá nào. Không nghĩ ra lá đánh sau khi gọi thì thường là không nên gọi. Bật/tắt nút "auto-call" theo chiến lược đó.</li>
+<li><strong>Quyết trước khi lá tới.</strong> Game online thường chỉ cho vài giây mỗi lượt, cộng một ít giây dự trữ cho cả ván. Trước mỗi lượt, tự hỏi: lá nào mình sẽ gọi, gọi xong đánh lá nào. Không nghĩ ra lá đánh sau khi gọi thì thường là không nên gọi. Nếu game có nút tắt gọi bài, tắt nó khi bạn đã quyết giữ tay kín.</li>
 <li><strong>Để ý chỗ ngồi.</strong> Pon lá của người đối diện làm người bên trái mất lượt. Mỗi lần bạn pon, người bên phải được thêm một lượt bốc. Vì vậy, khi người bên phải là nhà cái hoặc đang dẫn, hạn chế gọi.</li>
 </ul>
 
@@ -83,9 +83,7 @@
 <br><span class="meta">Tình huống Luyện tập B do khoá học tự soạn theo các nguyên tắc của chương 9. Mọi con số shanten và ukeire đều được tính bằng máy, không ước lượng.</span>
 </div>
 
-<div class="callout ask">
-<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "pon lá rồng đầu tiên có luôn đúng không?" hay "tay này có nên đi honitsu không?". Chụp màn hình lúc bạn phân vân có nên gọi trên Hololive Mahjong là tư liệu tốt nhất. Báo điểm Luyện tập B (ví dụ "B: 7/10") giúp mình biết nên đẩy nhanh hay ôn lại.
-</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Chụp màn hình mỗi lần nút pon/chii hiện ra mà bạn phân vân. Sau trận, trả lời ba câu: yaku ở đâu, gọi xong đánh lá nào, nhanh hơn được mấy bước.</div>
 
 <footer>
 Trước: <a href="0004-defense-basics.html">Bài 4 · Đẩy hay bỏ cuộc</a> · Tiếp theo: <a href="0006-hand-value.html">Bài 6 · Tăng giá trị tay</a> · <a href="../reference/calling.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -98,7 +96,7 @@ MJ.cards(document.getElementById("k-when"), [{ t: "1. Loại chờ xấu và và
   { t: "3. Chốt yaku", tag: "nên gọi", p: "Gọi để chắc có ittsu hoặc honitsu, ngay cả khi chỉ hoàn thành một ryanmen.", f: [ { hand: "123p 789p 56p 99s 23m 9m", in: "4p", good: "4p", say: "4p cho ittsu, 7p thì không" }, { hand: "123p 789p 99s 23m", meld: "456p", river: "9m", say: "Ittsu đã chắc: có yaku, tenpai chờ 1m, 4m" } ] },
   { t: "4. Có bộ ba yakuhai kín", tag: "được gọi", p: "Ba lá đó vừa là yaku vừa là ba lá an toàn khi bị riichi. Tay rẻ, chậm vẫn được gọi, miễn là lần gọi làm tay tiến lên.", f: [ { hand: "666z 13m 46p 88s 57s 19p", in: "2m", good: "2m6z", say: "Phát kín là lưới an toàn" }, { hand: "666z 46p 88s 57s 1p", meld: "123m", river: "9p", good: "6z", say: "Bị riichi thì còn ba lá Phát để đánh" } ] }]);
 
-MJ.cards(document.getElementById("k-cost"), [{ t: "Phải có yaku", tag: "lỗi phổ biến nhất", p: "Tay mở không yaku thì <em>không ron, cũng không tsumo được</em>. Yaku hay dùng cho tay mở: yakuhai, tanyao (Hololive Mahjong cho tanyao mở), toitoi, honitsu.", f: [ { hand: "123m 678p 99m 45s", meld: "555p", say: "Pon 5p rồi tenpai chờ 3s, 6s" }, { hand: "123m 678p 99m 45s", meld: "555p", in: "6s", hot: "6s", say: "Có người đánh 6s. Không ron được!", l: { in: "Lá bạn chờ" } }, { hand: "123m 678p 99m 45s", meld: "777z", in: "6s", good: "6s7z", say: "Nếu bộ đã pon là Trung thì ron được", l: { in: "Lá bạn chờ" } } ] },
+MJ.cards(document.getElementById("k-cost"), [{ t: "Phải có yaku", tag: "lỗi phổ biến nhất", p: "Tay mở không yaku thì <em>không ron, cũng không tsumo được</em>. Yaku hay dùng cho tay mở: yakuhai, tanyao (hầu hết luật cho tanyao mở), toitoi, honitsu.", f: [ { hand: "123m 678p 99m 45s", meld: "555p", say: "Pon 5p rồi tenpai chờ 3s, 6s" }, { hand: "123m 678p 99m 45s", meld: "555p", in: "6s", hot: "6s", say: "Có người đánh 6s. Không ron được!", l: { in: "Lá bạn chờ" } }, { hand: "123m 678p 99m 45s", meld: "777z", in: "6s", good: "6s7z", say: "Nếu bộ đã pon là Trung thì ron được", l: { in: "Lá bạn chờ" } } ] },
   { t: "Mất lá an toàn", p: "Gọi một lần là 3 lá phơi trên bàn, tay còn 10. Gọi ba lần chỉ còn 4 lá để chọn khi bị riichi (bài 4).", f: [ { hand: "13479m258p14s234z", say: "Kín: 13 lá để tìm đường thoát" }, { hand: "3479m58p4s", meld: "234p 888s", say: "Gọi hai lần: 7 lá" }, { hand: "47m58p", meld: "234p 888s 555m", hot: "47m58p", say: "Gọi ba lần: 4 lá, lá nào cũng nguy hiểm" } ] }]);
 
 MJ.cards(document.getElementById("k-terms"), [{ t: "Pon", p: "Lấy lá của bất kỳ ai, ghép với một đôi trong tay thành bộ ba.", f: [ { hand: "55p 23m 678s", in: "5p", good: "5p", say: "Ai đó đánh 5p, bạn có đôi 5p", l: { in: "Lá vừa bị đánh" } }, { hand: "23m 678s", meld: "555p", say: "Pon! Bộ ba nằm ngửa trên bàn" } ] },

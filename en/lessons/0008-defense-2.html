@@ -8,14 +8,14 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/defense.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/defense.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -30,7 +30,7 @@
 
 <h2>Why it matters</h2>
 <p>Lesson 4 gave you two tools: genbutsu and suji. In real games you often run out of both. This lesson adds a third tool (<strong>kabe</strong>, based on the tiles <em>you can see</em>), a way to <strong>push with limits</strong> instead of all-in or all-out, and how to read <strong>open hands</strong>.</p>
-<p>Open hands are common in Hololive Mahjong because ranked rooms allow open tanyao and use 3 red fives. Kiriage mangan also turns an open 4 han 30 fu hand into 8000 (Lesson 6). Someone with a dragon pon and a red five may be more expensive than you think.</p>
+<p>Open hands are very common when the rules allow open tanyao and red fives, as most online games do. An open 4 han 30 fu hand is already 7700, or 8000 with kiriage mangan (Lesson 6). Someone who pons a dragon and holds a red five may be more expensive than you think.</p>
 
 <h2>Terms</h2>
 <div id="k-terms"></div>
@@ -162,7 +162,7 @@
 <h2>Practice C · Reading open hands</h2>
 <div id="open" class="quiz"></div>
 
-<h2>Tips for Hololive Mahjong's 5-second clock</h2>
+<h2>Tips for when you only have a few seconds</h2>
 <p>You have only 5 seconds per turn plus a 20-second reserve, so against riichi check in exactly this order:</p>
 <ol>
 <li>Genbutsu?</li>
@@ -177,9 +177,7 @@
 <strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chapter 8</em>: §8.2.3 kabe (pages 198–201), §8.2.4 table 8.5, §8.3 defense against riichi (pages 204–207), §8.4 defense against open hands (pages 208–214). <br><span class="meta">Further reading: <a href="https://riichi.wiki/Kabe">riichi.wiki — Kabe</a> (kabe table and double one-chance), <a href="https://riichi.wiki/Defense">riichi.wiki — Defense</a> (deal-in rates by tile type; mawashi-uchi).</span>
 </div>
 
-<div class="callout ask">
-<strong>From this lesson on: bring real games.</strong> Next time you face a riichi in Hololive Mahjong, take a screenshot showing all discards and your hand, and send it. We will count kabe and choose the tile together. Two more things help me set the pace: your scores so far, and a picture of the game's rank list (段位).
-</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> Next time you face a riichi, take a screenshot showing every discard pile and your hand. After the game, count kabe number by number and rank the tiles you held. Was the tile you cut the safest one?</div>
 
 <footer>
 Previous: <a href="0007-yaku-map.html">Lesson 7 · Yaku map</a> · Next: <a href="0009-reading-discards.html">Lesson 9 · Reading discards</a> · <a href="../reference/defense.html">Reference</a> · <a href="../index.html">Index</a>
@@ -192,7 +190,7 @@ MJ.cards(document.getElementById("k-dang"), [{ t: "Against honitsu", p: "Avoid t
   { t: "A rushed hand hiding dora", p: "Someone who chiis a ryanmen early usually has a reason, such as holding a dora pair.", l: { meld: "Chii on turn 3", in: "Dora indicator", hand: "What they might be holding" }, f: [ { meld: "456p", in: "8m", hand: "99m", hot: "9m", say: "Dora 9m: watch out" } ] }]);
 
 MJ.cards(document.getElementById("k-price"), [{ t: "Pon on dora, or a red five", tag: "expensive", p: "A dora pon is already 3 han, so with a yaku it is at least 4.", f: [ { hand: "", meld: "666z 888p", good: "8p", in: "7p", say: "Dora 8p: Hatsu + 3 dora = mangan", l: { in: "Dora indicator" } } ] },
-  { t: "Honitsu, chinitsu", tag: "expensive", p: "Open honitsu + yakuhai is already 3 han; one dora makes mangan thanks to kiriage.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Not a single sou in the discards", l: { river: "Their discards" } } ] },
+  { t: "Honitsu, chinitsu", tag: "expensive", p: "Open honitsu + yakuhai is already 3 han; 1 dora makes it 4 han: 7700 or mangan.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Not a single sou in the discards", l: { river: "Their discards" } } ] },
   { t: "The dealer pons East", tag: "expensive", p: "In the East round, East is 2 han for the dealer. With a red five that is 3 han = 5800.", f: [ { meld: "111z 406p", good: "1z0p", say: "At least 5800" } ] },
   { t: "Tanyao with every dora accounted for", tag: "cheap", p: "1000–2000. No need to fold, just avoid the most dangerous tiles.", f: [ { meld: "234m 456p", hand: "0p0s8s8s", good: "0p0s8s", say: "Two red fives and a pair of dora 8s are in your hand: what do they have left?", l: { hand: "Your hand", meld: "They called" } } ] }]);
 
@@ -241,9 +239,9 @@ MJ.scene(document.getElementById("chii"), {
 });
 
 MJ.mcq(document.getElementById("review"), [
-  { q: "Hololive Mahjong, non-dealer ron with 4 han 30 fu. How many points?",
+  { q: "With kiriage mangan, a non-dealer rons with 4 han 30 fu. How many points?",
     opts: ["8000 (kiriage mangan)", "7700"], answer: 0,
-    why: "Holojan uses kiriage: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6)." },
+    why: "Kiriage mangan: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6)." },
   { q: 'Open hand (chii on 234m), 2 dora, a 99p pair. Can you ron?<span data-hand="234m 567p 678s 345s 99p" data-small></span>',
     opts: ["No: there is no yaku", "Yes: 2 dora makes 2 han"], answer: 0,
     why: "9p rules out tanyao; an open hand has no riichi or pinfu. Dora is not a yaku (lesson 7)." },
@@ -316,9 +314,9 @@ MJ.mcq(document.getElementById("open"), [
   { q: 'An opponent chiis <span data-tile="4p"></span> to make 345p, then cuts <span data-tile="6p"></span>.',
     opts: ["Around 6p is fairly safe", "Around 6p is very dangerous"], answer: 0,
     why: "Chii then the same suit: their wait is usually not in that area (RB1 §8.4.4, case 1)." },
-  { q: 'Hololive Mahjong. A non-dealer has called pon on Hatsu, is going for sou honitsu, and has 1 dora. What is a win worth?',
+  { q: 'With kiriage mangan. A non-dealer has ponned Hatsu, is building a sou honitsu and has 1 dora. How much if they win?',
     opts: ["8000", "3900"], answer: 0,
-    why: "Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700, but Holojan uses kiriage, so 8000." }
+    why: "Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700; with kiriage mangan it becomes 8000." }
 ]);
 </script>
 </body>

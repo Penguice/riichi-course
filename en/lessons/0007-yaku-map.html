@@ -8,13 +8,13 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -88,9 +88,7 @@
 <strong>Main source</strong> <a href="https://riichi.wiki/List_of_yaku">riichi.wiki — List of yaku</a>: the full list with examples. Read groups 1 and 2 carefully, skim group 3. <br><span class="meta">Yaku strategy: <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, chapter 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Yaku rates in open hands: <a href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">Path of Houou — Yaku rates by hand type</a>.</span>
 </div>
 
-<div class="callout ask">
-<strong>Something unclear? Ask.</strong> For example "why does pinfu need a ryanmen wait?" or "does this hand have chanta?". Tip: hover over (or tap) any yaku name in the course to see its definition. Lesson 8 is <strong>Defense 2</strong>.
-</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> Look at your first 13 tiles and name the one or two yaku the hand is closest to. If you forget a yaku, tap or hover over its name anywhere in the course to see an example.</div>
 
 <footer>
 Previous: <a href="0006-hand-value.html">Lesson 6 · Raising hand value</a> · Next: <a href="0008-defense-2.html">Lesson 8 · Defense 2</a> · <a href="../reference/yaku.html">Reference</a> · <a href="../index.html">Index</a>
@@ -140,7 +138,7 @@ MJ.yakuMorph(document.getElementById("morph"));
 
 MJ.mcq(document.getElementById("review"), [
   { q: "Your hand has 3 han. What does 1 more han do to the score (non-dealer)?",
-    opts: ["From 3900 to 8000", "From 3900 to 5200"], answer: 0, why: "1–4 han: each han nearly doubles the score. Hololive Mahjong also rounds 4 han 30 fu up to 8000 (lesson 6)." },
+    opts: ["3900 to about 8000", "From 3900 to 5200"], answer: 0, why: "1–4 han: each han roughly doubles the score. 4 han 30 fu is 7700, rounded up to 8000 with kiriage mangan (lesson 6)." },
   { q: "A cheap hand, still 2-shanten with kanchan after the call. Should you pon?",
     opts: ["No: cheap and slow", "Yes: calling is faster"], answer: 0, why: "No-call rule 1 (lesson 5)." },
   { q: "Two lone honors with equal ukeire: Haku and North (you are South, East round). A pinfu hand with no pair yet. Which do you cut?",
@@ -157,7 +155,7 @@ MJ.mcq(document.getElementById("identify"), [
     why: "With a Haku triplet there can't be tanyao. 1 han." },
   { q: 'Chii on 345m, ron.<span data-hand="678p 234s 666s 55m 345m" data-small></span>',
     opts: ["Tanyao (open), 1 han", "No yaku at all"], answer: 0,
-    why: "Every tile is 2–8: tanyao. Hololive Mahjong allows open tanyao (喰いタン あり)." },
+    why: "Every tile is 2–8: tanyao. Most rules allow it with an open hand (喰いタン あり)." },
   { q: 'Closed hand, no riichi, draws <span data-tile="2p"></span> (single wait on 2p).<span data-hand="123m 456m 789m 345s 22p" data-small></span>',
     opts: ["Ittsu + menzen tsumo, 3 han", "Only ittsu, 2 han"], answer: 0,
     why: "Closed ittsu 2 han + menzen tsumo 1 han. No pinfu because of the single wait (tanki)." },

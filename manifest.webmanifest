@@ -1,7 +1,7 @@
 {
- "name": "Riichi lên rank",
+ "name": "Riichi lên trình",
  "short_name": "Riichi",
- "description": "Khoá học riichi mahjong tương tác",
+ "description": "Khoá học riichi mahjong tương tác, miễn phí, cho mọi người",
  "lang": "vi",
  "start_url": "./index.html",
  "scope": "./",

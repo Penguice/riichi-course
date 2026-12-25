@@ -8,14 +8,14 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/defense.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/defense.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -30,7 +30,7 @@
 
 <h2>Vì sao quan trọng</h2>
 <p>Ở Bài 4 bạn có hai công cụ: genbutsu và suji. Trong ván thật, rất hay gặp lúc tay không còn lá nào thuộc hai loại đó. Bài này thêm công cụ thứ ba (<strong>kabe</strong>, dựa trên lá <em>bạn nhìn thấy</em>), cách <strong>đẩy có giới hạn</strong> thay vì chỉ có "đẩy hết" hoặc "bỏ hết", và cách đọc <strong>tay mở</strong>.</p>
-<p>Tay mở rất phổ biến ở Hololive Mahjong vì phòng xếp hạng cho tanyao mở và có 3 lá đỏ. Kiriage mangan còn làm tay mở 4 han 30 fu thành 8000 (Bài 6). Một người pon rồng có lá đỏ có thể đắt hơn bạn nghĩ.</p>
+<p>Tay mở rất phổ biến khi luật cho tanyao mở và có lá đỏ, như ở hầu hết game online. Tay mở 4 han 30 fu đã là 7700, hoặc 8000 nếu có kiriage mangan (Bài 6). Một người pon rồng có lá đỏ có thể đắt hơn bạn nghĩ.</p>
 
 <h2>Thuật ngữ</h2>
 <div id="k-terms"></div>
@@ -163,7 +163,7 @@
 <h2>Luyện tập C · Đọc tay mở</h2>
 <div id="open" class="quiz"></div>
 
-<h2>Mẹo cho đồng hồ 5 giây của Hololive Mahjong</h2>
+<h2>Mẹo khi chỉ có vài giây mỗi lượt</h2>
 <p>Mỗi lượt chỉ có 5 giây cộng 20 giây dự trữ, nên khi bị riichi hãy kiểm tra theo đúng thứ tự này:</p>
 <ol>
 <li>Genbutsu?</li>
@@ -180,9 +180,7 @@
 <br><span class="meta">Đọc thêm: <a href="https://riichi.wiki/Kabe">riichi.wiki — Kabe</a> (bảng kabe và double one-chance), <a href="https://riichi.wiki/Defense">riichi.wiki — Defense</a> (tỉ lệ đâm pháo theo loại lá; mawashi-uchi).</span>
 </div>
 
-<div class="callout ask">
-<strong>Từ bài này: mang ván thật tới.</strong> Lần tới bị riichi trong một ván Hololive Mahjong, hãy chụp màn hình (thấy được sông cả bàn và tay bạn) rồi gửi lên. Mình sẽ cùng đếm kabe và chọn lá. Hai việc khác giúp mình chỉnh tốc độ khoá học: báo điểm các bài đã làm, và chụp bảng bậc rank (段位) của game.
-</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Lần tới bị riichi, chụp màn hình thấy được sông cả bàn và tay bạn. Sau trận, đếm kabe từng số rồi xếp hạng các lá trên tay. Lá bạn đã đánh có phải lá an toàn nhất không?</div>
 
 <footer>
 Trước: <a href="0007-yaku-map.html">Bài 7 · Bản đồ yaku</a> · Tiếp theo: <a href="0009-reading-discards.html">Bài 9 · Đọc sông bài</a> · <a href="../reference/defense.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -195,7 +193,7 @@ MJ.cards(document.getElementById("k-dang"), [{ t: "Trước honitsu", p: "Tránh
   { t: "Tay vội có dora", p: "Người chịu chii sớm một ryanmen thường có lý do, ví dụ đang giữ đôi dora.", l: { meld: "Chii ngay lượt 3", in: "Lá chỉ dora", hand: "Thứ họ có thể đang giữ" }, f: [ { meld: "456p", in: "8m", hand: "99m", hot: "9m", say: "Dora 9m: coi chừng" } ] }]);
 
 MJ.cards(document.getElementById("k-price"), [{ t: "Pon dora hoặc có lá đỏ", tag: "đắt", p: "Pon dora là đã có 3 han, cộng yaku là ít nhất 4.", f: [ { hand: "", meld: "666z 888p", good: "8p", in: "7p", say: "Dora 8p: Phát + 3 dora = mangan", l: { in: "Lá chỉ dora" } } ] },
-  { t: "Honitsu, chinitsu", tag: "đắt", p: "Honitsu mở + yakuhai đã 3 han, thêm 1 dora là mangan nhờ kiriage.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Không một lá sách nào trên sông", l: { river: "Sông của họ" } } ] },
+  { t: "Honitsu, chinitsu", tag: "đắt", p: "Honitsu mở + yakuhai đã 3 han, thêm 1 dora là 4 han: 7700 hoặc mangan.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Không một lá sách nào trên sông", l: { river: "Sông của họ" } } ] },
   { t: "Nhà cái pon Đông", tag: "đắt", p: "Ở ván Đông, Đông là 2 han với nhà cái. Thêm một lá đỏ là 3 han = 5800.", f: [ { meld: "111z 406p", good: "1z0p", say: "Tối thiểu 5800" } ] },
   { t: "Tanyao, dora đã lộ hết", tag: "rẻ", p: "1000–2000. Không cần bỏ cuộc, chỉ tránh lá quá nguy hiểm.", f: [ { meld: "234m 456p", hand: "0p0s8s8s", good: "0p0s8s", say: "Hai lá đỏ và đôi dora 8s nằm trong tay bạn: họ còn gì?", l: { hand: "Tay bạn", meld: "Họ đã gọi" } } ] }]);
 
@@ -244,9 +242,9 @@ MJ.scene(document.getElementById("chii"), {
 });
 
 MJ.mcq(document.getElementById("review"), [
-  { q: "Hololive Mahjong, nhà con ron với 4 han 30 fu. Được bao nhiêu điểm?",
+  { q: "Luật có kiriage mangan, nhà con ron với 4 han 30 fu. Được bao nhiêu điểm?",
     opts: ["8000 (kiriage mangan)", "7700"], answer: 0,
-    why: "Holojan bật kiriage: 4 han 30 fu và 3 han 60 fu được làm tròn lên mangan (bài 6)." },
+    why: "Kiriage mangan: 4 han 30 fu và 3 han 60 fu được làm tròn lên mangan (bài 6)." },
   { q: 'Tay mở (đã chii 234m), có 2 dora, đôi 99p. Ron được không?<span data-hand="234m 567p 678s 345s 99p" data-small></span>',
     opts: ["Không: không có yaku", "Được: 2 dora là 2 han"], answer: 0,
     why: "Có 9p nên không tanyao; tay mở nên không riichi, không pinfu. Dora không phải yaku (bài 7)." },
@@ -319,9 +317,9 @@ MJ.mcq(document.getElementById("open"), [
   { q: 'Đối thủ chii <span data-tile="4p"></span> thành 345p, rồi đánh ra <span data-tile="6p"></span>.',
     opts: ["Quanh 6p tương đối an toàn", "Quanh 6p rất nguy hiểm"], answer: 0,
     why: "Chii rồi đánh lá cùng chất: chờ của họ thường không ở vùng đó (RB1 §8.4.4, trường hợp 1)." },
-  { q: 'Hololive Mahjong. Nhà con pon Phát, đang làm honitsu sách, có 1 dora. Nếu thắng, mấy điểm?',
+  { q: 'Luật có kiriage mangan. Nhà con pon Phát, đang làm honitsu sách, có 1 dora. Nếu thắng, mấy điểm?',
     opts: ["8000", "3900"], answer: 0,
-    why: "Honitsu mở 2 + Phát 1 + dora 1 = 4 han 30 fu. Luật thường là 7700, nhưng Holojan bật kiriage nên lên 8000." }
+    why: "Honitsu mở 2 + Phát 1 + dora 1 = 4 han 30 fu. Luật thường là 7700, có kiriage mangan thì lên 8000." }
 ]);
 </script>
 </body>

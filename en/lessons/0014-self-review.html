@@ -8,16 +8,16 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/calls.js?v=65"></script>
-<script src="../assets/defense.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/calls.js?v=66"></script>
+<script src="../assets/defense.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -53,7 +53,7 @@
 
 <h2>Mortal AI: what it can and can't review</h2>
 <p>At <a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a>, the Mortal AI grades every discard you made, free, in under 10 seconds. It accepts four-player games from <strong>Tenhou, Mahjong Soul, Riichi City and Hime Mahjong</strong>.</p>
-<div class="aside"><strong>Hololive Mahjong is not on the list</strong> (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.</div>
+<div class="aside"><strong>Is your game not on the list?</strong> Hololive Mahjong is one example (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.</div>
 <p>Results look roughly like this (a made-up example). The first row deserves your attention, not the second:</p>
 <table><tr><th>You cut</th><th>AI chose</th><th>AI confidence</th><th>What to do</th></tr>
 <tr class="isbest"><td><span data-tile="5s"></span> 1%</td><td><span data-tile="9m"></span> 97%</td><td>Very sure</td><td>Stop and find the reason</td></tr>
@@ -62,15 +62,15 @@
 <p>How to read the results without getting lost:</p>
 <ul>
 <li>Start where <strong>you and the AI differ and the AI is very sure</strong> (its choice has π near 100%, yours near 0). Skip the places where the AI hesitates too.</li>
-<li>The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, send it to me.</li>
+<li>The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, ask in a riichi community with a screenshot of the situation.</li>
 <li><strong>Ignore the rating</strong> of a single game. The author says that number swings a lot and isn't a reliable measure of skill.<a class="cite" href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">[mjai-reviewer FAQ]</a></li>
-<li>The AI is trained on Tenhou's rank points, where 4th is punished very hard. In Holojan's Bronze room you may play a little more aggressively than it does.</li>
+<li>The AI is trained on Tenhou's rank points, where 4th is punished very hard. If 4th costs less where you play, you may play a little more aggressively than it does.</li>
 </ul>
 
-<h2>A 3–5 hour weekly schedule</h2>
+<h2>Suggested schedule: 3–5 hours a week</h2>
 <table>
 <tr><th>Task</th><th>Time</th></tr>
-<tr><td>Play ranked, screenshot when unsure</td><td>2–3 hours</td></tr>
+<tr><td>Play real games, screenshot when unsure</td><td>2–3 hours</td></tr>
 <tr><td>Review 2 games, fill in the journal</td><td>30 minutes</td></tr>
 <tr><td>Redo the exercises for the longest bar in your journal</td><td>30 minutes</td></tr>
 <tr><td>The practice table on the <a href="../index.html">index</a>, X-ray off, 5 minutes a day</td><td>30 minutes</td></tr>
@@ -89,7 +89,7 @@
 <h2>Final test D · Call or not?</h2>
 <div id="ex4" class="drill"></div>
 
-<div class="callout ask"><strong>You have finished the course.</strong> Go to the index, press "Copy results to send to your teacher" and paste them into the chat, with your mistake journal if you have one. From there I'll write lessons for your exact weak spots, based on real games instead of a book.</div>
+<div class="callout ask"><strong>You have finished the course.</strong> From here on, your own games are the textbook: play, review, write down mistakes. Every 10 games, look at the longest bar in your journal and go back to that lesson.</div>
 
 <div class="source"><strong>Sources</strong> <a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a> · <a href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">mjai-reviewer FAQ</a>. <br><span class="meta">Where to go next: the rest of <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a> (§7.3 dama exceptions, §9.3 kan) and <a href="https://pathofhouou.blogspot.com/">Path of Houou</a>.</span></div>
 
@@ -106,7 +106,7 @@ MJ.mcq(document.getElementById("ex1"), [
   { q: "Facing riichi. You are tenpai on a ryanmen with a 2000-point hand.", opts: ["Push", "Fold"], answer: 0, why: "Tenpai + good wait: 2 out of 3 (lesson 4)." },
   { q: 'All 4 copies of <span data-tile="4s"></span> are visible. Which tiles are no-chance?', opts: ["2s and 3s", "3s and 5s"], answer: 0, why: "A 4 wall saves 2 and 3 (lesson 8)." },
   { q: "An opponent chiis 678p, then cuts 4s from the hand. Which area is dangerous?", opts: ["Quanh 4s", "Quanh 7p"], answer: 0, why: "Chii then a different suit: the wait is next to that tile (lesson 8)." },
-  { q: "A 3-han hand gets 1 more han in Hololive Mahjong. From 3900 to what?", opts: ["8000", "5200"], answer: 0, why: "4 han 30 fu is mangan thanks to kiriage (lesson 6)." },
+  { q: "With kiriage mangan. A 3-han hand gets 1 more han. From 3900 to what?", opts: ["8000", "5200"], answer: 0, why: "4 han 30 fu is mangan thanks to kiriage (lesson 6)." },
   { q: 'South 4, you are 2nd, 9800 behind 1st (a non-dealer). What do you need to ron someone else?', opts: ["Haneman", "Mangan"], answer: 0, why: "8000 doesn't cover 9800. A mangan tsumo would: it closes 10000 (lesson 12)." },
   { q: "Turn 1, 5-shanten, no pairs, no suit.", opts: ["Middle tiles first, keep honors", "Honors first, as usual"], answer: 0, why: "The Defend plan (lesson 11)." }
 ]);

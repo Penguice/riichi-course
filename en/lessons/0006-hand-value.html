@@ -8,14 +8,14 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -76,7 +76,7 @@
 <div><span>6 han</span><i style="width:75%"></i><b>12000</b></div>
 <div><span>8 han</span><i style="width:100%"></i><b>16000</b></div>
 </div>
-<div class="aside"><strong>In Hololive Mahjong (your game):</strong> ranked rooms use <em>切り上げ満貫</em> (kiriage mangan): 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. Non-dealers get 8000 instead of 7700, dealers 12000 instead of 11600. So going from 3 to 4 han adds +4100, and from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding, as in Mahjong Soul) to show the doubling clearly; in Holojan, read 7700 as 8000 and 11600 as 12000.</div>
+<div class="aside"><strong>Rules differ from place to place: kiriage mangan (<em>切り上げ満貫</em>).</strong> With this rule on, 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. A non-dealer gets 8000 instead of 7700, the dealer 12000 instead of 11600. So going from 3 to 4 han gains +4100, while going from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding) to show the doubling clearly.<br><strong>Rounds up:</strong> WRC and EMA tournament rules, Hololive Mahjong. <strong>Doesn't:</strong> Tenhou, Mahjong Soul. Anywhere else, check the room's rules. Exercises in this course say when rounding applies.</div>
 <p class="meta">The bar doubles with each han from 1 to 4, then barely moves from 4 to 5. After mangan, scores climb in fixed steps (haneman, baiman…) instead of doubling.</p>
 
 <h3>Step 3 · What is fu, and where does 5200 come from?</h3>
@@ -106,7 +106,7 @@
 <h3>Try it: score calculator</h3>
 <p class="meta">Change the rule, han, fu, seat and win type to see the score and how it is computed. Try 4 han 30 fu under both rules.</p>
 <div class="calc">
-<label>Rule <select id="c-rule"><option value="kiri">Hololive Mahjong (切り上げ満貫)</option><option value="ms">No rounding (Mahjong Soul)</option></select></label>
+<label>Rule <select id="c-rule"><option value="kiri">With kiriage mangan (WRC, EMA)</option><option value="ms">No rounding (Tenhou, Mahjong Soul)</option></select></label>
 <label>Han <select id="c-han"></select></label>
 <label>Fu <select id="c-fu"><option value="25">25 (chiitoitsu)</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option></select></label>
 <label>You are <select id="c-seat"><option value="0">non-dealer</option><option value="1">dealer</option></select></label>
@@ -151,9 +151,7 @@
 <strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>: §4.3 <em>Selecting tile blocks</em> (pages 97–104) and chapter 5 <em>Pursuing yaku</em>, especially §5.3 (pinfu) and §5.4.1 (conditions for honitsu). Full score tables: chapter 6, §6.4. <br><span class="meta">To practice reading scores quickly: <a href="https://scoringtrainer.konbamwa.net/">Scoring Trainer</a>.</span>
 </div>
 
-<div class="callout ask">
-<strong>Something unclear? Ask.</strong> For example "why does 4 to 5 han add almost nothing?" or "when can I cut a red five?". Please share your score, even one line like "A 4/5, B 3/3, C 4/6". Lesson 7 is the <strong>Yaku map</strong>, then Lesson 8 is <strong>Defense 2</strong>.
-</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> At tenpai, guess your han and points before you win, then compare with the game's result screen. Wherever you were off is what to review.</div>
 
 <footer>
 Previous: <a href="0005-calling.html">Lesson 5 · Calling</a> · Next: <a href="0007-yaku-map.html">Lesson 7 · Yaku map</a> · <a href="../reference/hand-value.html">Reference</a> · <a href="../index.html">Index</a>
@@ -196,9 +194,9 @@ MJ.mcq(document.getElementById("points"), [
   { q: "Non-dealer ron with 2 han 30 fu. How much?",
     opts: ["2000", "2600"], answer: 0, why: "2 han 30 fu = 2000. 2600 is the 40 fu value." },
   { q: "Riichi + pinfu + 1 red five (3 han). You draw one more dora. What is it worth now?",
-    opts: ["8000, more than double", "5200, about 30% more"], answer: 0,
-    why: "3 han 3900 → 4 han 30 fu: 7700 under standard rules, rounded up to an 8000 mangan in Hololive Mahjong. One han at this level more than doubles the score." },
-  { q: "In Hololive Mahjong your hand is 4 han 30 fu. What does one more han do?",
+    opts: ["About 8000, double", "5200, about 30% more"], answer: 0,
+    why: "3 han 3900 → 4 han 30 fu: 7700, or 8000 with kiriage mangan. One han here is about double the points." },
+  { q: "With kiriage mangan, your hand is 4 han 30 fu. What does 1 more han do?",
     opts: ["Still 8000, nothing added", "It becomes 16000, doubled"], answer: 0,
     why: "4 han 30 fu is already rounded up to mangan, and 5 han is mangan too. The extra han is useless, so go for speed." },
   { q: "Dealer ron with 3 han 30 fu. How much?",

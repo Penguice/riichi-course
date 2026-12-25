@@ -8,29 +8,32 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
 <div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0011-bad-hands.html">Bài 11</a> · <a href="../reference/placement.html">Bảng tra: Thứ hạng và ván cuối</a></div>
 
 <h1>Bài 12 · Chiến lược thứ hạng</h1>
-<p class="subtitle">Rank không đếm bạn thắng bao nhiêu ván. Nó đếm bạn đứng thứ mấy khi trận kết thúc.</p>
-<p class="meta">~35 phút · Ôn bài 9–11 → điểm rank của Holojan → Nam 4 cần tay bao nhiêu → khi dẫn đầu → 12 câu</p>
+<p class="subtitle">Một trận không đếm bạn thắng bao nhiêu ván. Nó đếm bạn đứng thứ mấy khi kết thúc.</p>
+<p class="meta">~35 phút · Ôn bài 9–11 → điểm thứ hạng → Nam 4 cần tay bao nhiêu → khi dẫn đầu → 12 câu</p>
 
 <h2>Ôn bài trước</h2>
 <div id="review" class="quiz"></div>
 
-<h2>Rank Hololive Mahjong hoạt động thế nào</h2>
-<p>Bậc rank đi từ <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, trên cùng là <strong>L1</strong>. Bốn người và ba người tính riêng. Phòng Bronze dành cho D tới C++, nên từ B bạn sẽ phải sang phòng cao hơn.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
-<p>Bảng trong game ghi "điểm rank cơ bản" (ảnh bạn gửi): tonpuu +20 / +10 / 0 / −5 đến −20, hanchan gấp đôi. Nhưng điểm thật cộng thêm hai phần nữa. Trang holojong.com có bốn kết quả thật ở tonpuu, và cả bốn khớp với một công thức:</p>
+<h2>Vì sao thứ hạng quan trọng hơn điểm</h2>
+<p>Gần như mọi luật riichi đều thưởng phạt theo thứ hạng cuối trận, gọi là <strong>uma</strong>. Mức thưởng thì mỗi nơi một khác. Tenhou chỉ xét thứ hạng, điểm trên bàn không ảnh hưởng tới điểm bậc. Mahjong Soul và Hololive Mahjong cộng cả thứ hạng lẫn điểm cuối trận.</p>
+<h3>Ví dụ có số liệu: Hololive Mahjong</h3>
+<p class="aside">Chơi game khác thì các con số khác đi, nhưng ba điều rút ra ở dưới vẫn dùng được.</p>
+<p>Bậc rank đi từ <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, trên cùng là <strong>L1</strong>. Bốn người và ba người tính riêng. Phòng Bronze dành cho D tới C++, từ B trở đi phải sang phòng cao hơn.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
+<p>Bảng trong game ghi "điểm rank cơ bản": tonpuu +20 / +10 / 0 / −5 đến −20, hanchan gấp đôi. Nhưng điểm thật cộng thêm hai phần nữa. Trang holojong.com có bốn kết quả thật ở tonpuu, và cả bốn khớp với một công thức:</p>
 <div class="rule-box" style="text-align:center"><strong>điểm rank = cơ bản + uma + (điểm cuối − 25000) ÷ 1000</strong>, làm tròn lên<br><span class="meta">uma: +15 / +5 / −5 / −15</span></div>
 <table>
 <tr><th>Hạng</th><th>Điểm cuối</th><th>Cơ bản + uma + điểm số</th><th>Game cho</th></tr>
@@ -39,13 +42,13 @@
 <tr><td>3</td><td>19800</td><td>0 − 5 − 5 = −10</td><td>−10</td></tr>
 <tr><td>4</td><td>17100</td><td>−10 − 15 − 7 = −32</td><td>−32</td></tr>
 </table>
-<p class="aside">Công thức này do khoá học suy ra từ bốn kết quả của một trận, game không công bố. Sau trận tới, hãy so với số bạn nhận được. Nếu lệch, chụp gửi mình để sửa.</p>
+<p class="aside">Công thức này do khoá học suy ra từ bốn kết quả của một trận, game không công bố. Các phòng khác có thể tính khác.</p>
 <div id="pt" class="stage-slot"></div>
 <p>Rút ra ba điều:</p>
 <ol>
 <li><strong>Lên một hạng đáng khoảng 20.000 điểm trên bàn.</strong> Hạng 3 lên 2, hay 2 lên 1, đều +20 điểm rank ở tonpuu. Một tay mangan chỉ +8. Ở ván cuối, tay 1000 điểm đổi được hạng quý hơn haneman không đổi được gì.</li>
-<li><strong>Hạng 4 đắt dần theo rank.</strong> Khoảng cách 3–4 là 15 lúc phạt nhẹ nhất, 30 lúc nặng nhất. Càng lên cao, tránh bét càng quan trọng hơn cố về nhất.</li>
-<li><strong>Hanchan không gấp đôi hoàn toàn.</strong> Chỉ phần cơ bản gấp đôi, uma và điểm số giữ nguyên. Tính theo giờ chơi thì tonpuu cho bạn nhiều uma hơn, cả khi thắng lẫn khi thua. (Lần trước mình nói hai kiểu "ngang nhau" theo giờ, chỗ đó chưa chính xác.)</li>
+<li><strong>Hạng 4 đắt dần theo bậc.</strong> Khoảng cách 3–4 là 15 lúc phạt nhẹ nhất, 30 lúc nặng nhất. Càng lên cao, tránh bét càng quan trọng hơn cố về nhất.</li>
+<li><strong>Hanchan không gấp đôi hoàn toàn.</strong> Chỉ phần cơ bản gấp đôi, uma và điểm số giữ nguyên. Tính theo giờ chơi thì tonpuu cho bạn nhiều uma hơn, cả khi thắng lẫn khi thua.</li>
 </ol>
 
 <h2>Nam 4: ba cách vượt</h2>
@@ -66,7 +69,7 @@
 <tr class="isbest"><td>Mangan (2000–4000)</td><td>10000</td><td>12000</td></tr>
 <tr><td>Haneman (3000–6000)</td><td>15000</td><td>18000</td></tr>
 </table>
-<p class="meta">Mỗi honba thêm 400. Bảng theo RB1 bảng 10.1–10.4; ở Hololive Mahjong 4 han 30 fu đã là mangan.</p>
+<p class="meta">Mỗi honba thêm 400. Bảng theo RB1 bảng 10.1–10.4; có kiriage mangan thì 4 han 30 fu đã là mangan.</p>
 
 <h2>Trước đó: Nam 3 là lúc sửa khoảng cách</h2>
 <div class="rule-box"><p><strong>Đang thua:</strong> đưa khoảng cách về <strong>dưới 10000</strong> trước khi vào Nam 4. Đó là một mangan tsumo.</p>
@@ -99,9 +102,9 @@
 <div id="b" class="quiz"></div>
 
 <div class="source"><strong>Nguồn chính nên đọc</strong>
-<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chương 10 (trang 235–247). Ngắn, và là chương đổi kết quả nhanh nhất. <br><span class="meta">Rank Holojan: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (trang do người chơi làm, cập nhật 24/12/2026; điểm của phòng Silver trở lên vẫn chưa có), và ảnh chụp luật trong game của bạn.</span></div>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chương 10 (trang 235–247). Ngắn, và là chương đổi kết quả nhanh nhất. <br><span class="meta">Số liệu ví dụ: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (trang do người chơi làm, cập nhật 24/12/2026; điểm của phòng Silver trở lên vẫn chưa có), và bảng luật trong game.</span></div>
 
-<div class="callout ask"><strong>Giúp mình hoàn thiện bài này.</strong> Khi mở được phòng Silver, chụp bảng ランクポイント変動 của phòng đó. Và cho mình biết bạn muốn lên tới bậc nào: B, A hay S?</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Trước khi ván cuối chia bài, tính sẵn cần tay bao nhiêu để lên một hạng và mất bao nhiêu thì tụt một hạng.</div>
 
 <footer>
 Trước: <a href="0011-bad-hands.html">Bài 11 · Tay xấu</a> · Tiếp theo: <a href="0013-advanced-efficiency.html">Bài 13 · Hiệu quả nâng cao</a> · <a href="../reference/placement.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -129,12 +132,12 @@ MJ.mcq(document.getElementById("a"), [
   { q: "Bạn nhì, cách nhất 3300. Tenpai pinfu chờ đẹp, dama được 1000. Làm gì?", opts: ["Riichi", "Dama"], answer: 0, why: "1000 không đổi được gì. Riichi + pinfu + tsumo là 700–1300, thu hẹp 3400: vừa đủ vượt. Ví dụ này lấy từ RB1 §10.1." }
 ]);
 MJ.mcq(document.getElementById("b"), [
-  { q: "Hết Nam 4. Bạn dẫn với 29000, không ai có 30000. Chuyện gì xảy ra?", opts: ["Chơi tiếp sang vòng Tây", "Bạn về nhất"], answer: 0, why: "Luật Holojan: cần 30000 để kết thúc. Ai chạm trước thì trận dừng." },
+  { q: "Hết Nam 4. Bạn dẫn với 29000, không ai có 30000. Chuyện gì xảy ra?", opts: ["Chơi tiếp sang vòng Tây", "Bạn về nhất"], answer: 0, why: "Luật phổ biến trên game online: cần 30000 để kết thúc. Ai chạm trước thì trận dừng." },
   { q: "Nam 4, bạn nhất, hơn người nhì 15200, cả hai là nhà con. Có người riichi, tay bạn 1-shanten.", opts: ["Bỏ cuộc hoàn toàn", "Đẩy tới tenpai"], answer: 0, why: "Haneman tsumo cũng không vượt được bạn. Chỉ có đâm pháo mới làm bạn mất nhất." },
   { q: "Nam 3, bạn hơn người nhì 1000. Tenpai chờ đẹp, dama có yaku.", opts: ["Riichi", "Dama cho chắc"], answer: 0, why: "Mục tiêu là vào Nam 4 với hơn 10000. Dẫn 3600 vẫn dễ bị vượt (RB1 §10.2)." },
   { q: "Nam 4, bạn nhất với 38000, hơn nhì 6000. Có đôi Trung, tay còn lại lộn xộn. Ai đó đánh Trung.", opts: ["Pon", "Bỏ qua, tay rẻ quá"], answer: 0, why: "Bất kỳ tay thắng nào cũng kết thúc trận ở hạng 1. Giá trị tay không còn quan trọng." },
   { q: "Nam 4, bạn hạng 3, cách nhì 14000, hơn bét 900. Tay rẻ, sắp tenpai.", opts: ["Thắng tay rẻ, giữ hạng 3", "Phá tay, đuổi haneman"], answer: 0, why: "Hạng 3 xuống 4 mất 15–30 điểm rank. Giữ cái chắc trong tay." },
-  { q: "Ở tonpuu, tay nào đáng hơn cho rank?", opts: ["1000 điểm, lên được một hạng", "8000 điểm, hạng không đổi"], answer: 0, why: "Lên một hạng khoảng +20 và điểm số +1, so với +8." },
+  { q: "Theo ví dụ trong bài, ở tonpuu tay nào đáng hơn?", opts: ["1000 điểm, lên được một hạng", "8000 điểm, hạng không đổi"], answer: 0, why: "Lên một hạng khoảng +20 và điểm số +1, so với +8." },
   { q: "Nam 4, bạn nhất và là nhà cái, hơn nhì 5000. Hết bài, bạn tenpai không ai biết.", opts: ["Úp bài, nhận noten", "Lật bài tenpai"], answer: 0, why: "Noten làm bạn mất tối đa 4000 khoảng cách mà trận kết thúc. Lật tenpai là giữ lượt cái, phải đánh thêm ván nữa (RB1 §10.2). Nhớ kiểm tra bạn có trên 30000 sau khi trả." }
 ]);
 </script>

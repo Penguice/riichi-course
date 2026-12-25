@@ -1,10 +1,5 @@
-704c9663	Riichi: climb the ranks
-458f8c68	One tile per turn.<br>Cut the right one, climb the ranks.
-e1419e85	A personal riichi course for Hololive Mahjong (ホロじゃん). The tiles are already dealt, so go ahead and play.
 87101d5d	Lessons
-e247c7b2	Copy results to send to your teacher
 f79d552f	What order should I study in?
-efca7489	Go from 1 to 14; each lesson opens with a few review questions. One or two lessons a week fits a 3–5 hour schedule, mixed with real games. Already playing ranked? Read ‹1›Lesson 12‹/1› first: it changes results fastest.
 8a49e28c	When you finish, use ‹1›Lesson 14‹/1› as a weekly tool: the hand analyzer and mistake journal live there.
 35ef335e	Reference sheets
 c30c5927	‹1›Five blocks &amp; mpsz notation‹/1›
@@ -35,7 +30,6 @@ d86ad50a	‹1›← Course‹/1› · ‹2›Reference: Five blocks‹/2›
 0e5a7641	Pick the right discard in a few seconds: the foundation for everything else.
 13e95611	~20 minutes · Theory → 7 hands graded automatically
 e5221f6b	Why learn this first
-7353e8b2	You want to reach a high rank in <strong>Hololive Mahjong</strong>. Every advanced topic you asked about (when to call pon/chii, how to play bad hands, when to fold) assumes you <em>automatically</em> know which tile in your hand is spare. If every turn still starts with "what do I cut?", there is no room left for reading opponents or counting points.
 adc518f3	Riichi Book 1 by Daina Chiba describes this as a way to prioritize among competing principles and find the most efficient discard quickly, based on a book by the Japanese expert Fukuchi Makoto.‹1›[RB1 ch.4]‹/1› One popular study path says this book's content is enough to take a player to the Jade room in Mahjong Soul.‹2›[Path of Houou]‹/2›
 d021bf4f	Theory: what is a block?
 d64a08ec	A standard winning hand is <strong>4 sets + 1 pair = 5 blocks</strong> (except Seven Pairs and Thirteen Orphans).‹1›[RB1 §3.2.2]‹/1› In an unfinished hand, each block is a complete set or a <em>candidate</em> for a set or pair. Block types, strongest to weakest:
@@ -74,7 +68,6 @@ c71c57e8	Answer from memory, no scrolling up.
 8002a6c3	Practice: 7 hands
 39d8ced1	Click the tile you want to discard. Answers are graded by a <strong>real shanten/ukeire calculator</strong> (‹1›shanten.js‹/1›): the right tile keeps you closest to tenpai with the most useful tiles; if several tie, any of them is correct. Before you click, <em>split the blocks in your head</em>. That is the skill you are training.
 8f2bdbf2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1› (free PDF). Read <em>Chapters 3.2–3.3</em> (blocks, complex shapes) and <em>4.1–4.2</em> (five blocks, 7 exercises with answers). Skip chapters 1–2 (about Tenhou). <br>‹2›More practice: ‹3›Mahjong Efficiency Trainer‹/3›, 10 minutes a day. Remember that tile efficiency is only one part of strategy.‹/2›
-357bbbbe	<strong>Something unclear? Ask.</strong> Go back to the chat and ask anything, for example "why does hand 5 tie?", or paste a hand from your own Hololive Mahjong game. When you are done, share your score so the next lesson fits your level.
 9408f916	Next: ‹1›Lesson 2 · Complex shapes‹/1› · Reference: ‹2›Five blocks‹/2› · ‹3›Course index‹/3›
 2429b8f9	Exactly 5 blocks
 2c08b6d8	cut a lone tile
@@ -152,7 +145,6 @@ f895f3a4	<p>Split into blocks:</p>‹1/›<p>5 blocks and two lone tiles, and <s
 9891678c	Answer from memory before reading on.
 aef8dd37	Why this lesson matters
 5a873b80	In ‹1›lesson 1‹/1›, the answer was always the tile with the highest ukeire. But ukeire only looks at <em>one</em> draw. Some shapes don't take many tiles right now, yet later they produce <strong>ryanmen waits</strong>. Strong players keep them. Riichi Book 1 calls breaking them for a slightly bigger count "<em>too myopic</em>".‹2›[RB1 §3.3.2]‹/2›
-61f14a80	This matters for climbing because the quality of your wait decides how many hands you win after riichi.
 49d2823b	Four shapes to recognize
 881ca95d	A taatsu plus a duplicate tile, such as ‹1/›‹2/›‹3/› (ryanmen + 1) or ‹4/›‹5/›‹6/› (kanchan + 1). It can become a run or a triplet, so it accepts more tiles.
 51947e91	Shape
@@ -170,7 +162,6 @@ c35aca82	The ‹1/› here is worth more than a lone 7p, because it can combine 
 2e6fabe7	Practice: 8 hands
 ea3e2edf	Two hands review lesson 1, mixed with new ones. In some hands the calculator ties two tiles but the course accepts only one: the tile that keeps the good shape. That is the point of this lesson. Name the shape in your head before you click.
 d24c0a78	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>§3.3 Complex shapes</em> (pages 65–75) and <em>§3.4 Waits</em> (pages 76–81). Tables 3.3 and 3.4 list the tiles accepted by every nobetan and skip shape. <br>‹2›More practice: ‹3›Mahjong Efficiency Trainer‹/3›. The trainer grades by ukeire, so it will sometimes "punish" you for keeping a nobetan. That is when you are right.‹/2›
-8e7896f8	<strong>Something unclear? Ask.</strong> For example "why does 3456 count as two runs?" or "what about this hand from my game?". When you finish, share both scores (review + hands) so I know whether to reinforce or move on to <em>riichi judgement</em>.
 b1a986a3	Previous: ‹1›Lesson 1 · Five blocks‹/1› · Next: ‹2›Lesson 3 · Riichi or damaten‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 32e9fd8d	Two +1 shapes, one tile must go
 53a5d14f	344m and 557p both have a support tile. 34m stands on its own because it is a ryanmen, so cut its support.
@@ -221,7 +212,6 @@ bf030b06	You are tenpai. Which wait do you choose, and do you call riichi?
 6aa269cc	~25 minutes · Review lessons 1–2 → theory → 8 wait choices → 6 riichi decisions
 32de8c45	Review
 5fcccfeb	Why it matters
-1f7f039d	Riichi Book 1 calls riichi a <strong>"low-risk, high-return"</strong> attack, and counts pointless damaten as one of the two biggest sins in riichi mahjong.‹1›[RB1 §7.1, §7.3]‹/1› When you riichi, opponents must slow down or fold. They reach tenpai less often, so you get more draws and deal in less. At low ranks online, beginners often make both mistakes: riichi with worthless hands on terrible waits, and dama with hands that deserve riichi.
 16ecfd51	Terms
 81ffb615	Step 1: good wait or bad wait?
 b122fc1a	A wait is <strong>good</strong> when it has at least 2 kinds and more than 4 winning tiles.‹1›[RB1 table 7.1]‹/1›
@@ -247,13 +237,11 @@ df516c67	Your hand has at least <strong>1 han besides riichi</strong> (dora and 
 1ca3fbde	<strong>Minimum</strong> hand value (on ron) <strong>under 5200</strong> → prefer <strong>value</strong>.<br><strong>5200 or more</strong> → prefer the <strong>good wait</strong>.
 5180238a	Why: under 5200, one more han nearly doubles your points, while a bad wait rarely cuts your winning chance by more than half.‹1›[RB1 §7.2.2]‹/1›
 f8ca3878	Good reasons to dama ‹1›(more in a later lesson)‹/1›
-603892da	RB1 §7.3 lists five cases. The two most common: (a) the hand is <strong>already expensive, 7700 or more</strong> without riichi (with red fives, as in Hololive Mahjong) and has a yaku to ron with; (b) you are <strong>far ahead in the last hand</strong> and riichi would give others a chance to pass you.
 9903d5d4	Practice A: choosing a wait at tenpai
 9b738b14	Every hand can reach tenpai in several ways. Click the discard that leaves the most winning tiles. Graded by the calculator; "ukeire" here means winning tiles. Two hands review lessons 1–2.
 e526a1c8	Practice B: riichi or damaten?
 eca46ade	All situations are turns 6–8 of East 1 unless stated otherwise.
 de214037	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 7: Riichi judgement</em> (pages 163–188). Especially §7.1 (three-condition rule), §7.2.2 (good wait or high value) and §7.3 (five reasons to dama). It also has special rules for chiitoitsu not covered here.
-fb95e057	<strong>Something unclear? Ask.</strong> For example "does my hand have pinfu?", "how do I know what this hand is worth?", or paste a tenpai situation from your game. Please share your scores: they decide whether to move on to <em>defense</em> or review tile efficiency.
 b0da78ac	Previous: ‹1›Lesson 2 · Complex shapes‹/1› · Next: ‹2›Lesson 4 · Push or fold‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 93688f57	Already expensive, has a yaku
 b0163216	Tanyao + pinfu + 1 red five + 2 dora = 5 han, already mangan. Riichi adds 1 han but it is still 8000, and it only scares people off the tiles you need.
@@ -320,7 +308,6 @@ c50307f4	Lesson 4 · Push or fold
 64119777	‹1›← Course‹/1› · ‹2›Lesson 3‹/2› · ‹3›Reference: Defense‹/3›
 ac88513a	Somebody calls riichi. Do you keep going or run, and if you run, which tile do you cut?
 44559250	~25 minutes · Review lessons 2–3 → theory → 6 push/fold situations → 6 safe-tile situations
-98d7a2d7	In Hololive Mahjong, 4th place loses 15 placement points (uma) on top of the points lost, and the game ends at once when someone drops below zero. Online riichi games usually punish 4th hardest at high ranks. There, the fastest way to lose points is dealing into somebody's expensive hand. Defense is also required before learning <strong>calling</strong> and <strong>playing bad hands</strong>: open hands and bad hands are both weak against riichi, so you must know when and how to run.
 84e21981	Genbutsu is 100% safe against the riichi player because of the furiten rule.‹1›[RB1 §8.2.1]‹/1›
 175b4410	Step 1: push or fold?
 d4724737	The 2-out-of-3 rule ‹1›(RB1 §8.1)‹/1›
@@ -352,7 +339,6 @@ c74b2238	In every situation: one opponent just called riichi, it is mid-hand, an
 2241b020	Practice B: choose the safest tile
 36398e53	You have decided to fold. Read the riichi player's discards and click the safest tile in your hand. Graded automatically using the ranking above (‹1›defense.js‹/1›).
 c90e85d1	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 8: Defense judgement</em>, §8.1–8.3 (pages 189–207). Read table 8.5 closely, and §8.3 "Defense against riichi" (which ranks you may cut at 1-shanten and 2-shanten). <br>‹2›With data: ‹3›Path of Houou — Tile Deal-in Rates by Live Suji‹/3› (about 1.2 million games from Tenhou's Houou room). The author finds the second honor slightly safer than suji 1/9, the opposite of RB1, but the gap is tiny.‹/2›
-f12efc73	<strong>Something unclear? Ask.</strong> For example "why is the suji of the riichi tile dangerous?", or send a screenshot of a riichi situation from your Hololive Mahjong game. And please share your scores for lessons 1–4. Lesson 5 is <strong>calling (pon/chii)</strong>, the topic you wanted from the start.
 58390612	Previous: ‹1›Lesson 3 · Riichi or damaten‹/1› · Next: ‹2›Lesson 5 · Calling‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 1c18bdc2	Dealing in
 6df39e47	Discarding exactly the tile an opponent needs. You alone pay all the points.
@@ -440,13 +426,11 @@ afc61256	Why is cheap and slow the worst? You win little, and you win rarely. Me
 70595c9b	When you should call
 748a75df	<strong>5. Special situations:</strong> leading in South 4 (any win will do); 2 or more riichi sticks on the table (any win is worth ≥ 3300); you are a dealer who is behind and needs to keep the deal.
 dc2697c2	Habits of strong players
-53c6e680	<strong>Decide before the tile appears.</strong> Hololive Mahjong gives you only 5 seconds per turn plus a 20-second reserve per hand (refilled each hand). Before each turn, ask: which tiles will I call, and what do I cut afterwards? If you can't name the discard, you usually shouldn't call. Set the auto-call button accordingly.
 a3abd5b7	<strong>Mind the seating.</strong> Calling pon on the player opposite skips the player on your left. Every time you pon, the player on your right gets an extra draw. So call less when the player on your right is the dealer or the leader.
 623cc67d	Practice A: concepts
 f091b2c8	Practice B: call or pass?
 1dc30585	Default: East 1, you are South (non-dealer), turn 6, even scores, unless stated otherwise. Choose an option. The feedback table shows shanten and ukeire for each choice, computed by ‹1›calls.js‹/1›, but the machine only measures <em>speed</em>. The answer also weighs value and yaku using the two rules above.
 6337f9b6	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 9: Melding judgement</em>, §9.1, §9.2 and §9.4 (pages 216–234). Skip §9.3 (kan) the first time. <br>‹2›The Practice B situations were written for this course from chapter 9's principles. All shanten and ukeire numbers are computed, not estimated.‹/2›
-8ab83bb2	<strong>Something unclear? Ask.</strong> For example "is it always right to pon the first dragon?" or "should this hand go for honitsu?". A screenshot of a moment when you hesitated to call in Hololive Mahjong is the best material. Share your Practice B score (e.g. "B: 7/10").
 554af4b4	Previous: ‹1›Lesson 4 · Push or fold‹/1› · Next: ‹2›Lesson 6 · Raising hand value‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 8bec412f	1. Remove a bad wait and reach tenpai
 908a2c26	call
@@ -468,7 +452,6 @@ f5e5fc41	Those three tiles are both a yaku and three safe tiles against riichi. 
 b6133fca	If someone riichis, you still have three Hatsu to cut
 976d7595	You need a yaku
 f913e88c	the most common mistake
-425b76f0	An open hand without a yaku <em>can't ron and can't tsumo</em>. Common yaku for open hands: yakuhai, tanyao (Hololive Mahjong allows open tanyao), toitoi, honitsu.
 4626e4a9	Pon 5p, then tenpai on 3s, 6s
 3aefb523	Someone cuts 6s. You can't ron!
 2e0dfa8d	The tile you need
@@ -570,7 +553,6 @@ cb535d85	Scores come from a number called <strong>base points</strong>:
 9c4e5950	30 × 128 = 3840 → <strong>capped at 2000</strong>
 39d45c97	As a picture (non-dealer, 30 fu):
 de82684b	Bar chart of points by han
-f53538c1	<strong>In Hololive Mahjong (your game):</strong> ranked rooms use <em>切り上げ満貫</em> (kiriage mangan): 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. Non-dealers get 8000 instead of 7700, dealers 12000 instead of 11600. So going from 3 to 4 han adds +4100, and from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding, as in Mahjong Soul) to show the doubling clearly; in Holojan, read 7700 as 8000 and 11600 as 12000.
 d700722c	The bar doubles with each han from 1 to 4, then barely moves from 4 to 5. After mangan, scores climb in fixed steps (haneman, baiman…) instead of doubling.
 e3f98046	Step 3 · What is fu, and where does 5200 come from?
 7bd65216	<strong>Fu</strong> are small points for the shape of the hand and how you won. Three common levels are enough:
@@ -588,7 +570,6 @@ b71d56fd	<strong>5 han (mangan):</strong> you need a 6th han for +4000. Only wor
 6c1359e5	Try it: score calculator
 52924584	Change the rule, han, fu, seat and win type to see the score and how it is computed. Try 4 han 30 fu under both rules.
 a651ead2	Rule
-d624b285	No rounding (Mahjong Soul)
 3ec439dd	You are
 3088706a	non-dealer
 243e3512	dealer
@@ -606,7 +587,6 @@ ed48d529	East 1, you are South, turn 6.
 bd665cd8	Practice C: which tile do you cut?
 393a85ac	East 1, you are South, turn 5, nobody has riichi'd. The first five hands are about value: the ukeire calculator may rate tiles equal, or lean slightly to another, but the course answer counts han too. The last hand reviews lesson 1 and is graded purely on ukeire.
 14341350	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›: §4.3 <em>Selecting tile blocks</em> (pages 97–104) and chapter 5 <em>Pursuing yaku</em>, especially §5.3 (pinfu) and §5.4.1 (conditions for honitsu). Full score tables: chapter 6, §6.4. <br>‹2›To practice reading scores quickly: ‹3›Scoring Trainer‹/3›.‹/2›
-015e8a5c	<strong>Something unclear? Ask.</strong> For example "why does 4 to 5 han add almost nothing?" or "when can I cut a red five?". Please share your score, even one line like "A 4/5, B 3/3, C 4/6". Lesson 7 is the <strong>Yaku map</strong>, then Lesson 8 is <strong>Defense 2</strong>.
 6d355603	Previous: ‹1›Lesson 5 · Calling‹/1› · Next: ‹2›Lesson 7 · Yaku map‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 2ce3087f	k-hon
 7a271038	Both conditions met
@@ -669,10 +649,7 @@ b33f85f3	Fold: too cheap for the risk
 2d955dcd	Non-dealer ron with 2 han 30 fu. How much?
 fa52ab01	2 han 30 fu = 2000. 2600 is the 40 fu value.
 4863800b	Riichi + pinfu + 1 red five (3 han). You draw one more dora. What is it worth now?
-ce41146f	8000, more than double
 48a1d020	5200, about 30% more
-70ca8b55	3 han 3900 → 4 han 30 fu: 7700 under standard rules, rounded up to an 8000 mangan in Hololive Mahjong. One han at this level more than doubles the score.
-b7cc6482	In Hololive Mahjong your hand is 4 han 30 fu. What does one more han do?
 45062e3b	Still 8000, nothing added
 2581c938	It becomes 16000, doubled
 5306d451	4 han 30 fu is already rounded up to mangan, and 5 han is mangan too. The extra han is useless, so go for speed.
@@ -756,7 +733,6 @@ a813ff63	Practice A: which yaku does this hand have?
 8457963a	Default: East 1, you are South (seat wind South). Hands are split into sets for easy reading. Called sets (pon/chii) always come last and are mentioned in the question.
 cf0262cc	Practice B: which direction?
 d7f900d4	<strong>Main source</strong> ‹1›riichi.wiki — List of yaku‹/1›: the full list with examples. Read groups 1 and 2 carefully, skim group 3. <br>‹2›Yaku strategy: ‹3›Riichi Book 1‹/3›, chapter 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Yaku rates in open hands: ‹4›Path of Houou — Yaku rates by hand type‹/4›.‹/2›
-76c24c23	<strong>Something unclear? Ask.</strong> For example "why does pinfu need a ryanmen wait?" or "does this hand have chanta?". Tip: hover over (or tap) any yaku name in the course to see its definition. Lesson 8 is <strong>Defense 2</strong>.
 a350fb34	Previous: ‹1›Lesson 6 · Raising hand value‹/1› · Next: ‹2›Lesson 8 · Defense 2‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 f2007997	One of every 1, 9 and honor, plus one duplicate.
 13b5ab67	Four closed triplets.
@@ -828,9 +804,7 @@ e54a93ac	can ron
 5686f505	Hatsu already called
 83dbd68b	Ron, 1000 points
 34b5bc68	Your hand has 3 han. What does 1 more han do to the score (non-dealer)?
-d8953816	From 3900 to 8000
 bdf74aa9	From 3900 to 5200
-86962364	1–4 han: each han nearly doubles the score. Hololive Mahjong also rounds 4 han 30 fu up to 8000 (lesson 6).
 1814f3d6	A cheap hand, still 2-shanten with kanchan after the call. Should you pon?
 96e38185	No: cheap and slow
 17b947cc	Yes: calling is faster
@@ -847,7 +821,6 @@ b762440d	With a Haku triplet there can't be tanyao. 1 han.
 c4236501	Chii on 345m, ron.‹1/›
 641ba40e	Tanyao (open), 1 han
 725cebcb	No yaku at all
-ab23ef93	Every tile is 2–8: tanyao. Hololive Mahjong allows open tanyao (喰いタン あり).
 851717fb	Closed hand, no riichi, draws ‹1/› (single wait on 2p).‹2/›
 89f22eb8	Only ittsu, 2 han
 f85f9df0	Closed ittsu 2 han + menzen tsumo 1 han. No pinfu because of the single wait (tanki).
@@ -885,7 +858,6 @@ fcac60f5	‹1›← Course‹/1› · ‹2›Lesson 7‹/2› · ‹3›Referenc
 1aa91978	No genbutsu and no suji left: what do you cut? When can you push halfway? And how do you tell if an open hand is tenpai, or expensive?
 1a7beb22	~35 minutes · Review lessons 4–7 → kabe &amp; one-chance → 6 safe-tile situations → weaving → open hands → 8 open-hand questions
 a291b707	Lesson 4 gave you two tools: genbutsu and suji. In real games you often run out of both. This lesson adds a third tool (<strong>kabe</strong>, based on the tiles <em>you can see</em>), a way to <strong>push with limits</strong> instead of all-in or all-out, and how to read <strong>open hands</strong>.
-00a9ec25	Open hands are common in Hololive Mahjong because ranked rooms allow open tanyao and use 3 red fives. Kiriage mangan also turns an open 4 han 30 fu hand into 8000 (Lesson 6). Someone with a dragon pon and a red five may be more expensive than you think.
 86d91e8f	Part 1 · Kabe
 af71f66d	The idea
 e63c55e9	A ryanmen is two adjacent tiles, such as ‹1/› waiting on 1s–4s. If all 4 copies of ‹2/› are visible, nobody can hold a 3s, so <strong>nobody has a 23s ryanmen</strong>, and nobody has 34s either. As a result:
@@ -949,7 +921,6 @@ f320c291	<strong>A different suit</strong>
 8aec48eb	Nothing to read
 cad24db0	Why? When someone chiis and cuts a different suit, that tile has usually just been split off a block. The rest of the block, right next to the discard, is their wait.
 25d10e01	Practice C · Reading open hands
-ae63bc8f	Tips for Hololive Mahjong's 5-second clock
 20678264	You have only 5 seconds per turn plus a 20-second reserve, so against riichi check in exactly this order:
 fcc51912	An honor with ≥ 2 out?
 006b64ea	Suji 1/9, or no-chance (are all 4 of some number visible)?
@@ -957,7 +928,6 @@ fcc51912	An honor with ≥ 2 out?
 6e7868f4	Nothing left: cut from a pair/triplet, 1s and 9s first.
 67ce7ed4	Counting kabe takes the longest, so do it before your turn: whenever someone calls pon or kan, note how many copies of that number are visible.
 adfa42db	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 8</em>: §8.2.3 kabe (pages 198–201), §8.2.4 table 8.5, §8.3 defense against riichi (pages 204–207), §8.4 defense against open hands (pages 208–214). <br>‹2›Further reading: ‹3›riichi.wiki — Kabe‹/3› (kabe table and double one-chance), ‹4›riichi.wiki — Defense‹/4› (deal-in rates by tile type; mawashi-uchi).‹/2›
-fd698855	<strong>From this lesson on: bring real games.</strong> Next time you face a riichi in Hololive Mahjong, take a screenshot showing all discards and your hand, and send it. We will count kabe and choose the tile together. Two more things help me set the pace: your scores so far, and a picture of the game's rank list (段位).
 5976bd6a	Previous: ‹1›Lesson 7 · Yaku map‹/1› · Next: ‹2›Lesson 9 · Reading discards‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 1cf73c55	Against honitsu
 d86d0d4a	Avoid that suit and live honors. Other suits are much safer.
@@ -975,7 +945,6 @@ d543f027	Pon on dora, or a red five
 a200274a	expensive
 80cc6df4	A dora pon is already 3 han, so with a yaku it is at least 4.
 07bd3a77	Dora 8p: Hatsu + 3 dora = mangan
-4542375c	Open honitsu + yakuhai is already 3 han; one dora makes mangan thanks to kiriage.
 70f5310d	Not a single sou in the discards
 07514def	Their discards
 6ed20658	The dealer pons East
@@ -1073,8 +1042,6 @@ c9ce433b	The remaining 67s waits on 5s and 8s. When a chii is followed by a diff
 6e79fb45	This time the support tile is in the pin cluster: 355p.
 cefaf046	Chii, then cut 5p
 601a7d7a	Same suit as the chii: the pin block is finished, so around 5p is fairly safe. The real wait is elsewhere.
-94f3f850	Hololive Mahjong, non-dealer ron with 4 han 30 fu. How many points?
-bdfe65a6	Holojan uses kiriage: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6).
 1181779d	Open hand (chii on 234m), 2 dora, a 99p pair. Can you ron?‹1/›
 128a39db	No: there is no yaku
 fc03b0f0	Yes: 2 dora makes 2 han
@@ -1143,8 +1110,6 @@ bf3643a8	Chii then a different suit: 7s was just split off a block, and the rest
 38b21458	Around 6p is fairly safe
 72558676	Around 6p is very dangerous
 dff34d90	Chii then the same suit: their wait is usually not in that area (RB1 §8.4.4, case 1).
-9653d646	Hololive Mahjong. A non-dealer has called pon on Hatsu, is going for sou honitsu, and has 1 dora. What is a win worth?
-37fa4de0	Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700, but Holojan uses kiriage, so 8000.
 e20078fd	Lesson 9 · Reading discards
 16b713b2	‹1›← Course‹/1› · ‹2›Lesson 8‹/2› · ‹3›Reference: Reading discards‹/3›
 37180029	Your opponent's hand is face down, but every tile they don't need is face up on the table.
@@ -1174,7 +1139,6 @@ d54de068	Tedashi and tsumogiri
 6a0461a6	<strong>A long run of tsumogiri, including middle tiles:</strong> the hand needs nothing but its winning tile, or it is stuck. RB1 counts this as one of three signs that an open hand is tenpai.‹1›[RB1 §8.4.1]‹/1›
 c8261671	<strong>A middle-tile tedashi after several quiet turns:</strong> the hand just moved forward. Data from Tenhou's Houou room also shows middle-tile tedashi with the highest tenpai chance of all tedashi.‹1›[Path of Houou]‹/1›
 4a5aae6a	<strong>A late honor tedashi:</strong> usually a safe tile held for a long time. This player is being careful, or no longer needs it.
-666b4ca5	Tenhou dims tsumogiri tiles. I haven't confirmed whether Hololive Mahjong marks them. If not, watch where the tile leaves the hand: the one set apart at the right edge is the tile just drawn.
 572c0a93	What does breaking a taatsu say?
 91c6c94a	Two nearby tiles of one suit thrown back to back are an abandoned block. The better the abandoned block, the better what remains:
 44aed894	Data on the order:‹1›[Path of Houou]‹/1›
@@ -1184,7 +1148,6 @@ c8261671	<strong>A middle-tile tedashi after several quiet turns:</strong> the h
 a6c6afdf	Practice A · From discards to hand
 40f252b8	Practice B · You've read it. Now what do you cut?
 f6bdad7f	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §8.1.2 (guessing tenpai) and §8.4 (open hands, pages 208–214). <br>‹2›With data: ‹3›Tenpai chance by tedashis‹/3›, ‹4›Taatsu otoshi‹/4›. The six cases at the top were built for this course to show each sign clearly; real hands are rarely that clear.‹/2›
-c4032c35	<strong>Bring a real game.</strong> Screenshot a set of discards that puzzled you and write down your guess. We will read it together.
 564f033d	Previous: ‹1›Lesson 8 · Defense 2‹/1› · Next: ‹2›Lesson 10 · Choosing a direction‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 b1eae024	You hold all the good stuff
 ab0447b0	just push
@@ -1226,7 +1189,6 @@ d6a07a23	A kabe protects the two tiles outside it (lesson 8).
 7902051d	No, switch to a safe tile
 a4d2a3b5	Yes, there is still a chance
 2fdff5cc	1-shanten may only go down to rank C unless mangan is guaranteed (lesson 8).
-558f3b9e	Open honitsu with a yakuhai triplet and 1 dora. How many points in Hololive Mahjong for a non-dealer?
 e52f2cc8	2 + 1 + 1 = 4 han 30 fu, and kiriage makes it mangan (lesson 6).
 acf15954	Turn 6, nothing called. Discards:‹1/›
 9e5b3170	Collecting sou
@@ -1287,7 +1249,6 @@ c88e86b8	East 1, you are South, turn 5, unless stated otherwise.
 f94af373	Practice B · Which tile do you cut?
 daf7e4d3	On the second hand the course disagrees with the machine: the machine only sees the next step.
 4586ece2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §5.4 (honitsu, pages 128–133) and §5.5 (toitoi, chiitoitsu, pages 134–137).
-a2c406e9	<strong>Something unclear? Ask.</strong> Send a 13-tile starting hand you weren't sure about, with the dora and your seat.
 9be88b12	Previous: ‹1›Lesson 9 · Reading discards‹/1› · Next: ‹2›Lesson 11 · Bad hands‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 a4348714	First call: a rushed chii
 efb9e78b	avoid
@@ -1376,7 +1337,6 @@ a128bc05	<p>Pin honitsu with two dragon pairs. 3m and 8s are both spare. Either 
 4e3621a9	You won't win with this hand. But you still decide how much it costs you.
 bdfcf5b2	~30 minutes · Review lessons 8–10 → is there time? → three plans → 6 hands to plan → 4 call situations → drag a bad hand
 2a2747d4	How bad is bad?
-66a1638f	I had the machine deal 61,716 random hands and measure their starting shanten:
 493967f5	So 3–4 shanten is normal; don't be discouraged. Only 1 hand in 7 is truly bad. But <strong>time</strong> matters as much as steps: a 3-shanten hand on turn 3 is normal, on turn 10 it is bad.
 bb8aeec9	These numbers come from the course's own simulation: self-draws only, always the widest discard, no calls or riichi from anyone. In real games others win first, so the true numbers are lower. The 50% and 20% lines are this course's suggestion, not a rule from a book.
 caba9025	Three plans
@@ -1387,7 +1347,6 @@ bfb49a09	Normal hands throw honors first and middle tiles later. A hand that pla
 37865f8d	There is a fun side effect: discards full of middle tiles look just like honitsu or chanta (Lesson 9). Opponents who read discards will be wary of you.
 48ceeb03	End of the hand: 3000 points from noten players
 27c700cd	On a draw (wall empty, no winner), players who aren't tenpai pay a total of 3000 to those who are. Alone in tenpai you get 3000; alone in noten you lose 3000: a swing of up to 4000 against one opponent.
-0305b133	Hololive Mahjong accepts <strong>keishiki tenpai</strong>: tenpai without a yaku still counts. So in the last 3–4 turns you can chii/pon <em>without a yaku</em>, as long as it makes tenpai.
 0bbe7a7c	Only do it when the tile you must cut is <strong>safe</strong>. Risking 8000 for 1500 is a losing trade.
 8ed8c37b	A dealer in tenpai keeps the deal (tenpai renchan), so it is worth even more.
 f9783b2c	Practice A · Choose a plan
@@ -1396,7 +1355,6 @@ f320555e	Practice B · Call or hold back?
 a90c873b	Try dragging a bad hand
 477520c1	This hand is 6-shanten. Turn off X-ray and play all 18 turns. Most of the time you won't reach tenpai, and that is the feeling to learn.
 f0771620	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §9.1–9.2 (to call or not) and §8.3 (defending from far away). <br>‹2›The three plans are this course's way of grouping those principles so they are easy to remember. Sakigiri: ‹3›riichi.wiki — Defense‹/3›.‹/2›
-da7ce203	<strong>Bring a real game.</strong> Screenshot your three worst starting hands this week, and note which plan you chose and what happened.
 804946d4	Previous: ‹1›Lesson 10 · Choosing a direction‹/1› · Next: ‹2›Lesson 12 · Placement strategy‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 af67c7dc	Turn 17. No yaku, but tenpai still gets paid.
 f6f6975a	The player on your left cuts 3m
@@ -1462,20 +1420,12 @@ e25fda55	Turn 4. No yaku within reach.
 e10651d0	No yaku, but at the end of the hand keishiki tenpai is enough. Chii 3m and cut the dead East: safe, and you get tenpai money.
 07c69452	Lesson 12 · Placement strategy
 4d7a8afe	‹1›← Course‹/1› · ‹2›Lesson 11‹/2› · ‹3›Reference: Placement and the last hand‹/3›
-33cf164f	Rank doesn't count how many hands you win. It counts where you stand when the game ends.
-5144b60b	~35 minutes · Review lessons 9–11 → Holojan rank points → what you need in South 4 → when leading → 12 questions
-7b1a0599	How ranking works in Hololive Mahjong
-42eb07a9	Ranks go <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player are separate. The Bronze room covers D to C++, so from B you move to a higher room.‹1›[holojong.com]‹/1›
-4ac02efa	The in-game table shows "base rank points" (from your screenshot): tonpuu +20 / +10 / 0 / −5 to −20, hanchan double. But the real result adds two more parts. holojong.com lists four real tonpuu results, and all four fit one formula:
 2457b026	<strong>rank points = base + uma + (final score − 25000) ÷ 1000</strong>, rounded up<br>‹1›uma: +15 / +5 / −5 / −15‹/1›
 9158fde7	Final score
 267955b0	Base + uma + score
 03adab14	Game gave
-c450fbee	This formula was worked out for this course from four results of a single game; the game doesn't publish it. After your next game, compare it with what you received. If it differs, send a screenshot so it can be fixed.
 c41e3316	Three takeaways:
 524ade8d	<strong>Moving up one place is worth about 20,000 table points.</strong> 3rd to 2nd, or 2nd to 1st, is +20 rank points in tonpuu. A mangan is only +8. In the last hand, a 1000-point hand that changes your place beats a haneman that changes nothing.
-66b34f2d	<strong>4th gets more expensive as you climb.</strong> The gap between 3rd and 4th is 15 at the mildest penalty and 30 at the harshest. The higher you go, the more avoiding last matters compared with chasing first.
-8ebe0c54	<strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, for better and for worse.
 f998a1f7	South 4: three ways to pass
 25ea367d	Before the last hand is dealt, work out the gap to the player just above you. There are three ways to pass, and each needs a different hand:
 fefd3b9c	<strong>Ron on someone else:</strong> you only gain the hand's value. It asks for the most expensive hand but is the most realistic. RB1 recommends using it as your benchmark.
@@ -1484,7 +1434,6 @@ b51db74d	<strong>Ron on that very player:</strong> the gap closes by double. Don
 b54416a8	Numbers worth memorizing, as a non-dealer:
 e700c61b	Gap closed vs non-dealer
 af7881ad	Gap closed vs dealer
-04bb25ad	Each honba adds 400. Based on RB1 tables 10.1–10.4; in Hololive Mahjong 4 han 30 fu is already mangan.
 903a0be0	Before that: South 3 is when you fix the gap
 db413103	<strong>Behind:</strong> bring the gap <strong>under 10000</strong> before South 4. That is one mangan tsumo.
 52df6737	<strong>Ahead:</strong> push the gap <strong>over 10000</strong>, or over 12000 if you will be the dealer in South 4.‹1›[RB1 §10.2]‹/1›
@@ -1502,8 +1451,6 @@ bbbfd902	If one hand can't close the gap, keep it from growing and try to keep t
 30523780	Practice A · What hand do you need?
 7cc465a8	South 4, you are a non-dealer. Work it out first, then check with the tool above.
 d6ce7e50	Practice B · Decisions by placement
-9161ac42	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br>‹2›Holojan ranks: ‹3›holojong.com — ランク一覧‹/3› (a fan site, updated 2026-12-24; points for Silver and above aren't available yet), and your screenshots of the in-game rules.‹/2›
-942700e6	<strong>Help me finish this lesson.</strong> When you unlock the Silver room, screenshot its ランクポイント変動 table. And tell me which rank you are aiming for: B, A or S?
 2a8757ef	Previous: ‹1›Lesson 11 · Bad hands‹/1› · Next: ‹2›Lesson 13 · Advanced efficiency‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 2ca7c997	Leading, with a yakuhai pair
 18c4bafb	In the first hand this is cheap and slow. In the last hand while you are first, 1000 points is the most beautiful hand in the world.
@@ -1539,7 +1486,6 @@ cb49d781	You are 2nd, 3300 behind 1st. Tenpai with pinfu and a good wait, worth 
 28f5e6ea	South 4 ends. You lead with 29000 and nobody has 30000. What happens?
 4f813234	Play goes on into West
 e295ba9e	You finish in first place
-1af1d672	Holojan rule: 30000 is needed to finish. The game stops when someone reaches it.
 2beee1ee	South 4, you are 1st, 15200 ahead of 2nd, both non-dealers. Someone riichis and you are 1-shanten.
 d0250a17	Push until tenpai
 bacaefaf	Even a haneman tsumo can't pass you. Only dealing in costs you first.
@@ -1553,7 +1499,6 @@ ae185d19	South 4, you are 3rd, 14000 behind 2nd and 900 ahead of last. A cheap h
 3bd20c85	Win cheap, hold 3rd place
 f99fc0b8	Break it, chase haneman
 5f9da7fb	Dropping from 3rd to 4th costs 15–30 rank points. Hold on to what you have.
-831bf4dd	In tonpuu, which win is worth more for your rank?
 6e456c0c	1000 points, one place higher
 5ed9e0a6	8000 points, same place
 233db519	One place is about +20, plus +1 for the score, versus +8.
@@ -1592,7 +1537,6 @@ b72c4884	<strong>Exception:</strong> if that lone tile can add 3 han or more, ke
 b85ee055	Practice A · Principles
 f2c4d136	Turn 7, no riichi yet. On some hands the course disagrees with the machine, which only counts ukeire. Ask yourself: "once I'm tenpai, what am I waiting on?".
 f7dc98f2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §3.2.5–3.2.7 (the pair, perfect 1-shanten, pages 58–62) and §5.3 (safe tiles, pages 125–127). <br>‹2›Daily practice: ‹3›Mahjong Efficiency Trainer‹/3›.‹/2›
-4e68f9c0	<strong>Something unclear? Ask.</strong> Paste your 1-shanten hand in mpsz and I'll compute both numbers. Or enter it yourself in the analyzer in Lesson 14.
 3cbdf660	Previous: ‹1›Lesson 12 · Placement strategy‹/1› · Next: ‹2›Lesson 14 · Self-review‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
 88617920	Keeping the spare
 c1e2b551	it hurts at riichi time
@@ -1712,7 +1656,6 @@ f5a3ce8a	<strong>Separate decisions from results.</strong> Pushing correctly by 
 7538fb55	Your mistake journal
 c0983d64	Mortal AI: what it can and can't review
 5b814c53	At ‹1›mjai.ekyu.moe‹/1›, the Mortal AI grades every discard you made, free, in under 10 seconds. It accepts four-player games from <strong>Tenhou, Mahjong Soul, Riichi City and Hime Mahjong</strong>.
-d36f8083	<strong>Hololive Mahjong is not on the list</strong> (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.
 169f80c5	Results look roughly like this (a made-up example). The first row deserves your attention, not the second:
 9e2adfa7	AI chose
 fa44b1cf	AI confidence
@@ -1724,13 +1667,9 @@ a3b53366	Skip
 3c35c53e	Same choice
 f6f96f8f	How to read the results without getting lost:
 e27d238f	Start where <strong>you and the AI differ and the AI is very sure</strong> (its choice has π near 100%, yours near 0). Skip the places where the AI hesitates too.
-b6b57b45	The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, send it to me.
 c5b74f9c	<strong>Ignore the rating</strong> of a single game. The author says that number swings a lot and isn't a reliable measure of skill.‹1›[mjai-reviewer FAQ]‹/1›
-c63527bd	The AI is trained on Tenhou's rank points, where 4th is punished very hard. In Holojan's Bronze room you may play a little more aggressively than it does.
-9d79ffcb	A 3–5 hour weekly schedule
 2cdab5de	Task
 84864ffd	Time
-21a4aa45	Play ranked, screenshot when unsure
 a09dd262	2–3 hours
 679953d6	Review 2 games, fill in the journal
 ff3d3794	30 minutes
@@ -1741,7 +1680,6 @@ f48d3c79	Sixteen questions mixed from all 13 lessons. 13 or more correct means y
 f2ebe550	Final test B · Which tile do you cut?
 d414a89e	Final test C · Folding properly
 21d61ddf	Final test D · Call or not?
-4e2ea95c	<strong>You have finished the course.</strong> Go to the index, press "Copy results to send to your teacher" and paste them into the chat, with your mistake journal if you have one. From there I'll write lessons for your exact weak spots, based on real games instead of a book.
 6541fdce	<strong>Sources</strong> ‹1›mjai.ekyu.moe‹/1› · ‹2›mjai-reviewer FAQ‹/2›. <br>‹3›Where to go next: the rest of ‹4›Riichi Book 1‹/4› (§7.3 dama exceptions, §9.3 kan) and ‹5›Path of Houou‹/5›.‹/3›
 b1fb3fef	Previous: ‹1›Lesson 13 · Advanced efficiency‹/1› · ‹2›Reference‹/2› · ‹3›Index‹/3›
 a90bd98d	Non-dealer, tenpai on a kanchan, riichi only, no dora.
@@ -1756,7 +1694,6 @@ e975bd58	3s and 5s
 ced03ced	A 4 wall saves 2 and 3 (lesson 8).
 2756d3cd	An opponent chiis 678p, then cuts 4s from the hand. Which area is dangerous?
 4a76ecb4	Chii then a different suit: the wait is next to that tile (lesson 8).
-cced2b68	A 3-han hand gets 1 more han in Hololive Mahjong. From 3900 to what?
 ef2b7d34	4 han 30 fu is mangan thanks to kiriage (lesson 6).
 1ec21a6e	South 4, you are 2nd, 9800 behind 1st (a non-dealer). What do you need to ron someone else?
 48c2d137	8000 doesn't cover 9800. A mangan tsumo would: it closes 10000 (lesson 12).
@@ -1792,7 +1729,6 @@ b84b2e19	It locks in a yaku (ittsu, honitsu…). ‹1/›
 e67f5bf4	What opening costs
 837a890c	Lost
 bf366e89	Lose 1 han
-09b893f4	Yakuhai, tanyao (Hololive Mahjong allows open tanyao), toitoi
 e4f35360	Before you press the button
 33bf3b75	Will I have a yaku after the call?
 0f844154	What do I cut afterwards? If you don't know, don't call.
@@ -1873,7 +1809,6 @@ ba7009ac	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, ch.8 (§8.2–8.4); 
 f8ce1bfe	Reference · Five blocks
 cdf87cc5	‹1›← Course‹/1› · Taught in: ‹2›Lesson 1‹/2›
 90733ea1	Five blocks: reference
-a5de6626	Print it and keep it by the screen while playing Hololive Mahjong.
 e716fae9	mpsz notation
 b857fd3b	<code>m</code> = man (萬), <code>p</code> = pin (●), <code>s</code> = sou (索), <code>z</code> = honors. <code>0</code> = red five.
 550138d9	‹1/› East
@@ -1934,7 +1869,6 @@ c92cd9af	Hand value: reference
 60c1fd91	Score benchmarks, and when to trade speed for han.
 5ff55127	Ron points (30 fu)
 e1139138	40 fu (closed hand with a closed triplet / bad wait): 1300 · 2600 · 5200 · mangan.
-a44447ad	<strong>Hololive Mahjong:</strong> 切り上げ満貫 is on by default: 4 han 30 fu and 3 han 60 fu = mangan (8000 / 12000). Mahjong Soul: 7700 / 11600.
 663832fc	1–3 han: 1 more han ≈ ×2 points → worth losing a few ukeire tiles.<br> Already 4 han (7700): go for speed.<br> Equal ukeire → choose value. Large difference → choose speed.
 50b58f17	The easiest han
 916b6c2a	Dora, red fives
@@ -1959,7 +1893,6 @@ c551affd	Types of 1-shanten: reference
 90c06e9c	‹1›← Course‹/1› · Taught in: ‹2›Lesson 12‹/2›
 49f42a7b	Placement and the last hand: reference
 7b9dee14	Work out the gaps before South 4 is dealt.
-1c4624f3	Hololive Mahjong rank points (Bronze, 4 players)
 15bd2131	base + uma + (final score − 25000) ÷ 1000, rounded up
 538ac4cc	Base, tonpuu
 19bddc03	−5 to −20
@@ -1976,7 +1909,6 @@ fde044db	Before South 4: if behind, get under 10000; if ahead, get over 10000 (1
 274dc0dc	If nobody has 30000, the game isn't over.
 56eda547	Below 0 is tobi: the game ends at once.
 5f4cef9a	Leading in the last hand: any win will do, just don't deal in.
-f70db67a	Source: ‹1›Riichi Book 1‹/1›, ch.10; ‹2›holojong.com‹/2›; screenshots of the in-game rules.
 4ff0753a	Reference · Reading discards
 ef364a39	‹1›← Course‹/1› · Taught in: ‹2›Lesson 9‹/2›
 7ff5b6f3	Reading discards: reference
@@ -2027,13 +1959,11 @@ b63386a4	Many tiles would clearly improve the hand.
 6a622845	Enter the hand in the ‹1›analyzer‹/1›. More than 4 tiles off with no reason: write it down.
 91cb0423	At most 3 mistakes. After 10 games, review the lesson for your most common one.
 7de37cd9	Grade decisions, not results.
-347ea488	‹1›mjai.ekyu.moe‹/1›: Tenhou, Mahjong Soul, Riichi City, Hime Mahjong. Not Hololive Mahjong. Four-player hanchan only.
 6e926b02	Only look where the AI is very sure and you differed. Ignore the rating.
 45830ee7	Source: ‹1›mjai-reviewer FAQ‹/1›.
 c26fe94f	Reference · All yaku
 04c6ba83	‹1›← Course‹/1› · Taught in: ‹2›Lesson 7‹/2›
 7e6a7222	All yaku: reference
-9d18a943	Hololive Mahjong rules (same as Mahjong Soul). Han shown as "closed / open"; "—" means not allowed when open.
 b37b2052	Group 1 · The backbone
 b8b25601	Closed tenpai, bet 1000, declare
 772a7e2c	Closed hand draws its winning tile
@@ -2070,8 +2000,6 @@ e4f3574e	Three wind triplets + a pair of the fourth · four wind triplets<br>‹
 6b190b16	1112345678999 in one suit + 1 more of that suit, closed<br>‹1/›
 bbaa79c1	Four kans<br>‹1/›
 b2b385da	Dealer wins on the deal · non-dealer tsumo on the first turn (before any call)
-284678c7	What is different in Hololive Mahjong (ホロじゃん)?
-3cc8361f	Compared with the in-game 役一覧 (screenshots from 2026-11-26): <strong>every yaku, its han and its open reduction are the same as in Mahjong Soul</strong>, including open tanyao, red fives in 5m, 5p and 5s, 4 double yakuman and nagashi mangan. The differences:
 93e55c7b	<strong>切り上げ満貫 is on by default:</strong> 4 han 30 fu and 3 han 60 fu = mangan (see the ‹1›hand value reference‹/1›).
 6147aaee	<strong>ローカル役 (local yaku)</strong> exist only in rooms that enable them: オープン立直 (riichi with an open hand, +1 han; a ron on a player without riichi is yakuman), 三色通貫 (123-456-789 across three suits, 2 / 1 han), 三連刻 (three consecutive triplets, 2 han). Ranked rooms don't use them.
 772ce0c6	Not yaku
@@ -2123,7 +2051,6 @@ eeadde1d	6-han yaku (open: 5): exactly one suit, no honors.
 7dfe222d	2-han yaku (open: 1): the runs 123-456-789 in one suit.
 26e7e91e	2-han yaku (open: 1): every set and the pair contain a 1, 9 or honor.
 b8533956	1 han per triplet: dragons (Haku, Hatsu, Chun), the round wind, or your seat wind.
-d4b85113	1-han yaku: only tiles 2–8, no 1s, 9s or honors. Hololive Mahjong allows it open.
 77601b8d	2-han yaku: all 4 sets are triplets (called or closed).
 07d6e584	2-han yaku (closed only): 7 different pairs.
 a5ef594d	Yakuman: 13 different 1/9/honor tiles, with one of them paired.
@@ -2185,7 +2112,6 @@ c39f0d64	Discarding a tile from inside the hand and keeping the drawn one: the h
 47f5d13b	Discarding the tile just drawn: the hand didn't change.
 cf7651f4	Throwing early a tile that will be dangerous later, while it is still safe.
 2cd6182e	Tenpai in form: the shape is complete but may have no yaku. It still counts as tenpai on a draw.
-a2d06733	Bonus or penalty by final placement. Hololive Mahjong: +15, +5, −5, −15.
 609e2d77	Someone drops below zero: the game ends at once.
 0bb6e6b5	Repeat counters from dealer wins or draws. Each adds 300 points to a win.
 732f0fdd	"The outside": a tile further from 5 than one the riichi player cut early (early 3s → 1s, 2s fairly safe). Less reliable than suji.
@@ -2258,13 +2184,11 @@ b6b3c938	Guess hands from what they throw
 464ad912	Bad hands
 8afe63ba	Run, value or defend
 b517313b	Placement strategy
-e0dd7690	Rank points, last hand, sudden death
 24449be2	Advanced efficiency
 bb422592	Which 1-shanten gives good waits
 852ee544	Self-review
 f175d3f7	Hand analyzer, mistake journal, final test
 36970df4	Course index
-c71b013f	Riichi rank-up
 37f4c79d	Options
 09ae248e	Tile numbers
 2559ef1e	Sound
@@ -2274,7 +2198,6 @@ d0249e76	Practice
 ce5734a5	Try it
 68849805	Theory
 804925fa	Go to section
-777b57e9	Practice $1
 439e82c0	Go to lesson
 b70f9f61	Back to index
 c211a717	East
@@ -2390,7 +2313,6 @@ a07b5fea	Nobody is skipped.
 b88be798	Try another tile
 3b14db31	Red five
 c75f2559	Stack han into points
-d368acaf	Closed hand, ron, 30 fu, Hololive Mahjong rules. Click to add, click a block in the column to remove it.
 0fb06103	‹1›0‹/1›<span>points</span>
 9917eed8	Clear
 66919d69	The column is empty. Start with Riichi.
@@ -2492,8 +2414,6 @@ b6bef1f1	0 (just dealt)
 d9f9957e	<strong>There is time.</strong> Build the hand normally.
 da29eb73	<strong>Borderline.</strong> Only continue if the hand is expensive or you can call to speed up. Start holding a safe tile or two.
 7f287220	<strong>Almost no time.</strong> Change the goal: don't deal in. Keep honors that are already out, and throw dangerous middle tiles before anyone riichis.
-fc8ebccd	How many rank points is this game worth?
-e904ad0b	Bronze room, 4 players. Choose a place and drag the final score.
 701f5828	Rank points
 99a4fca4	<label>Final score ‹1/› ‹2/›</label><label>4th penalty: ‹3/› ‹4/›</label>
 f737f293	<span>Place
@@ -2502,7 +2422,6 @@ b5c071d5	base,
 e6fa6515	rank points, the same as
 d3feb1a7	000 table points.
 3e716988	South 4: what hand do you need to pass?
-285ff863	Enter the scores from your game. It finds the smallest hand for each way of winning, using Hololive Mahjong rules.
 5fe4c314	Right player
 29eff01e	Opposite player
 c8b3d56a	Left player
@@ -2574,7 +2493,6 @@ e2a71a14	Write down at most 3 mistakes per game. After 10 games, the longest bar
 42652b73	What happened? E.g. E3, held non-suji 5s, dealt into a mangan
 6382ed21	Describe the mistake
 1e881842	Add mistake
-cb74569b	Copy journal to send to your teacher
 670ace2f	Riichi mistake journal⏎
 e1ce6922	No mistakes yet. Choose a type, write one sentence, press Add mistake.
 a530c97e	remove
@@ -2607,3 +2525,90 @@ ce3dcb8a@widgets2.js	You have
 a3b53366@calls.js	Pass
 a3b53366@widgets.js	Pass
 ad35b2da	Tiếng Việt
+9feaf022	Riichi level-up
+af8a5407	One tile per turn.<br>Cut the right one, level up.
+5be40020	A free riichi mahjong course for everyone, whichever game you play, online or at a real table. The tiles are already dealt, so go ahead and play.
+785dd00b	Copy results
+6a4a1880	Who is this course for?
+471a5528	For people who know the basic rules: you can build 4 sets and a pair, you have played a few hands, and you want to play more solidly. Choosing discards, riichi, defense and calling work the same in Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong or at a real table. Where rules differ, the lesson says so.
+6786e909	Don't know the rules yet? Start with ‹1›Path of Houou's beginner guide‹/1› (free, in English) or play the tutorial in any riichi game, then come back to Lesson 1.
+c030aa6e	Go from 1 to 14; each lesson opens with a few review questions. One or two lessons a week fits 3–5 hours, mixed with real games. If you already play regularly and tend to lose places in the last hand, read ‹1›Lesson 12‹/1› first: it changes results the fastest.
+5e04ea6e	Every advanced topic — when to open your hand (pon/chii), how to play bad hands, when to fold — assumes you already know <em>automatically</em> which tile in your hand is spare. If you still have to think "what do I cut?" every turn, there is no room left for reading opponents or counting points.
+48e55d00	<strong>Try it in a real game.</strong> Play one hand, and before every discard count your blocks in your head. If you can't keep up on some turn, take a screenshot and enter that hand into the analyzer in ‹1›Lesson 14‹/1›.
+57291752	This matters because the quality of your wait decides how many hands you win once you have declared riichi.
+ca29e244	<strong>Try it in a real game.</strong> Over your next three hands, look for a 3456 or 3445 shape. Did you keep it or break it? If you can say why, you've got this lesson.
+1862a807	Riichi Book 1 calls riichi a <strong>"low-risk, high-return"</strong> attacking tactic, and treats staying damaten for no reason as one of the two biggest mistakes in riichi mahjong.‹1›[RB1 §7.1, §7.3]‹/1› When you riichi, opponents must slow down or fold. They reach tenpai less easily, so you get more draws and deal in less often. Newer players tend to make both mistakes: declaring riichi on worthless hands with terrible waits, and staying dama on hands that deserve riichi.
+323dab98	RB1 §7.3 lists five cases. The two most common: (a) the hand is <strong>already expensive, 7700 or more</strong>, without riichi (when playing with red fives), and has a yaku to ron with; (b) you are <strong>far ahead in the last hand</strong> and riichi would give others a chance to pass you.
+7bbdabb7	<strong>Try it in a real game.</strong> Every time you reach tenpai, count how many riichi conditions you meet before pressing the button. After the game, look back at the times you chose dama: was each one really an exception?
+1101ef17	Finishing 4th costs more than the points on the table: most rules also take away placement points (uma), and many end the game as soon as someone drops below zero. The stronger your opponents, the more your losses come from dealing into someone else's expensive hand. Defense is also required before learning <strong>calling</strong> and <strong>bad hands</strong>: open hands and bad hands are both weak against riichi, so you must know when to run and how.
+7139212d	<strong>Try it in a real game.</strong> Next time someone riichis, say "push" or "fold" right away with two conditions as your reason. If you fold, fold completely: from then on, cut only the safest tile.
+b9564b3f	<strong>Decide before the tile comes.</strong> Online games usually give you only a few seconds per turn, plus a small reserve for the hand. Before each turn, ask yourself: which tiles would I call, and what would I cut afterwards? If you can't name the discard, you usually shouldn't call. If your game has a button to turn calls off, use it once you've decided to stay closed.
+ccf92e6a	<strong>Try it in a real game.</strong> Take a screenshot whenever a pon/chii button appears and you hesitate. After the game, answer three questions: where is the yaku, what do I cut afterwards, and how many steps faster is it?
+7c1c4654	An open hand without a yaku <em>can't ron, and can't tsumo either</em>. Common yaku for open hands: yakuhai, tanyao (most rules allow it open), toitoi, honitsu.
+75132e41	<strong>Rules differ from place to place: kiriage mangan (<em>切り上げ満貫</em>).</strong> With this rule on, 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. A non-dealer gets 8000 instead of 7700, the dealer 12000 instead of 11600. So going from 3 to 4 han gains +4100, while going from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding) to show the doubling clearly.<br><strong>Rounds up:</strong> WRC and EMA tournament rules, Hololive Mahjong. <strong>Doesn't:</strong> Tenhou, Mahjong Soul. Anywhere else, check the room's rules. Exercises in this course say when rounding applies.
+25fec3ca	With kiriage mangan (WRC, EMA)
+bbf8ffdd	No rounding (Tenhou, Mahjong Soul)
+67d0ac38	<strong>Try it in a real game.</strong> At tenpai, guess your han and points before you win, then compare with the game's result screen. Wherever you were off is what to review.
+1f0d06bb	About 8000, double
+0e4daf41	3 han 3900 → 4 han 30 fu: 7700, or 8000 with kiriage mangan. One han here is about double the points.
+8baf8a7e	With kiriage mangan, your hand is 4 han 30 fu. What does 1 more han do?
+78068053	<strong>Try it in a real game.</strong> Look at your first 13 tiles and name the one or two yaku the hand is closest to. If you forget a yaku, tap or hover over its name anywhere in the course to see an example.
+b422a3b0	3900 to about 8000
+127a16db	1–4 han: each han roughly doubles the score. 4 han 30 fu is 7700, rounded up to 8000 with kiriage mangan (lesson 6).
+6812bdfd	Every tile is 2–8: tanyao. Most rules allow it with an open hand (喰いタン あり).
+097b5a60	Open hands are very common when the rules allow open tanyao and red fives, as most online games do. An open 4 han 30 fu hand is already 7700, or 8000 with kiriage mangan (Lesson 6). Someone who pons a dragon and holds a red five may be more expensive than you think.
+44b983c6	Tips for when you only have a few seconds
+d3eebca1	<strong>Try it in a real game.</strong> Next time you face a riichi, take a screenshot showing every discard pile and your hand. After the game, count kabe number by number and rank the tiles you held. Was the tile you cut the safest one?
+2d87297a	Open honitsu + yakuhai is already 3 han; 1 dora makes it 4 han: 7700 or mangan.
+f7614dfa	With kiriage mangan, a non-dealer rons with 4 han 30 fu. How many points?
+3949df1b	Kiriage mangan: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6).
+e9b34250	With kiriage mangan. A non-dealer has ponned Hatsu, is building a sou honitsu and has 1 dora. How much if they win?
+062939c4	Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700; with kiriage mangan it becomes 8000.
+4e733d42	Tenhou dims tsumogiri tiles. If your game doesn't mark them, or you play at a real table, watch where the tile leaves the hand: the tile set apart at the right edge is the one just drawn.
+903681d4	<strong>Try it in a real game.</strong> Take a screenshot of a confusing discard pile and write down your guess. When the opponent shows their hand at the end, compare: which signs were right, and which fooled you?
+9928d51c	Open honitsu with a yakuhai triplet and 1 dora. Non-dealer, with kiriage mangan: how many points?
+1026a0b6	<strong>Try it in a real game.</strong> For the first three hands of your next game, choose a direction on turn 1 and write it down. At the end of the hand, see whether you changed it, and why.
+da5de185	The course dealt 61,716 random hands by computer and measured their shanten at the start:
+69795b64	Most online rules accept <strong>keishiki tenpai</strong>: tenpai without a yaku still counts. So in the last 3–4 turns you can chii/pon <em>without a yaku</em>, as long as it gets you to tenpai.
+a9fddd32	<strong>Try it in a real game.</strong> Write down your three worst starting hands this week: which plan you chose and how it went. Not dealing in with a bad hand already counts as success.
+e903bc14	A game doesn't count how many hands you won. It counts where you stand when it ends.
+9508ce0f	~35 minutes · Review lessons 9–11 → placement points → what South 4 requires → when leading → 12 questions
+56ed88f6	Why placement matters more than points
+960131ce	Almost every riichi ruleset rewards and punishes final placement, through what is called <strong>uma</strong>. The amounts differ from place to place. Tenhou looks only at placement; your table points don't affect your rank points. Mahjong Soul and Hololive Mahjong add up both placement and final score.
+34ee4a38	An example with real numbers: Hololive Mahjong
+cf7af62a	In other games the numbers differ, but the three takeaways below still apply.
+307177b0	Ranks go from <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player ranks are separate. The Bronze room is for D to C++; from B up you move to a higher room.‹1›[holojong.com]‹/1›
+78745682	The in-game table lists "base rank points": tonpuu +20 / +10 / 0 / −5 to −20, and hanchan doubles them. But the real result adds two more parts. holojong.com has four real tonpuu results, and all four fit one formula:
+9a183368	This course worked the formula out from the four results of one game; the game doesn't publish it. Other rooms may calculate differently.
+dd548fcd	<strong>4th gets more expensive as you climb.</strong> The gap between 3rd and 4th is 15 at the mildest penalty and 30 at the harshest. The higher you go, the more avoiding last matters compared with chasing first.
+6801cf29	<strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, whether you win or lose.
+e988be33	Each honba adds 400. Based on RB1 tables 10.1–10.4; with kiriage mangan, 4 han 30 fu is already mangan.
+0c2be303	<strong>Main source worth reading</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br>‹2›Example figures: ‹3›holojong.com — ランク一覧‹/3› (a player-made site, updated 24 Dec 2026; no figures yet for Silver and above), and the in-game rules table.‹/2›
+3f05aa99	<strong>Try it in a real game.</strong> Before the last hand is dealt, work out what hand you need to gain a place, and how many points you can lose before dropping one.
+21df0fe3	Common rule in online games: 30000 is needed to finish. The first to reach it ends the game.
+340d4d17	Using the example in this lesson, which hand is worth more in a tonpuu?
+1cf5b932	<strong>Try it in a real game.</strong> Enter one of your 1-shanten hands into the analyzer in ‹1›Lesson 14‹/1› and compare two numbers: how many tiles it accepts, and how many of those lead to a good wait.
+b39de1c2	<strong>Is your game not on the list?</strong> Hololive Mahjong is one example (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.
+b3b14da0	The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, ask in a riichi community with a screenshot of the situation.
+dd6c1784	The AI is trained on Tenhou's rank points, where 4th is punished very hard. If 4th costs less where you play, you may play a little more aggressively than it does.
+717a9434	Suggested schedule: 3–5 hours a week
+2cf8df21	Play real games, screenshot when unsure
+14ed1f2c	<strong>You have finished the course.</strong> From here on, your own games are the textbook: play, review, write down mistakes. Every 10 games, look at the longest bar in your journal and go back to that lesson.
+0df4b8fa	With kiriage mangan. A 3-han hand gets 1 more han. From 3900 to what?
+2b43f12e	Yakuhai, tanyao (most rules allow it open), toitoi
+502aa4a0	Print it and keep it by the screen while you play.
+e9096298	<strong>Kiriage mangan (切り上げ満貫):</strong> 4 han 30 fu and 3 han 60 fu = mangan (8000 / 12000). Used by WRC and EMA rules and Hololive Mahjong. Not in Tenhou or Mahjong Soul: 7700 / 11600.
+15e6c01d	Example of ranking points: Hololive Mahjong (Bronze, 4 players)
+8f41bbb7	Source: ‹1›Riichi Book 1‹/1›, ch.10; ‹2›holojong.com‹/2›; the in-game rules table.
+f3b2897f	‹1›mjai.ekyu.moe‹/1›: Tenhou, Mahjong Soul, Riichi City, Hime Mahjong. Four-player hanchan only.
+a5d89aad	Riichi rules common in online games. Han shown as "closed / open"; "—" means not allowed when open.
+184d179c	If you play Hololive Mahjong (ホロじゃん)
+1fd3b0a2	Compared with the in-game 役一覧 (26 Nov 2026): <strong>every yaku, its han and its open reduction are the same as in Mahjong Soul</strong>, including open tanyao, red fives in 5m, 5p and 5s, 4 double yakuman and nagashi mangan. The differences:
+d8ba0e15	1-han yaku: only tiles 2–8, no 1s, 9s or honors. Most rules allow it open.
+9477c4b4	Bonus or penalty by final placement. The amounts depend on the rules, for example +15, +5, −5, −15.
+53f92a42	Uma, last hand, sudden death
+a3082060	Closed hand, ron, 30 fu, with kiriage mangan. Click to add, click a block in the column to remove it.
+d9497a4c	How many ranking points is a game worth?
+4bc02a81	Example from Hololive Mahjong, Bronze room, 4 players. Choose a place and drag the final score.
+7cd0cf34	Enter the scores from your game. It finds the smallest hand for each way of winning, with kiriage mangan.
+4cf0278f	Copy journal

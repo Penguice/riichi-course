@@ -8,13 +8,13 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -90,9 +90,7 @@
 <br><span class="meta">Chiến lược theo yaku: <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, chương 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Tỷ lệ yaku trong tay mở: <a href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">Path of Houou — Yaku rates by hand type</a>.</span>
 </div>
 
-<div class="callout ask">
-<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "sao pinfu cần chờ ryanmen?" hay "tay này có chanta không?". Mẹo: rê chuột vào tên yaku bất kỳ trong khoá học để xem định nghĩa. Bài 8 là <strong>Phòng thủ 2</strong>.
-</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Nhìn 13 lá đầu ván, nêu một hoặc hai yaku mà tay gần nhất. Quên yaku nào thì chạm hoặc rê chuột vào tên của nó trong khoá học để xem ví dụ.</div>
 
 <footer>
 Trước: <a href="0006-hand-value.html">Bài 6 · Tăng giá trị tay</a> · Tiếp theo: <a href="0008-defense-2.html">Bài 8 · Phòng thủ 2</a> · <a href="../reference/yaku.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -142,7 +140,7 @@ MJ.yakuMorph(document.getElementById("morph"));
 
 MJ.mcq(document.getElementById("review"), [
   { q: "Tay đang 3 han. Thêm 1 han nữa thì điểm (nhà con) thay đổi thế nào?",
-    opts: ["3900 lên 8000", "3900 lên 5200"], answer: 0, why: "1–4 han: mỗi han gần như nhân đôi. Hololive Mahjong còn làm tròn 4 han 30 fu lên 8000 (bài 6)." },
+    opts: ["3900 lên khoảng 8000", "3900 lên 5200"], answer: 0, why: "1–4 han: mỗi han gần như nhân đôi. 4 han 30 fu là 7700, làm tròn thành 8000 nếu có kiriage mangan (bài 6)." },
   { q: "Tay rẻ, gọi xong vẫn 2-shanten với kanchan. Có nên pon?",
     opts: ["Không: rẻ và chậm", "Có: gọi là nhanh hơn"], answer: 0, why: "Quy tắc không gọi số 1 (bài 5)." },
   { q: "Hai lá chữ lẻ bằng ukeire: Bạch và Bắc (bạn ngồi Nam, ván Đông). Tay hướng pinfu, chưa có đôi. Bỏ lá nào?",
@@ -159,7 +157,7 @@ MJ.mcq(document.getElementById("identify"), [
     why: "Có bộ Bạch nên không thể có tanyao. 1 han." },
   { q: 'Đã chii 345m, ron.<span data-hand="678p 234s 666s 55m 345m" data-small></span>',
     opts: ["Tanyao (mở), 1 han", "Không có yaku nào"], answer: 0,
-    why: "Mọi lá đều 2–8: tanyao. Hololive Mahjong cho tanyao khi tay mở (喰いタン あり)." },
+    why: "Mọi lá đều 2–8: tanyao. Hầu hết luật cho tanyao khi tay mở (喰いタン あり)." },
   { q: 'Tay kín, không riichi, tự bốc <span data-tile="2p"></span> (chờ đơn 2p).<span data-hand="123m 456m 789m 345s 22p" data-small></span>',
     opts: ["Ittsu + menzen tsumo, 3 han", "Chỉ ittsu, 2 han"], answer: 0,
     why: "Ittsu kín 2 han + menzen tsumo 1 han. Không có pinfu vì chờ đơn (tanki)." },

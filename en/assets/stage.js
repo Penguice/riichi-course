@@ -210,7 +210,7 @@
     ["0005-calling", "Calling", "When to pon, chii, or let it go", "777z"], ["0006-hand-value", "Raising hand value", "Stack han, read the score table", "340p"],
     ["0007-yaku-map", "Yaku map", "Recognize yaku, choose a direction", "567z"], ["0008-defense-2", "Defense 2", "Kabe, weaving, reading open hands", "333s"],
     ["0009-reading-discards", "Reading discards", "Guess hands from what they throw", "8m3s6m"], ["0010-hand-direction", "Choosing a direction", "Standard, chiitoitsu, toitoi, honitsu", "11m99p"],
-    ["0011-bad-hands", "Bad hands", "Run, value or defend", "1m5p4z"], ["0012-placement", "Placement strategy", "Rank points, last hand, sudden death", "1234z"],
+    ["0011-bad-hands", "Bad hands", "Run, value or defend", "1m5p4z"], ["0012-placement", "Placement strategy", "Uma, last hand, sudden death", "1234z"],
     ["0013-advanced-efficiency", "Advanced efficiency", "Which 1-shanten gives good waits", "667s"], ["0014-self-review", "Self-review", "Hand analyzer, mistake journal, final test", "0m0p0s"]
   ];
   var getProg = function () { try { return JSON.parse(localStorage.getItem("mj-progress") || "{}"); } catch (e) { return {}; } };
@@ -218,7 +218,7 @@
   function chrome() {
     var cur = (location.pathname.match(/(\d{4}-[^/.]*)/) || [])[1], prog = getProg();
     var bar = h("div", "topbar"), in_ = h("div"); bar.appendChild(in_);
-    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Course index"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi rank-up")); in_.appendChild(home);
+    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Course index"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi level-up")); in_.appendChild(home);
     var nav = h("nav"); nav.setAttribute("aria-label", "Lessons");
     LESSONS.forEach(function (l, i) {
       var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), i + 1); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Lesson " + (i + 1) + ": " + l[1]; nav.appendChild(a);

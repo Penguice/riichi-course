@@ -136,7 +136,7 @@
   var UMA = [15, 5, -5, -15];
   function rankPoints(place, score, hanchan, base4) { var b = (hanchan ? [40, 20, 0] : [20, 10, 0]).concat(-base4)[place - 1], s = Math.ceil((score - 25000) / 1000 - 1e-9); return { base: b, uma: UMA[place - 1], soten: s, total: b + UMA[place - 1] + s }; }
   function rankPt(root) {
-    var g = head(root, "How many rank points is this game worth?", "Bronze room, 4 players. Choose a place and drag the final score.");
+    var g = head(root, "How many ranking points is a game worth?", "Example from Hololive Mahjong, Bronze room, 4 players. Choose a place and drag the final score.");
     var setG = MJ.gauges(g, ["Rank points"]), place = 2, score = 26000, han = false, b4 = 10, ctl = h("div", "chips"), sl = h("div", "row mid"), bars = h("div", "ptbars"), say = h("div", "say"), pb = [];
     [1, 2, 3, 4].forEach(function (p) { var b = btn("Place " + p, "ghost", function () { place = p; draw(); }); pb.push(b); ctl.appendChild(b); });
     var hb = btn("Hanchan", "ghost", function () { han = !han; b4 = han ? 20 : 10; r[1].max = han ? 40 : 20; r[1].min = han ? 10 : 5; r[1].value = b4; draw(); }); ctl.appendChild(hb);
@@ -169,7 +169,7 @@
     return out;
   }
   function lastHand(root) {
-    head(root, "South 4: what hand do you need to pass?", "Enter the scores from your game. It finds the smallest hand for each way of winning, using Hololive Mahjong rules.");
+    head(root, "South 4: what hand do you need to pass?", "Enter the scores from your game. It finds the smallest hand for each way of winning, with kiriage mangan.");
     var N = ["You", "Right player", "Opposite player", "Left player"], sc = [22900, 25100, 13000, 39000], dealer = 3, row = h("div", "scores"), out = h("div", "ovt"), say = h("div", "say"), pre = h("div", "row mid"), inp = [], rk = [], db = [];
     N.forEach(function (n, i) { var d = h("div", "pl", "<b>" + n + "</b><small></small>"), x = h("input"), b = btn("Dealer", "ghost", function () { dealer = i; draw(); }); x.type = "number"; x.step = 100; x.setAttribute("aria-label", "Score of " + n.toLowerCase()); x.oninput = function () { sc[i] = +x.value || 0; draw(true); }; d.appendChild(x); d.appendChild(b); row.appendChild(d); inp.push(x); rk.push(d.children[1]); db.push(b); });
     [["3rd, very close", [22900, 25100, 13000, 39000], 3], ["Last, 1800 behind", [18200, 35000, 26800, 20000], 1], ["2nd, 9500 behind", [27000, 20000, 16500, 36500], 1], ["Leading under 30000", [28500, 26000, 24500, 21000], 2]].forEach(function (p) { pre.appendChild(btn(p[0], "", function () { sc = p[1].slice(); dealer = p[2]; draw(); })); });
@@ -249,7 +249,7 @@
     CAT.forEach(function (c, i) { chips.appendChild(btn(c[0], "ghost", function () { cat = i; pressed(chips, i); })); }); pressed(chips, 0);
     function add() { L.unshift({ c: cat, t: inp.value.trim(), at: Date.now() }); inp.value = ""; save(); MJ.clack(); draw(); }
     inp.onkeydown = function (e) { if (e.key === "Enter") add(); }; form.appendChild(inp); form.appendChild(btn("Add mistake", "go", add));
-    var cp = btn("Copy journal to send to your teacher", "", function () { var t = "Riichi mistake journal\n" + L.map(function (x) { return "- " + CAT[x.c][0] + (x.t ? ": " + x.t : ""); }).join("\n"); navigator.clipboard.writeText(t).then(function () { cp.textContent = "Copied"; }, function () { prompt("Copy this text:", t); }); }); tools.appendChild(cp);
+    var cp = btn("Copy journal", "", function () { var t = "Riichi mistake journal\n" + L.map(function (x) { return "- " + CAT[x.c][0] + (x.t ? ": " + x.t : ""); }).join("\n"); navigator.clipboard.writeText(t).then(function () { cp.textContent = "Copied"; }, function () { prompt("Copy this text:", t); }); }); tools.appendChild(cp);
     put(root, [chips, form, bars, list, tools]);
     function save() { try { localStorage.setItem("mj-mistakes", JSON.stringify(L)); } catch (e) {} }
     function draw() {

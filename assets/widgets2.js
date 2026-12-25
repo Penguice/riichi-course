@@ -146,7 +146,7 @@
   var UMA = [15, 5, -5, -15];
   function rankPoints(place, score, hanchan, base4) { var b = (hanchan ? [40, 20, 0] : [20, 10, 0]).concat(-base4)[place - 1], s = Math.ceil((score - 25000) / 1000 - 1e-9); return { base: b, uma: UMA[place - 1], soten: s, total: b + UMA[place - 1] + s }; }
   function rankPt(root) {
-    var g = head(root, "Trận này được bao nhiêu điểm rank?", "Phòng Bronze, 4 người. Chọn hạng và kéo điểm cuối trận.");
+    var g = head(root, "Một trận đáng bao nhiêu điểm xếp hạng?", "Ví dụ theo Hololive Mahjong, phòng Bronze, 4 người. Chọn hạng và kéo điểm cuối trận.");
     var setG = MJ.gauges(g, ["Điểm rank"]), place = 2, score = 26000, han = false, b4 = 10, ctl = h("div", "chips"), sl = h("div", "row mid"), bars = h("div", "ptbars"), say = h("div", "say"), pb = [];
     [1, 2, 3, 4].forEach(function (p) { var b = btn("Hạng " + p, "ghost", function () { place = p; draw(); }); pb.push(b); ctl.appendChild(b); });
     var hb = btn("Hanchan", "ghost", function () { han = !han; b4 = han ? 20 : 10; r[1].max = han ? 40 : 20; r[1].min = han ? 10 : 5; r[1].value = b4; draw(); }); ctl.appendChild(hb);
@@ -179,7 +179,7 @@
     return out;
   }
   function lastHand(root) {
-    head(root, "Nam 4: cần tay bao nhiêu để vượt?", "Sửa điểm theo trận của bạn. Máy tính tay nhỏ nhất cho từng cách thắng, theo luật Hololive Mahjong.");
+    head(root, "Nam 4: cần tay bao nhiêu để vượt?", "Sửa điểm theo trận của bạn. Máy tính tay nhỏ nhất cho từng cách thắng, có tính kiriage mangan.");
     var N = ["Bạn", "Bên phải", "Đối diện", "Bên trái"], sc = [22900, 25100, 13000, 39000], dealer = 3, row = h("div", "scores"), out = h("div", "ovt"), say = h("div", "say"), pre = h("div", "row mid"), inp = [], rk = [], db = [];
     N.forEach(function (n, i) { var d = h("div", "pl", "<b>" + n + "</b><small></small>"), x = h("input"), b = btn("Nhà cái", "ghost", function () { dealer = i; draw(); }); x.type = "number"; x.step = 100; x.setAttribute("aria-label", "Điểm của " + n.toLowerCase()); x.oninput = function () { sc[i] = +x.value || 0; draw(true); }; d.appendChild(x); d.appendChild(b); row.appendChild(d); inp.push(x); rk.push(d.children[1]); db.push(b); });
     [["Hạng 3, sát nút", [22900, 25100, 13000, 39000], 3], ["Bét, cách 1800", [18200, 35000, 26800, 20000], 1], ["Nhì, cách 9500", [27000, 20000, 16500, 36500], 1], ["Dẫn đầu dưới 30000", [28500, 26000, 24500, 21000], 2]].forEach(function (p) { pre.appendChild(btn(p[0], "", function () { sc = p[1].slice(); dealer = p[2]; draw(); })); });
@@ -259,7 +259,7 @@
     CAT.forEach(function (c, i) { chips.appendChild(btn(c[0], "ghost", function () { cat = i; pressed(chips, i); })); }); pressed(chips, 0);
     function add() { L.unshift({ c: cat, t: inp.value.trim(), at: Date.now() }); inp.value = ""; save(); MJ.clack(); draw(); }
     inp.onkeydown = function (e) { if (e.key === "Enter") add(); }; form.appendChild(inp); form.appendChild(btn("Ghi lỗi", "go", add));
-    var cp = btn("Chép sổ lỗi để gửi thầy", "", function () { var t = "Sổ lỗi riichi\n" + L.map(function (x) { return "- " + CAT[x.c][0] + (x.t ? ": " + x.t : ""); }).join("\n"); navigator.clipboard.writeText(t).then(function () { cp.textContent = "Đã chép"; }, function () { prompt("Chép dòng này:", t); }); }); tools.appendChild(cp);
+    var cp = btn("Chép sổ lỗi", "", function () { var t = "Sổ lỗi riichi\n" + L.map(function (x) { return "- " + CAT[x.c][0] + (x.t ? ": " + x.t : ""); }).join("\n"); navigator.clipboard.writeText(t).then(function () { cp.textContent = "Đã chép"; }, function () { prompt("Chép dòng này:", t); }); }); tools.appendChild(cp);
     put(root, [chips, form, bars, list, tools]);
     function save() { try { localStorage.setItem("mj-mistakes", JSON.stringify(L)); } catch (e) {} }
     function draw() {

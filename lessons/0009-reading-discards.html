@@ -8,14 +8,14 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
@@ -54,7 +54,7 @@
 <li><strong>Tedashi lá giữa sau nhiều lượt im lặng:</strong> tay vừa tiến một bước. Thống kê trên phòng Houou của Tenhou cũng cho thấy tedashi lá giữa đi kèm khả năng tenpai cao nhất trong các loại tedashi.<a class="cite" href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">[Path of Houou]</a></li>
 <li><strong>Tedashi lá chữ muộn:</strong> thường là lá an toàn được giữ từ lâu. Người này đang cẩn thận, hoặc vừa không cần lá an toàn nữa.</li>
 </ol>
-<p class="aside">Tenhou làm mờ lá tsumogiri. Mình chưa xác nhận được Hololive Mahjong có đánh dấu hay không. Nếu không, hãy nhìn vị trí lá rời khỏi tay: lá nằm tách ở mép phải là lá vừa bốc.</p>
+<p class="aside">Tenhou làm mờ lá tsumogiri. Game không đánh dấu, hoặc khi chơi bàn thật, thì nhìn vị trí lá rời khỏi tay: lá nằm tách ở mép phải là lá vừa bốc.</p>
 
 <h2>Phá taatsu nói gì?</h2>
 <p>Hai lá gần nhau cùng chất bị đánh liên tiếp là một khối bị bỏ. Khối bị bỏ tốt chừng nào thì phần còn lại tốt chừng ấy:</p>
@@ -77,7 +77,7 @@
 <div class="source"><strong>Nguồn chính nên đọc</strong>
 <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §8.1.2 (đoán tenpai) và §8.4 (tay mở, trang 208–214). <br><span class="meta">Có số liệu: <a href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">Tenpai chance by tedashis</a>, <a href="https://pathofhouou.blogspot.com/2025/11/analysis-taatsu-otoshi.html">Taatsu otoshi</a>. Sáu ca ở đầu bài do khoá học tự dựng để thấy rõ từng dấu hiệu; tay thật hiếm khi rõ như vậy.</span></div>
 
-<div class="callout ask"><strong>Mang ván thật tới.</strong> Chụp một sông bài làm bạn khó hiểu, rồi viết bạn đoán gì. Mình sẽ đọc cùng.</div>
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Chụp một sông bài khó hiểu và viết ra dự đoán của bạn. Cuối ván, khi đối thủ lật tay, so lại: dấu hiệu nào đúng, dấu hiệu nào đánh lừa bạn?</div>
 
 <footer>
 Trước: <a href="0008-defense-2.html">Bài 8 · Phòng thủ 2</a> · Tiếp theo: <a href="0010-hand-direction.html">Bài 10 · Chọn hướng tay</a> · <a href="../reference/reading.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
@@ -106,7 +106,7 @@ MJ.scene(document.getElementById("teda"), {
 MJ.mcq(document.getElementById("review"), [
   { q: 'Thấy đủ 4 lá <span data-tile="7p"></span>. Lá nào thành no-chance?', opts: ["8p và 9p", "5p và 6p"], answer: 0, why: "Kabe cứu hai lá phía ngoài nó (bài 8)." },
   { q: "Bạn 1-shanten, tay khoảng 2000, bị riichi. Lá thừa là 5s không suji. Đánh không?", opts: ["Không, đổi sang lá an toàn", "Có, vẫn còn cơ hội"], answer: 0, why: "1-shanten chỉ được đánh tới hạng C, trừ khi chắc mangan (bài 8)." },
-  { q: "Honitsu mở, có thêm một bộ yakuhai và 1 dora. Bao nhiêu điểm ở Hololive Mahjong, nhà con?", opts: ["8000", "3900"], answer: 0, why: "2 + 1 + 1 = 4 han 30 fu, kiriage thành mangan (bài 6)." }
+  { q: "Honitsu mở, có thêm một bộ yakuhai và 1 dora. Nhà con, luật có kiriage mangan, bao nhiêu điểm?", opts: ["8000", "3900"], answer: 0, why: "2 + 1 + 1 = 4 han 30 fu, kiriage thành mangan (bài 6)." }
 ]);
 MJ.mcq(document.getElementById("a"), [
   { q: 'Lượt 6, chưa gọi lá nào. Sông:<span data-hand="5m6p4m5p3m7p" data-small></span>', opts: ["Đang gom sách", "Tay thường, đi nhanh"], answer: 0, why: "Vạn và đồng bị bỏ cả lá giữa ngay từ đầu, không có lá sách nào. Tay kín nên có thể là honitsu đắt." },

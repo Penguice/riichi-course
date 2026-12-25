@@ -304,7 +304,7 @@
   /* ================= Xếp han ================= */
   function hanStack(root) {
     var Y = [["Riichi", 1], ["Ippatsu", 1, "Riichi"], ["Pinfu", 1], ["Tanyao", 1], ["Iipeikou", 1], ["Sanshoku", 2], ["Dora", 1, null, 1], ["Lá đỏ", 1, null, 1]];
-    head(root, "Xếp han thành điểm", "Tay kín, ron, 30 fu, luật Hololive Mahjong. Bấm để thêm, bấm khối trên cột để bỏ.");
+    head(root, "Xếp han thành điểm", "Tay kín, ron, 30 fu, có kiriage mangan. Bấm để thêm, bấm khối trên cột để bỏ.");
     var on = [], dealer = false, chips = h("div", "chips"), grid = h("div", "han-grid"), left = h("div"), col = h("div", "han-col"), right = h("div"), big = h("div", "gauge", "<b style='font-size:3.2rem'>0</b><span>điểm</span>"), tiers = h("div", "tiers"), say = h("div", "say");
     var T = [[1, 1000, 1500, "1 han"], [2, 2000, 2900, "2 han"], [3, 3900, 5800, "3 han"], [4, 8000, 12000, "Mangan 4–5"], [6, 12000, 18000, "Haneman 6–7"], [8, 16000, 24000, "Baiman 8–10"], [11, 24000, 36000, "Sanbaiman"], [13, 32000, 48000, "Yakuman"]];
     Y.forEach(function (y) { chips.appendChild(btn(y[0] + " +" + y[1], "", function () { if (!y[3] && on.indexOf(y) >= 0) return; if (y[3] && on.filter(function (x) { return x === y; }).length >= (y[0] === "Dora" ? 6 : 3)) return; if (y[2] && !on.some(function (x) { return x[0] === y[2]; })) on.push(Y[0]); on.push(y); MJ.clack(0.8 + on.length * 0.08); draw(true); })); });

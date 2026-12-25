@@ -8,29 +8,32 @@
 <link rel="icon" href="../../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="../assets/course.css?v=65">
-<script src="../assets/glossary.js?v=65"></script>
-<script src="../assets/shanten.js?v=65"></script>
-<script src="../assets/tiles.js?v=65"></script>
-<script src="../assets/stage.js?v=65"></script>
-<script src="../assets/quiz.js?v=65"></script>
-<script src="../assets/widgets.js?v=65"></script>
-<script src="../assets/widgets2.js?v=65"></script>
+<link rel="stylesheet" href="../assets/course.css?v=66">
+<script src="../assets/glossary.js?v=66"></script>
+<script src="../assets/shanten.js?v=66"></script>
+<script src="../assets/tiles.js?v=66"></script>
+<script src="../assets/stage.js?v=66"></script>
+<script src="../assets/quiz.js?v=66"></script>
+<script src="../assets/widgets.js?v=66"></script>
+<script src="../assets/widgets2.js?v=66"></script>
 </head>
 <body>
 <main>
 <div class="crumbs"><a href="../index.html">← Course</a> · <a href="0011-bad-hands.html">Lesson 11</a> · <a href="../reference/placement.html">Reference: Placement and the last hand</a></div>
 
 <h1>Lesson 12 · Placement strategy</h1>
-<p class="subtitle">Rank doesn't count how many hands you win. It counts where you stand when the game ends.</p>
-<p class="meta">~35 minutes · Review lessons 9–11 → Holojan rank points → what you need in South 4 → when leading → 12 questions</p>
+<p class="subtitle">A game doesn't count how many hands you won. It counts where you stand when it ends.</p>
+<p class="meta">~35 minutes · Review lessons 9–11 → placement points → what South 4 requires → when leading → 12 questions</p>
 
 <h2>Review</h2>
 <div id="review" class="quiz"></div>
 
-<h2>How ranking works in Hololive Mahjong</h2>
-<p>Ranks go <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player are separate. The Bronze room covers D to C++, so from B you move to a higher room.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
-<p>The in-game table shows "base rank points" (from your screenshot): tonpuu +20 / +10 / 0 / −5 to −20, hanchan double. But the real result adds two more parts. holojong.com lists four real tonpuu results, and all four fit one formula:</p>
+<h2>Why placement matters more than points</h2>
+<p>Almost every riichi ruleset rewards and punishes final placement, through what is called <strong>uma</strong>. The amounts differ from place to place. Tenhou looks only at placement; your table points don't affect your rank points. Mahjong Soul and Hololive Mahjong add up both placement and final score.</p>
+<h3>An example with real numbers: Hololive Mahjong</h3>
+<p class="aside">In other games the numbers differ, but the three takeaways below still apply.</p>
+<p>Ranks go from <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player ranks are separate. The Bronze room is for D to C++; from B up you move to a higher room.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
+<p>The in-game table lists "base rank points": tonpuu +20 / +10 / 0 / −5 to −20, and hanchan doubles them. But the real result adds two more parts. holojong.com has four real tonpuu results, and all four fit one formula:</p>
 <div class="rule-box" style="text-align:center"><strong>rank points = base + uma + (final score − 25000) ÷ 1000</strong>, rounded up<br><span class="meta">uma: +15 / +5 / −5 / −15</span></div>
 <table>
 <tr><th>Place</th><th>Final score</th><th>Base + uma + score</th><th>Game gave</th></tr>
@@ -39,13 +42,13 @@
 <tr><td>3</td><td>19800</td><td>0 − 5 − 5 = −10</td><td>−10</td></tr>
 <tr><td>4</td><td>17100</td><td>−10 − 15 − 7 = −32</td><td>−32</td></tr>
 </table>
-<p class="aside">This formula was worked out for this course from four results of a single game; the game doesn't publish it. After your next game, compare it with what you received. If it differs, send a screenshot so it can be fixed.</p>
+<p class="aside">This course worked the formula out from the four results of one game; the game doesn't publish it. Other rooms may calculate differently.</p>
 <div id="pt" class="stage-slot"></div>
 <p>Three takeaways:</p>
 <ol>
 <li><strong>Moving up one place is worth about 20,000 table points.</strong> 3rd to 2nd, or 2nd to 1st, is +20 rank points in tonpuu. A mangan is only +8. In the last hand, a 1000-point hand that changes your place beats a haneman that changes nothing.</li>
 <li><strong>4th gets more expensive as you climb.</strong> The gap between 3rd and 4th is 15 at the mildest penalty and 30 at the harshest. The higher you go, the more avoiding last matters compared with chasing first.</li>
-<li><strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, for better and for worse.</li>
+<li><strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, whether you win or lose.</li>
 </ol>
 
 <h2>South 4: three ways to pass</h2>
@@ -66,7 +69,7 @@
 <tr class="isbest"><td>Mangan (2000–4000)</td><td>10000</td><td>12000</td></tr>
 <tr><td>Haneman (3000–6000)</td><td>15000</td><td>18000</td></tr>
 </table>
-<p class="meta">Each honba adds 400. Based on RB1 tables 10.1–10.4; in Hololive Mahjong 4 han 30 fu is already mangan.</p>
+<p class="meta">Each honba adds 400. Based on RB1 tables 10.1–10.4; with kiriage mangan, 4 han 30 fu is already mangan.</p>
 
 <h2>Before that: South 3 is when you fix the gap</h2>
 <div class="rule-box"><p><strong>Behind:</strong> bring the gap <strong>under 10000</strong> before South 4. That is one mangan tsumo.</p>
@@ -98,9 +101,9 @@
 <h2>Practice B · Decisions by placement</h2>
 <div id="b" class="quiz"></div>
 
-<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br><span class="meta">Holojan ranks: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (a fan site, updated 2026-12-24; points for Silver and above aren't available yet), and your screenshots of the in-game rules.</span></div>
+<div class="source"><strong>Main source worth reading</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br><span class="meta">Example figures: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (a player-made site, updated 24 Dec 2026; no figures yet for Silver and above), and the in-game rules table.</span></div>
 
-<div class="callout ask"><strong>Help me finish this lesson.</strong> When you unlock the Silver room, screenshot its ランクポイント変動 table. And tell me which rank you are aiming for: B, A or S?</div>
+<div class="callout ask"><strong>Try it in a real game.</strong> Before the last hand is dealt, work out what hand you need to gain a place, and how many points you can lose before dropping one.</div>
 
 <footer>
 Previous: <a href="0011-bad-hands.html">Lesson 11 · Bad hands</a> · Next: <a href="0013-advanced-efficiency.html">Lesson 13 · Advanced efficiency</a> · <a href="../reference/placement.html">Reference</a> · <a href="../index.html">Index</a>
@@ -128,12 +131,12 @@ MJ.mcq(document.getElementById("a"), [
   { q: "You are 2nd, 3300 behind 1st. Tenpai with pinfu and a good wait, worth 1000 in dama. What do you do?", opts: ["Riichi", "Dama"], answer: 0, why: "1000 changes nothing. Riichi + pinfu + tsumo is 700–1300, closing 3400: just enough. This example is from RB1 §10.1." }
 ]);
 MJ.mcq(document.getElementById("b"), [
-  { q: "South 4 ends. You lead with 29000 and nobody has 30000. What happens?", opts: ["Play goes on into West", "You finish in first place"], answer: 0, why: "Holojan rule: 30000 is needed to finish. The game stops when someone reaches it." },
+  { q: "South 4 ends. You lead with 29000 and nobody has 30000. What happens?", opts: ["Play goes on into West", "You finish in first place"], answer: 0, why: "Common rule in online games: 30000 is needed to finish. The first to reach it ends the game." },
   { q: "South 4, you are 1st, 15200 ahead of 2nd, both non-dealers. Someone riichis and you are 1-shanten.", opts: ["Fold completely", "Push until tenpai"], answer: 0, why: "Even a haneman tsumo can't pass you. Only dealing in costs you first." },
   { q: "South 3, you lead 2nd by 1000. Tenpai with a good wait, and dama has a yaku.", opts: ["Riichi", "Dama to be safe"], answer: 0, why: "The goal is to enter South 4 more than 10000 ahead. A 3600 lead is still easy to pass (RB1 §10.2)." },
   { q: "South 4, you are 1st with 38000, 6000 ahead of 2nd. You have a pair of Chun and a messy hand. Someone cuts Chun.", opts: ["Pon", "Pass, the hand is too cheap"], answer: 0, why: "Any win ends the game with you in 1st. Hand value no longer matters." },
   { q: "South 4, you are 3rd, 14000 behind 2nd and 900 ahead of last. A cheap hand, nearly tenpai.", opts: ["Win cheap, hold 3rd place", "Break it, chase haneman"], answer: 0, why: "Dropping from 3rd to 4th costs 15–30 rank points. Hold on to what you have." },
-  { q: "In tonpuu, which win is worth more for your rank?", opts: ["1000 points, one place higher", "8000 points, same place"], answer: 0, why: "One place is about +20, plus +1 for the score, versus +8." },
+  { q: "Using the example in this lesson, which hand is worth more in a tonpuu?", opts: ["1000 points, one place higher", "8000 points, same place"], answer: 0, why: "One place is about +20, plus +1 for the score, versus +8." },
   { q: "South 4, you are 1st and the dealer, 5000 ahead of 2nd. The wall runs out and you are tenpai, which nobody knows.", opts: ["Hand down, take noten", "Reveal your tenpai hand"], answer: 0, why: "Noten shrinks your lead by at most 4000 and the game ends. Showing tenpai keeps the deal, so another hand must be played (RB1 §10.2). Do check that you still have 30000 after paying." }
 ]);
 </script>
