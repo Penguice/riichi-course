@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 4 · Đẩy hay bỏ cuộc</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/defense.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0003-riichi-judgement.html">Bài 3</a> · <a href="../reference/defense.html">Bảng tra: Phòng thủ</a></div>
+
+<h1>Bài 4 · Đẩy hay bỏ cuộc</h1>
+<p class="subtitle">Ai đó riichi. Bạn đánh tiếp hay chạy, và nếu chạy thì đánh lá nào?</p>
+<p class="meta">~25 phút · Ôn bài 2–3 → kiến thức → 6 tình huống đẩy/bỏ → 6 tình huống chọn lá an toàn</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Vì sao quan trọng</h2>
+<p>Trong Hololive Mahjong, hạng 4 bị trừ 15 điểm thứ hạng (uma) ngoài số điểm đã mất, và ván kết thúc ngay khi có người bị âm điểm. Các game riichi online thường phạt hạng 4 nặng nhất ở rank cao. Ở rank cao, cách nhanh nhất để mất điểm là đâm pháo vào tay đắt của người khác. Phòng thủ cũng là bước bắt buộc trước khi học <strong>mở tay</strong> và <strong>chơi tay xấu</strong>: tay mở và tay xấu đều yếu khi bị riichi, nên bạn phải biết khi nào chạy và chạy thế nào.</p>
+
+<h2>Thuật ngữ</h2>
+<div id="k-terms"></div>
+<p class="meta">Genbutsu an toàn 100% trước người riichi là nhờ luật furiten.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.1]</a></p>
+
+<h2>Bước 1: đẩy hay bỏ?</h2>
+<div class="rule-box">
+<h3>Quy tắc 2-trên-3 <span class="meta">(RB1 §8.1)</span></h3>
+<p>Khi đối thủ đã tenpai (thường là đã riichi):</p>
+<p><strong>Đẩy</strong> nếu tay bạn đạt ≥ 2 trong: <strong>tenpai</strong> · <strong>tay đắt</strong> (tối thiểu 7700) · <strong>chờ tốt</strong>.<br>
+<strong>Bỏ cuộc</strong> nếu tay bạn dính ≥ 2 trong: <strong>chưa tenpai</strong> · <strong>tay rẻ</strong> · <strong>chờ xấu</strong>.</p>
+<p class="meta" style="margin-bottom:0">Tay chưa tenpai thì "chờ tốt" nghĩa là: dù tenpai theo cách tệ nhất, bạn vẫn có chờ tốt. Chiitoitsu luôn là chờ xấu (tanki), nên chiitoitsu chưa tenpai gặp riichi thì gần như luôn bỏ, kể cả khi có 2 dora.</p>
+</div>
+
+<h2>Bước 2: bỏ cuộc thì đánh lá nào?</h2>
+
+<h3>Suji</h3>
+<div id="suji" class="stage-slot"></div>
+
+<p>Khoảng <strong>hai phần ba</strong> số tay riichi có chờ ryanmen hoặc tốt hơn.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.2]</a> Ryanmen luôn chờ một cặp lá cách nhau 3 bậc: 1–4, 2–5, 3–6, 4–7, 5–8, 6–9. Cặp đó gọi là một <strong>suji</strong>. Nếu người riichi đã đánh ra <span data-tile="4m"></span>, họ không thể ron bằng ryanmen chờ 1–4m (vì furiten), nên <span data-tile="1m"></span> an toàn hơn.</p>
+<table>
+<tr><th>Lá</th><th>Là suji (an toàn hơn) khi người riichi đã đánh</th></tr>
+<tr><td>1 · 2 · 3</td><td>4 · 5 · 6 (một lá là đủ)</td></tr>
+<tr><td>7 · 8 · 9</td><td>4 · 5 · 6 (một lá là đủ)</td></tr>
+<tr><td>4 · 5 · 6</td><td><strong>cả hai</strong> phía: 4 cần 1 <em>và</em> 7; 5 cần 2 <em>và</em> 8; 6 cần 3 <em>và</em> 9</td></tr>
+</table>
+<p class="aside">Bẫy thường gặp: người riichi đã đánh <span data-tile="1p"></span>, nên bạn nghĩ <span data-tile="4p"></span> an toàn. Thực ra 4p vẫn có thể là lá thắng của ryanmen 5-6p (chờ 4–7p). Ngoài ra, suji chỉ chặn được chờ <em>ryanmen</em>. Kanchan, penchan, shanpon và tanki vẫn có thể ăn lá suji. Riêng lá suji của chính lá riichi thì nguy hiểm không kém lá thường.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.2]</a></p>
+
+<h3>Xếp hạng an toàn (rút gọn từ RB1 bảng 8.5)</h3>
+<table>
+<tr><th>Hạng</th><th>Loại lá</th></tr>
+<tr><td>100%</td><td>Genbutsu</td></tr>
+<tr><td>AAA</td><td>Lá chữ đã có ≥ 2 lá bị đánh ra</td></tr>
+<tr><td>AA</td><td>Suji 1/9</td></tr>
+<tr><td>A+</td><td>Lá chữ đã có 1 lá bị đánh ra</td></tr>
+<tr><td>A</td><td>Suji 4/5/6 (đủ hai phía)</td></tr>
+<tr><td>BBB · BB+</td><td>Suji 2/8 · Suji 3/7</td></tr>
+<tr><td>BB-</td><td>Lá chữ chưa ai đánh</td></tr>
+<tr><td>B</td><td>1/9 không suji</td></tr>
+<tr><td>C · DDD</td><td>2/8 không suji · 3/7 không suji</td></tr>
+<tr><td>DD</td><td>4/5/6 không suji — nguy hiểm nhất</td></tr>
+</table>
+<p class="meta">Vì sao 4/5/6 không suji nguy hiểm nhất? Vì chúng bị hai ryanmen ăn (4 bị cả 1–4 lẫn 4–7). 3/7 nguy hiểm hơn 2/8 vì còn bị penchan ăn. Bảng này chưa tính <em>kabe</em> (lá bị chặn vì cả 4 lá đã lộ); phần đó sẽ học ở bài sau.</p>
+
+<h2>Bản đồ an toàn</h2>
+<p>Đây là bảng xếp hạng ở trên, áp lên cả 34 lá. Thử nút "Có 4m", rồi thử thêm 1m và 7m để thấy 4m chuyển màu.</p>
+<div id="smap" class="stage-slot"></div>
+<h2>Luyện tập A: đẩy hay bỏ?</h2>
+<p>Tình huống nào cũng là: một đối thủ vừa riichi, lượt giữa ván, và bạn đang không dẫn đầu.</p>
+<div id="push" class="quiz"></div>
+
+<h2>Luyện tập B: chọn lá an toàn nhất</h2>
+<p>Bạn đã quyết định bỏ cuộc. Hãy đọc sông bài của người riichi rồi bấm vào lá an toàn nhất trong tay. Bài được chấm tự động theo bảng xếp hạng trên (<a href="../assets/defense.js">defense.js</a>).</p>
+<div id="safety" class="drill"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chương 8: Defense judgement</em>, §8.1–8.3 (trang 189–207). Đọc kỹ bảng 8.5 và phần §8.3 "Defense against riichi" (đánh lá hạng nào ở 1-shanten, 2-shanten).
+<br><span class="meta">Đọc thêm có số liệu: <a href="https://pathofhouou.blogspot.com/2020/05/analysis-tile-deal-in-rates-by-live-suji.html">Path of Houou — Tile Deal-in Rates by Live Suji</a> (dữ liệu khoảng 1,2 triệu ván phòng Houou của Tenhou). Tác giả thấy lá chữ thứ hai an toàn hơn suji 1/9 một chút, ngược với RB1, nhưng chênh lệch rất nhỏ.</span>
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "sao lá suji của lá riichi lại nguy hiểm?", hay chụp màn hình một tình huống bị riichi trong ván Hololive Mahjong gửi lên để phân tích. Và một lần nữa: báo điểm bài 1–4 giúp mình nhé. Bài 5 dự định là <strong>mở tay (gọi pon/chii)</strong>, chủ đề bạn muốn học từ đầu.
+</div>
+
+<footer>
+Trước: <a href="0003-riichi-judgement.html">Bài 3 · Riichi hay damaten</a> · Tiếp theo: <a href="0005-calling.html">Bài 5 · Mở tay</a> · <a href="../reference/defense.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-terms"), [{ t: "Đâm pháo", tag: "deal-in, hōjū", p: "Đánh ra đúng lá đối thủ cần. Một mình bạn trả toàn bộ điểm.", f: [ { hand: "234m 678m 99s 567s 34p", say: "Tay đối thủ, chờ 2p và 5p", l: { hand: "Đối thủ" } }, { hand: "234m 678m 99s 567s 34p", in: "5p", hot: "5p", say: "Bạn đánh 5p. Ron.", l: { hand: "Đối thủ", in: "Bạn đánh" } } ] },
+  { t: "Genbutsu", tag: "現物", p: "Lá người riichi đã tự đánh ra, cộng mọi lá người khác đánh sau khi họ riichi mà họ không ron.", f: [ { river: "1z9s4m2p", hand: "4m 6m 7p", say: "Họ đã đánh 4m", l: { river: "Sông của người riichi", hand: "Tay bạn" } }, { river: "1z9s4m2p", hand: "4m 6m 7p", good: "4m", say: "4m trên tay bạn an toàn 100%", l: { river: "Sông của người riichi", hand: "Tay bạn" } } ] },
+  { t: "Đẩy", tag: "push, zentsu", p: "Tiếp tục tấn công, chấp nhận đánh lá nguy hiểm. Tay này đáng đẩy: đã tenpai và chờ tốt.", f: [ { hand: "234m 567m 99p 345p 67s", in: "5p", hot: "5p", say: "Bốc 5p nguy hiểm" }, { hand: "234m 567m 99p 345p 67s", river: "5p", say: "Vẫn đánh ra, giữ chờ 5s, 8s" } ] },
+  { t: "Bỏ cuộc", tag: "fold, betaori", p: "Ngừng xây tay, chỉ đánh lá an toàn, kể cả khi phải phá tay. Tay này đáng bỏ: chưa tenpai, rẻ, toàn chờ xấu.", f: [ { hand: "13m 46p 79p 24s 556s 3z 4m", hot: "13m46p79p24s", say: "Toàn kanchan" }, { hand: "13m 46p 79p 24s 556s 3z", river: "4m", good: "4m", say: "Đánh genbutsu 4m trước, không tiếc" } ] }]);
+
+MJ.scene(document.getElementById("suji"), {
+  title: "Vì sao suji an toàn hơn?", labels: { pool: "Khối trong tay đối thủ", river: "Sông của người riichi" },
+  steps: [
+    { t: "Ryanmen chờ hai đầu", p: "Đối thủ giữ 23m. Họ thắng bằng 1m <em>hoặc</em> 4m.", pool: "1m 23m 4m", good: "14m" },
+    { t: "Nhưng họ đã đánh 4m", p: "4m nằm trong sông của chính họ.", pool: "1m 23m", river: "4m", hot: "4m" },
+    { t: "Furiten khoá cả hai đầu", p: "Một lá thắng đã nằm trong sông thì họ không được ron lá nào nữa, kể cả 1m. Vì vậy 1m an toàn trước ryanmen này.", pool: "1m 23m", river: "4m", good: "1m" },
+    { t: "Bẫy: lá 4, 5, 6 có hai phía", p: "Họ đánh 1p, nên 23p bị khoá. Nhưng 56p vẫn ăn được 4p. Muốn 4p là suji thì phải thấy cả 1p lẫn 7p.", pool: "4p 56p 7p", river: "1p", hot: "4p" },
+    { t: "Chọn lá suji", p: "Người riichi đã đánh 4s. Lá nào trên tay bạn là suji?", hand: "5m 1s 6s 8p", river: "4s", ask: { tile: "1s", no: "Suji cách nhau đúng 3 bậc và phải cùng chất." } },
+    { t: "Đúng: 1s", p: "4 và 1 cùng một suji. Kanchan, penchan, shanpon và tanki thì suji không chặn được, nên đây là \"an toàn hơn\", chưa phải an toàn tuyệt đối.", hand: "5m 1s 6s 8p", good: "1s", river: "4s" }
+  ]
+});
+MJ.safetyMap(document.getElementById("smap"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Nhà con, tenpai chờ kanchan, tay không có yaku và không dora. Làm gì?",
+    opts: ["Damaten, chờ đổi chờ", "Riichi ngay lượt này"], answer: 0,
+    why: "Trường hợp duy nhất RB1 không riichi: nhà con + chỉ có riichi + chờ xấu (bài 3)." },
+  { q: "Giá trị tối thiểu của tay dưới 5200. Ưu tiên gì khi chọn chờ?",
+    opts: ["Ưu tiên giá trị tay", "Ưu tiên chờ nhiều lá"], answer: 0,
+    why: "Dưới 5200, thêm 1 han gần như nhân đôi điểm (bài 3, RB1 §7.2.2)." },
+  { q: "Hình 3456p khi tay còn 2-shanten: giữ hay phá?",
+    opts: ["Giữ, vì sẽ sinh hai dãy", "Phá, lấy ukeire cao hơn"], answer: 0,
+    why: "Nobetan 3456/4567 nên giữ tới 1-shanten (bài 2)." }
+]);
+
+var P = ["Đẩy, tiếp tục tấn công", "Bỏ cuộc, chỉ đánh an toàn"];
+MJ.mcq(document.getElementById("push"), [
+  { q: "Bạn đã tenpai, chờ ryanmen, tay rẻ (riichi + pinfu, khoảng 2000).", opts: P, answer: 0,
+    why: "Tenpai + chờ tốt = 2 điều kiện đẩy. Tay rẻ không đủ lý do để bỏ." },
+  { q: "Bạn 1-shanten, tay rẻ, hình tay toàn kanchan/penchan.", opts: P, answer: 1,
+    why: "Chưa tenpai + tay rẻ + chờ xấu: cả 3 điều kiện bỏ cuộc." },
+  { q: "Bạn 1-shanten, tay chắc chắn mangan (8000), và dù tenpai kiểu gì cũng có chờ ryanmen.", opts: P, answer: 0,
+    why: "Tay đắt + chờ tốt = 2 điều kiện đẩy, dù chưa tenpai. Đây đúng là ví dụ RB1 gọi là đẩy hết sức (zentsu)." },
+  { q: "Bạn đã tenpai, chờ kanchan, tay rẻ (khoảng 1000–2000).", opts: P, answer: 1,
+    why: "Chỉ có 1 điều kiện đẩy (tenpai), trong khi dính 2 điều kiện bỏ (tay rẻ, chờ xấu)." },
+  { q: "Bạn đã tenpai, chờ kanchan, tay mangan dama (tanyao + 3 dora).", opts: P, answer: 0,
+    why: "Tenpai + tay đắt = 2 điều kiện đẩy. Chờ xấu không đổi được kết luận." },
+  { q: "Bạn có chiitoitsu 1-shanten (5 đôi) với 2 dora.", opts: P, answer: 1,
+    why: "Chiitoitsu luôn là chờ tanki (xấu), và tay chưa tenpai: 2 điều kiện bỏ. RB1 nói rõ bỏ cuộc dù có 2 dora." }
+]);
+
+MJ.safetyDrill(document.getElementById("safety"), [
+  { river: "1z9m2s8p4m6p", hand: "4568m237p34566s35z",
+    explain: '<p><span data-tile="4m"></span> nằm trong sông của người riichi, tức là genbutsu: an toàn tuyệt đối. Luôn tìm genbutsu trước tiên.</p>' },
+  { river: "7z8m2p1s6m9p", hand: "234m568p345789s11z",
+    explain: '<p>Không có genbutsu nào. Người riichi đã đánh <span data-tile="6m"></span>, nên <span data-tile="3m"></span> là suji 3/7 (BB+), an toàn hơn chút so với Đông chưa ai đánh (BB-). Hai hạng này rất sát nhau.</p>' },
+  { river: "2z9m1p8s4p3s", others: "6z6z", hand: "145678m579p2467s6z",
+    explain: '<p>Đã có 2 lá Phát bị đánh ra, nên lá <span data-tile="6z"></span> của bạn gần như chỉ thua được Quốc sĩ vô song: hạng AAA.</p>' },
+  { river: "1z1p9m5s2z6m", hand: "345m456779p2389s7z",
+    explain: '<p>Cái bẫy nằm ở <span data-tile="4p"></span>: 1p đã bị đánh ra, nhưng 4p vẫn có thể bị ryanmen 5-6p (chờ 4–7p) ăn, vì 7p chưa ra. Đây là <strong>nửa suji</strong>, vẫn xếp hạng DD. Lá an toàn nhất là suji 2/8: 5s đã ra nên <span data-tile="2s"></span> và <span data-tile="8s"></span> đều là suji.</p>' },
+  { river: "7z4s9m2p6p3z", others: "1z", hand: "1s1z34567m45778p23s",
+    explain: '<p>Đã có 4s trong sông, nên <span data-tile="1s"></span> là suji 1/9 (AA): chỉ còn thua được tanki hoặc shanpon. Lá Đông (đã có 1 lá bị đánh) xếp ngay sau.</p>' },
+  { river: "1z9s1m8p5s7m", others: "3z", hand: "345m123677p2678s3z",
+    explain: '<p>Có 1m và 7m trong sông, nên <span data-tile="4m"></span> là suji <em>đủ hai phía</em> (A). Nhưng Tây đã có 1 lá bị đánh, nên lá <span data-tile="3z"></span> thứ hai (A+) còn an toàn hơn.</p>' }
+], { key: "0004" });
+</script>
+</body>
+</html>

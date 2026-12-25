@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 14 · Tự phân tích</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/calls.js?v=41"></script>
+<script src="../assets/defense.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+<script src="../assets/widgets2.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0013-advanced-efficiency.html">Bài 13</a> · <a href="../reference/self-review.html">Bảng tra: Xem lại một trận</a></div>
+
+<h1>Bài 14 · Tự phân tích</h1>
+<p class="subtitle">Bài cuối. Từ đây, ván của chính bạn là giáo trình.</p>
+<p class="meta">~40 phút · Máy phân tích → cách xem lại trận → AI Mortal → sổ lỗi → bài kiểm tra tổng hợp 16 câu</p>
+
+<div id="ana" class="stage-slot"></div>
+
+<h2>Xem lại một trận trong 10 phút</h2>
+<p>Đừng xem lại cả trận. Đừng xem lại ván bạn thua vì xui. Chỉ dừng ở <strong>những quyết định</strong>:</p>
+<ol>
+<li><strong>Lúc chơi:</strong> chụp màn hình mỗi khi bạn nghĩ hơn 5 giây. Đó chính là chỗ kiến thức còn hở.</li>
+<li><strong>Sau trận:</strong> mở từng ảnh, che kết quả, tự trả lời lại câu hỏi trong bảng dưới.</li>
+<li><strong>Kiểm bằng máy:</strong> nhập tay vào máy phân tích ở trên. Nếu bạn lệch hơn 4 lá ukeire mà không có lý do về han hay an toàn, đó là lỗi.</li>
+<li><strong>Ghi sổ:</strong> tối đa 3 lỗi mỗi trận. Nhiều hơn thì không nhớ nổi.</li>
+</ol>
+<table>
+<tr><th>Tình huống</th><th>Tự hỏi</th><th>Bài</th></tr>
+<tr><td>Đánh lá bình thường</td><td>Mình có mấy khối? Lá này thuộc khối nào?</td><td><a href="0001-five-block-method.html">1</a>, <a href="0002-complex-shapes.html">2</a>, <a href="0013-advanced-efficiency.html">13</a></td></tr>
+<tr><td>Vừa tenpai</td><td>Đủ 1 trong 3 điều kiện riichi chưa?</td><td><a href="0003-riichi-judgement.html">3</a></td></tr>
+<tr><td>Có người riichi</td><td>Mình có 2 trong 3 điều kiện đẩy không? Được đánh tới hạng nào?</td><td><a href="0004-defense-basics.html">4</a>, <a href="0008-defense-2.html">8</a></td></tr>
+<tr><td>Có nút pon/chii</td><td>Yaku ở đâu? Gọi xong đánh lá nào?</td><td><a href="0005-calling.html">5</a></td></tr>
+<tr><td>Lượt 1–3</td><td>Tay này chạy, đắt hay thủ?</td><td><a href="0010-hand-direction.html">10</a>, <a href="0011-bad-hands.html">11</a></td></tr>
+<tr><td>Hai ván cuối</td><td>Mình cách người trên và người dưới bao nhiêu?</td><td><a href="0012-placement.html">12</a></td></tr>
+</table>
+<div class="rule-box"><strong>Tách quyết định khỏi kết quả.</strong> Đẩy đúng theo 2-trên-3 rồi vẫn đâm pháo là quyết định đúng. Đánh lá hạng D ở 2-shanten rồi thoát là quyết định sai. Chỉ ghi vào sổ loại thứ hai.</div>
+
+<h2>Sổ lỗi của bạn</h2>
+<div id="log" class="stage-slot"></div>
+
+<h2>AI Mortal: xem được gì, không xem được gì</h2>
+<p><a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a> cho AI Mortal chấm từng lá đánh của bạn, miễn phí, dưới 10 giây. Trang nhận trận 4 người từ <strong>Tenhou, Mahjong Soul, Riichi City và Hime Mahjong</strong>.</p>
+<div class="aside"><strong>Hololive Mahjong không có trong danh sách</strong> (kiểm tra tháng 12/2026). Muốn dùng Mortal, mỗi tuần chơi thêm một trận <strong>hanchan</strong> ở Mahjong Soul hoặc Tenhou rồi dán link vào. Mortal chỉ chấm hanchan, không chấm tonpuu. Kỹ năng đánh lá, riichi, phòng thủ giống hệt nhau giữa các game.</div>
+<p>Kết quả trông đại khái như bảng này (ví dụ dựng). Hàng đáng dừng lại là hàng đầu, không phải hàng thứ hai:</p>
+<table><tr><th>Bạn đánh</th><th>AI chọn</th><th>AI chắc bao nhiêu</th><th>Làm gì</th></tr>
+<tr class="isbest"><td><span data-tile="5s"></span> 1%</td><td><span data-tile="9m"></span> 97%</td><td>Rất chắc</td><td>Dừng lại, tìm lý do</td></tr>
+<tr><td><span data-tile="1p"></span> 41%</td><td><span data-tile="4z"></span> 52%</td><td>Lưỡng lự</td><td>Bỏ qua</td></tr>
+<tr><td><span data-tile="8p"></span> 88%</td><td><span data-tile="8p"></span> 88%</td><td>Trùng nhau</td><td>Bỏ qua</td></tr></table>
+<p>Cách đọc kết quả mà không bị rối:</p>
+<ul>
+<li>Bắt đầu từ chỗ <strong>AI và bạn khác nhau, và AI rất chắc</strong> (cột π của lá nó chọn gần 100%, lá của bạn gần 0). Bỏ qua chỗ AI cũng lưỡng lự.</li>
+<li>AI không giải thích được. Khi thấy một chỗ khác nhau, tự tìm lý do bằng bảng câu hỏi ở trên. Không tìm ra thì gửi mình.</li>
+<li><strong>Đừng để tâm tới điểm rating</strong> của một trận. Chính tác giả nói con số đó dao động lớn và không đáng tin để đo trình độ.<a class="cite" href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">[mjai-reviewer FAQ]</a></li>
+<li>AI được chấm theo điểm rank của Tenhou, nơi hạng 4 bị phạt rất nặng. Ở phòng Bronze của Holojan bạn được phép mạnh tay hơn nó một chút.</li>
+</ul>
+
+<h2>Lịch tập 3–5 giờ mỗi tuần</h2>
+<table>
+<tr><th>Việc</th><th>Thời gian</th></tr>
+<tr><td>Chơi rank, chụp ảnh lúc phân vân</td><td>2–3 giờ</td></tr>
+<tr><td>Xem lại 2 trận, ghi sổ lỗi</td><td>30 phút</td></tr>
+<tr><td>Làm lại bài tập của bài ứng với thanh dài nhất trong sổ</td><td>30 phút</td></tr>
+<tr><td>Bàn tập ở <a href="../index.html">mục lục</a>, tắt Soi lá, 5 phút mỗi ngày</td><td>30 phút</td></tr>
+</table>
+
+<h2>Kiểm tra tổng hợp A · Quyết định</h2>
+<p>Mười sáu câu trộn từ cả 13 bài. Đúng từ 13 trở lên là bạn đã nắm khoá học. Dưới đó thì sai bài nào, ôn bài đó.</p>
+<div id="ex1" class="quiz"></div>
+
+<h2>Kiểm tra tổng hợp B · Đánh lá nào?</h2>
+<div id="ex2" class="drill"></div>
+
+<h2>Kiểm tra tổng hợp C · Bỏ cuộc cho đúng</h2>
+<div id="ex3" class="drill"></div>
+
+<h2>Kiểm tra tổng hợp D · Gọi hay không?</h2>
+<div id="ex4" class="drill"></div>
+
+<div class="callout ask"><strong>Bạn đã đi hết lộ trình.</strong> Về mục lục, bấm "Chép kết quả để gửi thầy" rồi dán vào cuộc trò chuyện, kèm sổ lỗi nếu có. Từ đó mình soạn bài riêng cho đúng chỗ bạn yếu, dựa trên ván thật thay vì theo sách.</div>
+
+<div class="source"><strong>Nguồn</strong>
+<a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a> · <a href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">mjai-reviewer FAQ</a>. <br><span class="meta">Đọc tiếp sau khoá học: phần còn lại của <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a> (§7.3 các ngoại lệ dama, §9.3 kan) và <a href="https://pathofhouou.blogspot.com/">Path of Houou</a>.</span></div>
+
+<footer>
+Trước: <a href="0013-advanced-efficiency.html">Bài 13 · Hiệu quả nâng cao</a> · <a href="../reference/self-review.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.analyzer(document.getElementById("ana"));
+MJ.mistakes(document.getElementById("log"));
+MJ.mcq(document.getElementById("ex1"), [
+  { q: "Nhà con, tenpai kanchan, chỉ có riichi, không dora.", opts: ["Dama, tìm cách cải thiện", "Riichi"], answer: 0, why: "Trường hợp duy nhất không riichi (bài 3)." },
+  { q: "Bị riichi. Bạn tenpai ryanmen, tay 2000.", opts: ["Đẩy", "Bỏ"], answer: 0, why: "Tenpai + chờ tốt: 2 trên 3 (bài 4)." },
+  { q: 'Đủ 4 lá <span data-tile="4s"></span>. Lá nào là no-chance?', opts: ["2s và 3s", "3s và 5s"], answer: 0, why: "Tường số 4 cứu 2 và 3 (bài 8)." },
+  { q: "Đối thủ chii 678p rồi bỏ 4s từ tay. Vùng nào nguy hiểm?", opts: ["Quanh 4s", "Quanh 7p"], answer: 0, why: "Chii rồi bỏ lá khác chất: chờ nằm cạnh lá đó (bài 8)." },
+  { q: "Tay 3 han, thêm 1 han nữa ở Hololive Mahjong thì từ 3900 lên bao nhiêu?", opts: ["8000", "5200"], answer: 0, why: "4 han 30 fu là mangan nhờ kiriage (bài 6)." },
+  { q: 'Nam 4, bạn nhì, cách nhất (nhà con) 9800. Ron người khác cần tay gì?', opts: ["Haneman", "Mangan"], answer: 0, why: "8000 chưa đủ 9800. Nhưng mangan tsumo thì đủ: thu hẹp 10000 (bài 12)." },
+  { q: "Lượt 1, 5-shanten, không đôi, không gom chất.", opts: ["Đánh lá giữa trước, giữ chữ", "Đánh chữ trước như thường"], answer: 0, why: "Kế hoạch Thủ (bài 11)." }
+]);
+MJ.discardDrill(document.getElementById("ex2"), [
+  { hand: "24567m3455p23478s", accept: "2m", explain: "<p>567m, 345p, 234s đã xong. 78s là ryanmen, 24m là kanchan, còn dư một lá 5p. Máy bỏ 5p vì nhận 27 lá, nhưng chỉ 17 ra chờ tốt. Bỏ <span data-tile=\"2m\"></span>: 20 lá, cả 20 ra chờ tốt, vì 4m nối vào 567m và 5p vẫn có thể thành đôi (bài 13).</p>" },
+  { hand: "566778m2467p1123s", accept: "2p4p", explain: "<p>567m, 678m, 123s đã xong. 67p là ryanmen, 24p là kanchan. Bỏ 1s nhận 24 lá nhưng chỉ 10 ra chờ tốt. Phá 24p: bỏ 2p nhận 20, có 17 ra chờ tốt (bài 13).</p>" },
+  { hand: "4456m678p3445s99s2z", explain: "<p>Năm khối đủ cả: 4456m, 678p, 3445s, 99s. Lá chữ lẻ ra đầu tiên khi tay còn nở nhiều hướng như vậy: 38 lá nhận (bài 1).</p>" },
+  { hand: "12334m5677p34588s", explain: "<p>123m, 567p, 345s, 88s và 34m: đã tenpai. Bỏ <span data-tile=\"7p\"></span> để chờ 2m và 5m. Đừng bỏ lỡ tenpai vì mải nhìn khối (bài 1, 3).</p>" }
+], { key: "0014" });
+MJ.safetyDrill(document.getElementById("ex3"), [
+  { river: "9m1z1s4p2m7z", others: "7s7s3z", dora: "1p", hand: "77s9s5p34m678m2s5z56p8p", kabe: true, ctx: "Lượt 7.", explain: "<p>Hai lá 7s trên bàn, hai lá trong tay bạn: tường số 7. <span data-tile=\"9s\"></span> chỉ sợ ryanmen 78s, giờ không thể có. Đánh đôi 7s thì ngược lại, rất nguy hiểm (bài 8).</p>" },
+  { river: "1p9s4z6m3p8p", others: "5z5z2s", dora: "9m", hand: "33m5z456s67p24p1s7s9p8s", kabe: true, ctx: "Lượt 7.", explain: "<p>Bạch đã ra 2 lá, lá trong tay bạn là lá thứ ba: chỉ còn quốc sĩ mới ăn được (bài 4). 3m là suji của 6m, đứng thứ hai.</p>" }
+], { key: "0014" });
+MJ.callDrill(document.getElementById("ex4"), [
+  { hand: "234m46p678s22s77z9m", tile: "7z", from: "opposite", ctx: "Lượt 6, không ai riichi.", answer: "pon", explain: "Yaku chắc chắn, bỏ 9m là tenpai luôn, chờ 5p. Loại được một khối và vào tenpai cùng lúc." },
+  { hand: "234m56m34p678p455s", tile: "4m", from: "left", ctx: "Lượt 6. Dora 8p, bạn đang có một lá. Tay kín.", answer: "pass", explain: "Giữ kín thì có riichi, pinfu, tanyao, dora: khoảng 8000. Chii còn 2000. Đó là quy tắc không gọi thứ hai của bài 5." },
+  { hand: "123m99p46s789s4z55p", tile: "5p", from: "right", ctx: "Lượt 8. Không có đôi yakuhai nào.", answer: "pass", explain: "Pon xong không có yaku nào: có 1, 9 nên không tanyao, có dãy nên không toitoi." }
+], { key: "0014" });
+</script>
+</body>
+</html>

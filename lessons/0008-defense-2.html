@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 8 · Phòng thủ 2</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/defense.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0007-yaku-map.html">Bài 7</a> · <a href="../reference/defense.html">Bảng tra: Phòng thủ</a></div>
+
+<h1>Bài 8 · Phòng thủ 2: kabe, đánh vòng, tay mở</h1>
+<p class="subtitle">Hết genbutsu, hết suji thì đánh gì? Khi nào được đẩy một nửa? Và làm sao biết tay mở đã tenpai, có đắt không?</p>
+<p class="meta">~35 phút · Ôn bài 4–7 → kabe &amp; one-chance → 6 tình huống chọn lá → đánh vòng → tay mở → 8 câu tay mở</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Vì sao quan trọng</h2>
+<p>Ở Bài 4 bạn có hai công cụ: genbutsu và suji. Trong ván thật, rất hay gặp lúc tay không còn lá nào thuộc hai loại đó. Bài này thêm công cụ thứ ba (<strong>kabe</strong>, dựa trên lá <em>bạn nhìn thấy</em>), cách <strong>đẩy có giới hạn</strong> thay vì chỉ có "đẩy hết" hoặc "bỏ hết", và cách đọc <strong>tay mở</strong>.</p>
+<p>Tay mở rất phổ biến ở Hololive Mahjong vì phòng xếp hạng cho tanyao mở và có 3 lá đỏ. Kiriage mangan còn làm tay mở 4 han 30 fu thành 8000 (Bài 6). Một người pon rồng có lá đỏ có thể đắt hơn bạn nghĩ.</p>
+
+<h2>Thuật ngữ</h2>
+<div id="k-terms"></div>
+
+
+<h2>Phần 1 · Kabe</h2>
+<h3>Ý tưởng</h3>
+<p>Ryanmen là hai lá liền nhau, ví dụ <span data-hand="23s" data-small></span> chờ 1s–4s. Nếu cả 4 lá <span data-tile="3s"></span> đều đã lộ, không ai còn giữ được 3s, nên <strong>không ai có ryanmen 23s</strong>, và cũng không ai có 34s. Hệ quả:</p>
+<ul>
+<li><span data-tile="1s"></span> chỉ bị ryanmen 23s ăn, mà 23s không còn tồn tại, nên 1s là no-chance.</li>
+<li><span data-tile="2s"></span> chỉ bị ryanmen 34s ăn (chờ 2–5s), mà 34s cũng không tồn tại, nên 2s là no-chance.</li>
+</ul>
+<p>Không như suji, kabe <strong>không cần người đó đã đánh lá gì</strong>. Nó đúng với cả ba đối thủ cùng lúc.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+
+<div id="kabe1" class="stage-slot"></div>
+<h3>Kabe ở số nào thì lá nào an toàn?</h3>
+<table>
+<tr><th>Đủ 4 lá</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+<tr><th>No-chance</th><td>—</td><td>1</td><td>1, 2</td><td>2, 3</td><td><strong>3, 7</strong></td><td>7, 8</td><td>8, 9</td><td>9</td><td>—</td></tr>
+</table>
+<p class="meta">Quy luật: kabe làm an toàn hai lá phía ngoài nó (về phía 1 hoặc 9), không bao giờ quá hai bước.</p>
+<p class="aside"><strong>Bẫy kabe số 5:</strong> đủ 4 lá <span data-tile="5m"></span> thì 3m và 7m là no-chance, còn <span data-tile="4m"></span>, <span data-tile="6m"></span> <em>không</em> an toàn. 4m vẫn bị ryanmen 23m ăn (chờ 1–4m), và 6m vẫn bị ryanmen 78m ăn.<br>
+<strong>Bẫy kabe số 4:</strong> đủ 4 lá 4 thì 1 không an toàn hơn, vì ryanmen 23 (chờ 1–4) vẫn có thể có.</p>
+
+
+<div id="kmap" class="stage-slot"></div>
+<h3>Kết hợp kabe với suji</h3>
+<p>Lá 4/5/6 bị hai ryanmen ăn, nên cần chặn cả hai phía. Mỗi phía chặn bằng suji hay kabe đều được. Ví dụ: đủ 4 lá <span data-tile="3m"></span> (chặn ryanmen 23m, tức chờ 1–4m) và người riichi đã đánh <span data-tile="7m"></span> (chặn chờ 4–7m). Lúc đó <span data-tile="4m"></span> là no-chance.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+<h3>No-chance chưa phải an toàn tuyệt đối</h3>
+<p>Kabe chỉ chặn <em>ryanmen</em>. Shanpon và tanki trên lá no-chance vẫn có thể xảy ra. Trước tay <strong>toitoi</strong> hay <strong>chiitoitsu</strong> (toàn chờ shanpon/tanki), kabe gần như vô dụng.<a class="cite" href="https://riichi.wiki/Kabe">[riichi.wiki]</a></p>
+<div id="k-nc"></div>
+
+
+<h3>One-chance</h3>
+<p>Mới thấy 3 lá thì vẫn còn 1 lá ở đâu đó, có thể trong tay người riichi. Mức tin cậy phụ thuộc hai điều:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+<div id="k-oc"></div>
+
+<div class="rule-box">
+<strong>Thứ tự kabe</strong> (RB1): no-chance &gt; double one-chance &gt; one-chance (đầu ván) &gt; one-chance (cuối ván) ≈ lá thường không suji.
+</div>
+
+<h3>Bảng an toàn đầy đủ (RB1 bảng 8.5)</h3>
+<table>
+<tr><th>Hạng</th><th>Loại lá</th></tr>
+<tr><td>100%</td><td>Genbutsu</td></tr>
+<tr><td>AAA</td><td>Lá chữ đã có ≥ 2 lá bị đánh ra</td></tr>
+<tr><td>AA</td><td>Suji 1/9 · no-chance 1/9</td></tr>
+<tr><td>A+</td><td>Lá chữ đã có 1 lá bị đánh ra</td></tr>
+<tr class="isbest"><td>A</td><td>Suji 4/5/6 (đủ hai phía) · <strong>no-chance</strong></td></tr>
+<tr><td>BBB</td><td>Suji 2/8 · <strong>double one-chance</strong></td></tr>
+<tr class="isbest"><td>BB+</td><td>Suji 3/7 · <strong>one-chance (đầu/giữa ván)</strong></td></tr>
+<tr><td>BB-</td><td>Lá chữ chưa ai đánh</td></tr>
+<tr><td>B</td><td>1/9 không suji</td></tr>
+<tr class="isbest"><td>CC</td><td><strong>One-chance (cuối ván)</strong></td></tr>
+<tr><td>C · DDD · DD</td><td>2/8 · 3/7 · 4/5/6 không suji</td></tr>
+</table>
+<p class="meta">Các dòng tô màu là phần mới so với Bài 4.</p>
+
+<h2>Luyện tập A · Kabe trên bàn</h2>
+<p>Bạn đã quyết định bỏ cuộc. Lần này hãy đếm <strong>mọi lá nhìn thấy</strong>: sông người riichi, lá người khác đánh, lá chỉ dora, bộ đã gọi, và cả tay bạn. Chấm tự động theo bảng trên.</p>
+<div id="kabe" class="drill"></div>
+
+<h2>Phần 2 · Đánh vòng: đẩy có giới hạn</h2>
+<p>Quy tắc 2-trên-3 ở Bài 4 trả lời câu hỏi <em>có muốn đẩy không</em>. Bảng dưới trả lời câu hỏi <em>đẩy tới mức nào</em>. Bạn vẫn xây tay, nhưng chỉ đánh lá trong giới hạn. Nếu lá cần bỏ nguy hiểm hơn giới hạn, đổi sang lá an toàn, kể cả khi phải phá tay. Đó là mawashi-uchi.</p>
+<div class="rule-box">
+<h3>Giới hạn khi bị riichi <span class="meta">(RB1 §8.3)</span></h3>
+<table>
+<tr><th>Tay bạn</th><th>Được đánh tới hạng</th></tr>
+<tr><td>Tenpai</td><td>Bất kỳ, theo quy tắc 2-trên-3. Lá hạng D chỉ khi chờ thật tốt và điểm thật cao.</td></tr>
+<tr><td>1-shanten</td><td>C trở lên. Hạng D chỉ khi chắc chắn mangan.</td></tr>
+<tr><td>2-shanten trở xuống</td><td>B trở lên</td></tr>
+<tr><td>Không thoả</td><td>Betaori hoàn toàn</td></tr>
+</table>
+</div>
+<p>Ví dụ: bạn 1-shanten, lá thừa là <span data-tile="8p"></span> không suji (hạng C), nên đánh được và vẫn giữ tay. Lượt sau lá thừa là <span data-tile="5s"></span> không suji (hạng DD) mà tay chỉ khoảng 2000. Lá này vượt giới hạn, nên giữ 5s lại và đánh lá an toàn.</p>
+
+<h3>Lượt càng muộn, càng thủ</h3>
+<p>Đầu ván, sông người riichi còn ngắn, nên gần như mọi suji còn "sống". RB1 lấy ví dụ: riichi ở lượt 3, còn 16 trên 18 suji sống. Nếu họ có chờ ryanmen, xác suất lá thường mà bạn đánh trúng đúng chờ đó chỉ khoảng 1/16. Cuối ván, khi chỉ còn 2 suji sống, xác suất đó lên tới 50%. Thêm nữa, 1-shanten ở lượt 15 gần như không kịp tenpai. Vì vậy cuối ván nên bỏ cuộc sớm hơn.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.3.2]</a></p>
+<div id="k-live"></div>
+
+
+<h3>Kẹt: không còn lá an toàn nào</h3>
+
+<div id="k-stuck"></div>
+<p class="meta">Nguồn ba mẹo:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.3.1]</a></p>
+
+<h3>Tenpai sau khi bị riichi</h3>
+<p>Nếu bạn đánh vòng rồi vào tenpai, áp dụng lại quy tắc 2-trên-3. Đẩy được và tay kín thì thường riichi luôn (<strong>oikake</strong>, riichi đuổi), theo quy tắc riichi ở Bài 3. Riichi thêm 1 han và ura-dora, mà bạn đằng nào cũng không đổi tay nữa.</p>
+
+<h2>Luyện tập B · Đẩy tới đâu?</h2>
+<div id="mawashi" class="quiz"></div>
+
+<h2>Phần 3 · Phòng thủ trước tay mở</h2>
+<p>Tay mở không báo "tôi tenpai" như riichi. Nhưng bù lại, các bộ đã gọi cho bạn thấy một phần tay, nên thường đoán được giá trị.</p>
+
+<div class="rule-box">
+<h3>Coi như tay mở đã tenpai khi <span class="meta">(RB1 §8.4.1)</span></h3>
+<ol>
+<li>Đã gọi <strong>3 bộ trở lên</strong>.</li>
+<li>Đang làm honitsu/chinitsu mà bắt đầu <strong>đánh ra lá của chính chất đó</strong>.</li>
+<li>Liên tục <strong>đánh luôn lá vừa bốc</strong> (tay không thay đổi).</li>
+</ol>
+</div>
+
+<h3>Đắt hay rẻ?</h3>
+
+<div id="k-price"></div>
+
+
+<h3>Lá nào nguy hiểm trước tay mở?</h3>
+
+<div id="k-dang"></div>
+
+
+<h3>Lá đánh ra ngay sau khi chii</h3>
+<p>Giả sử trước khi gọi, đối thủ có một tay 1-shanten đẹp. Lá họ bỏ <em>ngay sau</em> lần gọi cuối cho biết khá nhiều về chờ:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.4.4]</a></p>
+<table>
+<tr><th>Họ gọi</th><th>Rồi đánh</th><th>Đọc ra</th></tr>
+<tr><td>Chii</td><td>Lá <strong>cùng chất</strong> với lá vừa chii</td><td>Quanh lá vừa đánh <strong>tương đối an toàn</strong></td></tr>
+<tr><td>Chii</td><td>Lá <strong>khác chất</strong></td><td>Quanh lá vừa đánh <strong>rất nguy hiểm</strong> (suji và kanchan sát nó)</td></tr>
+<tr><td>Pon</td><td>Bất kỳ</td><td>Không đọc được gì</td></tr>
+</table>
+<p class="meta">Vì sao? Khi chii xong mà bỏ một lá khác chất, lá đó thường là lá vừa tách khỏi một khối. Phần còn lại của khối, ở ngay bên cạnh lá bị bỏ, chính là chờ của họ.</p>
+
+
+<div id="chii" class="stage-slot"></div>
+<h2>Luyện tập C · Đọc tay mở</h2>
+<div id="open" class="quiz"></div>
+
+<h2>Mẹo cho đồng hồ 5 giây của Hololive Mahjong</h2>
+<p>Mỗi lượt chỉ có 5 giây cộng 20 giây dự trữ, nên khi bị riichi hãy kiểm tra theo đúng thứ tự này:</p>
+<ol>
+<li>Genbutsu?</li>
+<li>Lá chữ đã ra ≥ 2 lá?</li>
+<li>Suji 1/9, hoặc no-chance (có số nào đủ 4 lá không)?</li>
+<li>Lá chữ đã ra 1 lá, suji 4/5/6, suji 2/8?</li>
+<li>Hết rồi thì đánh đôi/bộ ba, ưu tiên lá 1/9.</li>
+</ol>
+<p>Đếm kabe tốn thời gian nhất, nên hãy để ý trước khi tới lượt: mỗi khi ai đó pon hoặc kan, xem số đó đã lộ mấy lá.</p>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chương 8</em>: §8.2.3 kabe (trang 198–201), §8.2.4 bảng 8.5, §8.3 phòng thủ trước riichi (trang 204–207), §8.4 phòng thủ trước tay mở (trang 208–214).
+<br><span class="meta">Đọc thêm: <a href="https://riichi.wiki/Kabe">riichi.wiki — Kabe</a> (bảng kabe và double one-chance), <a href="https://riichi.wiki/Defense">riichi.wiki — Defense</a> (tỉ lệ đâm pháo theo loại lá; mawashi-uchi).</span>
+</div>
+
+<div class="callout ask">
+<strong>Từ bài này: mang ván thật tới.</strong> Lần tới bị riichi trong một ván Hololive Mahjong, hãy chụp màn hình (thấy được sông cả bàn và tay bạn) rồi gửi lên. Mình sẽ cùng đếm kabe và chọn lá. Hai việc khác giúp mình chỉnh tốc độ khoá học: báo điểm các bài đã làm, và chụp bảng bậc rank (段位) của game.
+</div>
+
+<footer>
+Trước: <a href="0007-yaku-map.html">Bài 7 · Bản đồ yaku</a> · Tiếp theo: <a href="0009-reading-discards.html">Bài 9 · Đọc sông bài</a> · <a href="../reference/defense.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-dang"), [{ t: "Trước honitsu", p: "Tránh lá thuộc chất đó và lá chữ còn sống. Lá chất khác an toàn hơn nhiều.", l: { meld: "Họ đã gọi", hand: "Tay bạn" }, f: [ { meld: "777z 123s", hand: "5m 8p 4s 6s 5z", hot: "46s5z", good: "5m8p", say: "Sáng vàng: đánh được. Viền đỏ: đừng" } ] },
+  { t: "Trước toitoi", p: "Suji và kabe <strong>vô dụng</strong>. Nguy hiểm nhất là lá sống (chưa thấy lá nào), nhất là yakuhai. Lá đã thấy 2–3 lá thì an toàn hơn.", l: { meld: "Họ đã gọi", hand: "Tay bạn", river: "Đã lộ trên bàn" }, f: [ { meld: "222m 999s", hand: "5p 7z 6m", river: "5p5p", good: "5p", hot: "7z6m", say: "5p đã ra 2 lá. Trung và 6m chưa thấy lá nào" } ] },
+  { t: "Tay vội có dora", p: "Người chịu chii sớm một ryanmen thường có lý do, ví dụ đang giữ đôi dora.", l: { meld: "Chii ngay lượt 3", in: "Lá chỉ dora", hand: "Thứ họ có thể đang giữ" }, f: [ { meld: "456p", in: "8m", hand: "99m", hot: "9m", say: "Dora 9m: coi chừng" } ] }]);
+
+MJ.cards(document.getElementById("k-price"), [{ t: "Pon dora hoặc có lá đỏ", tag: "đắt", p: "Pon dora là đã có 3 han, cộng yaku là ít nhất 4.", f: [ { hand: "", meld: "666z 888p", good: "8p", in: "7p", say: "Dora 8p: Phát + 3 dora = mangan", l: { in: "Lá chỉ dora" } } ] },
+  { t: "Honitsu, chinitsu", tag: "đắt", p: "Honitsu mở + yakuhai đã 3 han, thêm 1 dora là mangan nhờ kiriage.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Không một lá sách nào trên sông", l: { river: "Sông của họ" } } ] },
+  { t: "Nhà cái pon Đông", tag: "đắt", p: "Ở ván Đông, Đông là 2 han với nhà cái. Thêm một lá đỏ là 3 han = 5800.", f: [ { meld: "111z 406p", good: "1z0p", say: "Tối thiểu 5800" } ] },
+  { t: "Tanyao, dora đã lộ hết", tag: "rẻ", p: "1000–2000. Không cần bỏ cuộc, chỉ tránh lá quá nguy hiểm.", f: [ { meld: "234m 456p", hand: "0p0s8s8s", good: "0p0s8s", say: "Hai lá đỏ và đôi dora 8s nằm trong tay bạn: họ còn gì?", l: { hand: "Tay bạn", meld: "Họ đã gọi" } } ] }]);
+
+MJ.cards(document.getElementById("k-stuck"), [{ t: "Đánh đôi hoặc bộ ba", p: "Lá đầu đi qua được thì lá thứ hai thành genbutsu: thêm một hai lượt an toàn.", f: [ { hand: "88m 456p 57s 34s 6m", hot: "8m", say: "Không lá nào chắc. Thử một lá 8m" }, { hand: "8m 456p 57s 34s 6m", river: "8m", good: "8m", say: "Không ai ron: lượt sau có sẵn lá an toàn" } ] },
+  { t: "Ưu tiên lá 1/9", p: "Lá 1/9 không bao giờ thua tay tanyao. Tránh dora và lá sát dora.", l: { in: "Lá chỉ dora" }, f: [ { hand: "9m 456p 57s 34s 6m", in: "4s", good: "9m", hot: "5s4s", say: "Dora 5s: 9m trước, 4s và 5s để sau cùng" } ] },
+  { t: "Sotogawa", tag: "phía ngoài", p: "Họ bỏ 3s rất sớm thì 1s, 2s đỡ nguy hiểm hơn: nếu có 12s hay 23s, họ đã không bỏ 3s. Đây là gợi ý, không chắc chắn.", l: { river: "Sông của người riichi" }, f: [ { river: "1z3s9m6p8m", hand: "1s 2s 7p", good: "12s", hot: "", say: "3s ở lượt 2: 1s, 2s tương đối an toàn" } ] }]);
+
+MJ.cards(document.getElementById("k-live"), [{ t: "Đếm suji còn sống", p: "Có tất cả 18 suji (6 mỗi chất). Mỗi lá người riichi đánh ra khoá một hoặc hai suji. Sông càng dài, chờ của họ càng dồn vào vài chỗ còn lại.", l: { river: "Sông của người riichi" }, f: [ { river: "1z9m4p", say: "Lượt 3: còn 15 / 18 suji sống" }, { river: "1z9m4p5s6p3s2m7m5p4s4m9s1m2p", say: "Lượt 14: chỉ còn 2 / 18" } ] }]);
+
+MJ.cards(document.getElementById("k-oc"), [{ t: "Lượt nào?", p: "Đầu và giữa ván khá đáng tin. Cuối ván, khi mọi người đã bỏ cuộc mà lá thứ tư vẫn chưa ra, nhiều khả năng nó nằm trong tay người riichi.", l: { hand: "Đã lộ", in: "Lá định đánh" }, f: [ { hand: "666p", in: "7p", good: "7p", say: "Lượt 6: đánh 7p được (BB+)" }, { hand: "666p", in: "7p", hot: "7p", say: "Lượt 15, lá 6p cuối vẫn chưa thấy: tụt xuống CC" } ] },
+  { t: "Ai biết?", p: "Ba lá nằm <em>trong tay bạn</em> thì chỉ bạn biết, đáng tin hơn. Cả ba nằm trên sông thì người riichi cũng thấy, và càng dễ chọn riichi vì chờ của mình trông an toàn.", f: [ { hand: "666p 78p 99s", good: "6p", say: "Bí mật của riêng bạn: tin được" }, { hand: "78p 99s", river: "666p", hot: "6p", say: "Cả bàn đều thấy: bớt tin", l: { river: "Trên sông" } } ] },
+  { t: "Double one-chance", p: "Hai số liền nhau đều đã thấy 3 lá. Đối thủ phải giữ đúng lá cuối của <em>cả hai</em>, nên an toàn hơn one-chance thường.", l: { hand: "Đã lộ", in: "Lá định đánh" }, f: [ { hand: "222p 333p", in: "1p", good: "1p", say: "Muốn ăn 1p phải có lá 2p cuối và lá 3p cuối" } ] }]);
+
+MJ.cards(document.getElementById("k-nc"), [{ t: "Đủ 4 lá 3s mà 2s vẫn trúng", p: "Shanpon và tanki không cần tới 3s.", l: { hand: "Tay đối thủ", in: "Bạn đánh", river: "Đã lộ" }, f: [ { hand: "234m 567m 345p 22s 99s", river: "3333s", say: "Chờ shanpon 2s và 9s" }, { hand: "234m 567m 345p 22s 99s", river: "3333s", in: "2s", hot: "2s", say: "Ron, dù 2s là no-chance" } ] }]);
+
+MJ.cards(document.getElementById("k-terms"), [{ t: "Lá nhìn thấy", p: "Mọi lá bạn biết vị trí: sông của cả bàn, tay bạn, lá chỉ dora, và các bộ đã gọi.", f: [ { river: "3s", meld: "234s", hand: "3s 678p", in: "3s", good: "3s", say: "Một ở sông, một trong bộ đã gọi, một trên tay, một là lá chỉ dora: đủ 4 lá 3s", l: { river: "Sông", hand: "Tay bạn", in: "Lá chỉ dora", meld: "Đối thủ đã chii" } } ] },
+  { t: "Kabe", tag: "壁, bức tường", p: "Một số có đủ 4 lá nằm trong các lá nhìn thấy.", f: [ { hand: "3333s", good: "3s", say: "Không ai còn 3s để ghép" } ] },
+  { t: "No-chance, one-chance", p: "No-chance: thấy cả 4 lá, không ryanmen nào ăn được lá kế bên. One-chance: mới thấy 3, đối thủ vẫn có thể giữ lá thứ tư.", f: [ { in: "12s", hand: "3333s", good: "12s", say: "1s, 2s là no-chance", l: { in: "An toàn hơn", hand: "Đã lộ" } }, { in: "12s", hand: "333s", dim: "", say: "1s, 2s chỉ là one-chance", l: { in: "An toàn hơn một chút", hand: "Đã lộ" } } ] },
+  { t: "Mawashi-uchi", tag: "回し打ち, đánh vòng", p: "Vẫn cố vào tenpai, nhưng chỉ đánh lá đủ an toàn.", f: [ { hand: "234m 678m 45p 99p 57s 3s 5m", hot: "5m", say: "5m là lá thừa, nhưng rất nguy hiểm" }, { hand: "234m 678m 45p 99p 57s 5m", river: "3s", good: "3s", say: "Bỏ 3s (suji) thay vào đó. Chậm hơn, vẫn còn đường" } ] }]);
+
+MJ.scene(document.getElementById("kabe1"), {
+  title: "Bức tường dựng lên thế nào", labels: { pool: "Khối đối thủ có thể có", river: "Trên bàn" },
+  steps: [
+    { t: "Hai khối đáng sợ", p: "1s chỉ sợ ryanmen 23s. 2s chỉ sợ ryanmen 34s. Cả hai đều cần một lá 3s.", pool: "23s 34s" },
+    { t: "Cả bốn lá 3s đều lộ", p: "Hai lá trên bàn, hai lá trong tay bạn. Đối thủ không còn 3s để ghép, nên hai khối kia tan ra.", pool: "2s 4s", hand: "33s", river: "33s", good: "3s" },
+    { t: "1s và 2s thành no-chance", p: "Không cần biết ai đã đánh gì. Bức tường này đúng với cả ba đối thủ.", pool: "1s 2s", hand: "33s", river: "33s", good: "12s" },
+    { t: "Thử với tường số 5", p: "Bốn lá 5m đã lộ. Lá nào trên tay là no-chance?", hand: "4m 55m 6m 7m", river: "55m", ask: { tile: "7m", no: "4m vẫn bị 23m ăn, 6m vẫn bị 78m ăn. 5m thì bị 34m và 67m." } },
+    { t: "Đúng: 7m", p: "7m chỉ sợ ryanmen 56m, mà 5m hết rồi. Tường số 5 cứu 3 và 7, không cứu 4 và 6.", hand: "4m 55m 6m 7m", river: "55m", good: "7m" }
+  ]
+});
+MJ.safetyMap(document.getElementById("kmap"), {
+  kabe: true, intro: "Chấm vàng là số lá đã lộ. Bấm vào một lá để lộ thêm một lá.",
+  presets: [["Tường 3s", "", "3333s", "Bốn lá 3s đã lộ: 1s và 2s xanh lên."], ["Tường 5m", "", "5555m", "Tường 5m cứu 3m và 7m. 4m và 6m vẫn đỏ."],
+    ["Tường 3m + suji 7m", "7m", "3333m", "4m bị chặn hai phía: tường 3m ở dưới, genbutsu 7m ở trên."], ["One-chance 6p", "", "666p", "Mới lộ 3 lá. Bấm Cuối ván để xem 7p và 8p mất giá."], ["Double one-chance", "", "222333p", "2p và 3p đều lộ 3 lá: 1p an toàn hơn one-chance thường."]]
+});
+MJ.scene(document.getElementById("chii"), {
+  title: "Nhìn trộm tay đối thủ khi họ chii", intro: "Trong ván thật bạn chỉ thấy bộ đã gọi và lá bị đánh. Ở đây lật ngửa cả tay để thấy vì sao cách đọc này đúng.", labels: { pool: "Lá họ cần", river: "Lá họ vừa đánh" },
+  steps: [
+    { t: "1-shanten đẹp", p: "Họ đã pon Trung, còn 35p thiếu 4p và cụm 677s.", hand: "55m 35p 677s 234s", meld: "777z", g: { "Shanten": 1 } },
+    { t: "Có người đánh 4p", p: "Đúng lá họ cần.", hand: "55m 35p 677s 234s", meld: "777z", pool: "4p", good: "4p", g: { "Shanten": 1 } },
+    { t: "Chii, rồi bỏ 7s", p: "7s khác chất với bộ vừa chii. Nó vừa rời khỏi cụm 677s.", hand: "55m 67s 234s", meld: "777z 345p", river: "7s", hot: "7s", g: { "Shanten": "Tenpai" } },
+    { t: "Chờ nằm ngay cạnh 7s", p: "67s còn lại chờ 5s và 8s. Thấy chii xong bỏ lá khác chất thì tránh vùng quanh lá đó.", hand: "55m 67s 234s", meld: "777z 345p", river: "7s", pool: "5s 8s", good: "58s", g: { "Shanten": "Tenpai" } },
+    { t: "Trường hợp ngược lại", p: "Lần này lá đệm nằm ở cụm đồng: 355p.", hand: "55m 355p 67s 234s", meld: "777z", pool: "4p", g: { "Shanten": 1 } },
+    { t: "Chii, rồi bỏ 5p", p: "Cùng chất với bộ vừa chii: khối đồng đã dùng xong, nên quanh 5p tương đối an toàn. Chờ thật nằm ở nơi khác.", hand: "55m 67s 234s", meld: "777z 345p", river: "5p", good: "5p", g: { "Shanten": "Tenpai" } }
+  ]
+});
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Hololive Mahjong, nhà con ron với 4 han 30 fu. Được bao nhiêu điểm?",
+    opts: ["8000 (kiriage mangan)", "7700"], answer: 0,
+    why: "Holojan bật kiriage: 4 han 30 fu và 3 han 60 fu được làm tròn lên mangan (bài 6)." },
+  { q: 'Tay mở (đã chii 234m), có 2 dora, đôi 99p. Ron được không?<span data-hand="234m 567p 678s 345s 99p" data-small></span>',
+    opts: ["Không: không có yaku", "Được: 2 dora là 2 han"], answer: 0,
+    why: "Có 9p nên không tanyao; tay mở nên không riichi, không pinfu. Dora không phải yaku (bài 7)." },
+  { q: 'Người riichi đã đánh <span data-tile="1p"></span>. Lá <span data-tile="4p"></span> có phải suji không?',
+    opts: ["Chỉ nửa suji: còn chờ 4–7p", "Có, an toàn như suji 1/9"], answer: 0,
+    why: "Lá 4/5/6 cần cả hai đầu (1p và 7p) là genbutsu. Thiếu 7p thì vẫn hạng DD (bài 4)." }
+]);
+
+MJ.safetyDrill(document.getElementById("kabe"), [
+  { river: "1z9p2m8s7p4p", others: "3s3s5z", dora: "4z", hand: "33s2s567m35p679s7z8m9m", kabe: true,
+    ctx: "Lượt 6. Bạn giữ đôi 3s, người khác đã đánh 2 lá 3s.",
+    explain: '<p>Đủ 4 lá <span data-tile="3s"></span>: 2 trong tay bạn, 2 ở sông. Không ai có ryanmen 34s, nên <span data-tile="2s"></span> là no-chance (hạng A), an toàn hơn Trung chưa ai đánh (BB-). Chú ý 3s thì <em>không</em> an toàn: nó vẫn bị ryanmen 45s ăn (chờ 3–6s).</p>' },
+  { river: "9s1z8p2s9m6s", others: "5m5m", dora: "1z", hand: "55m4m7m234p567p34s6z7z", kabe: true,
+    ctx: "Lượt 6. Bạn giữ đôi 5m, người khác đã đánh 2 lá 5m.",
+    explain: '<p>Đủ 4 lá <span data-tile="5m"></span>: 2 trong tay bạn, 2 ở sông. Kabe số 5 chỉ làm an toàn <strong>3 và 7</strong>, nên <span data-tile="7m"></span> là no-chance. <span data-tile="4m"></span> là cái bẫy: ryanmen 23m (chờ 1–4m) vẫn có thể có.</p>' },
+  { river: "2z9m1s8m3p7z", others: "6p6p", dora: "6p", hand: "78p345m2367s99s5z4z2m", kabe: true,
+    ctx: "Lượt 6. Lá chỉ dora là 6p.",
+    explain: '<p>Thấy 3 lá <span data-tile="6p"></span> (2 ở sông, 1 lá chỉ dora): one-chance. Lá thứ tư vẫn có thể nằm trong tay người riichi, nhưng đầu ván thì <span data-tile="7p"></span>/<span data-tile="8p"></span> (BB+) vẫn an toàn hơn lá chữ chưa ai đánh (BB-).</p>' },
+  { river: "2z9m1s8m3p7z5s1p9s4m2s6m", others: "6p6p", dora: "6p", hand: "78p45z2p4p55p5m3s67s4s9p", kabe: true, late: true,
+    ctx: "Lượt 15, cuối ván. Ba người kia đều đã bỏ cuộc, lá 6p thứ tư vẫn chưa xuất hiện.",
+    explain: '<p>Vẫn one-chance 6p như câu trước, nhưng đã cuối ván. Ba người kia đều bỏ cuộc mà lá 6p cuối chưa ra, nên nhiều khả năng nó nằm trong tay người riichi. One-chance tụt xuống CC. Lá chữ chưa ai đánh (BB-) và cả 9p không suji (B) giờ an toàn hơn 7p/8p.</p>' },
+  { river: "1z9p7m2s8p3z", others: "3m3m", dora: "1s", hand: "33m4m8s567p345s6p2z1p7s", kabe: true,
+    ctx: "Lượt 6.",
+    explain: '<p><span data-tile="4m"></span> bị hai ryanmen ăn: 23m (chờ 1–4m) và 56m (chờ 4–7m). Đủ 4 lá 3m chặn phía dưới, còn 7m là genbutsu chặn phía trên. Hai phía đều chặn, nên 4m là no-chance (hạng A). Một mình suji hay kabe đều không đủ.</p>' },
+  { river: "2z1m8p9m3p5z", others: "8s6z", called: "888s", dora: "3z", hand: "9s6z345m24567p57s1p3z", kabe: true,
+    ctx: "Lượt 7. Người đối diện đã pon 8s.",
+    explain: '<p>Bộ đã gọi cũng là lá nhìn thấy: pon 888s cộng 1 lá 8s trên sông là đủ 4. Không ai có ryanmen 78s, nên <span data-tile="9s"></span> là no-chance 1/9 (AA), an toàn hơn cả Phát đã ra 1 lá (A+).</p>' }
+], { key: "0008" });
+
+MJ.mcq(document.getElementById("mawashi"), [
+  { q: 'Bị riichi lượt 8. Bạn 1-shanten, tay khoảng 2000, lá thừa là <span data-tile="5s"></span> không suji. Làm gì?',
+    opts: ["Giữ 5s, đánh lá an toàn", "Đánh 5s để giữ tay"], answer: 0,
+    why: "5s không suji là hạng DD. Ở 1-shanten chỉ được tới hạng C; hạng D chỉ khi chắc mangan." },
+  { q: 'Bị riichi lượt 7. Bạn 1-shanten, tay chắc chắn mangan, lá thừa là <span data-tile="4m"></span> không suji.',
+    opts: ["Đánh 4m", "Bỏ cuộc"], answer: 0,
+    why: "Ngoại lệ của RB1 §8.3: 1-shanten có mangan chắc chắn thì được đánh cả lá hạng D." },
+  { q: 'Bạn 1-shanten, hình tốt, lá thừa là <span data-tile="8p"></span> không suji (hạng C).',
+    opts: ["Đánh 8p, tiếp tục xây tay", "Phá tay, đánh lá an toàn"], answer: 0,
+    why: "1-shanten được đánh tới hạng C. Đây đúng là đánh vòng: vẫn tấn công nhưng có giới hạn." },
+  { q: 'Bạn 2-shanten, lá thừa là <span data-tile="2s"></span> không suji (hạng C).',
+    opts: ["Không đánh, chọn lá an toàn hơn", "Đánh, vì vẫn còn sớm"], answer: 0,
+    why: "2-shanten chỉ được tới hạng B (1/9 không suji). 2s không suji là hạng C, vượt giới hạn." },
+  { q: "Cùng một lá 4m không suji, cùng là 1-shanten. Khi nào nguy hiểm hơn?",
+    opts: ["Bị riichi lượt 14", "Bị riichi lượt 3"], answer: 0,
+    why: "Cuối ván, sông người riichi dài nên còn rất ít suji sống, và chờ của họ dồn vào số ít lá còn lại. Bạn cũng gần như không kịp tenpai." },
+  { q: 'Hết genbutsu, suji và kabe. Tay bạn có đôi <span data-hand="99m" data-small></span>, còn lại toàn lá 3–7 không suji.',
+    opts: ["Đánh một lá 9m", "Đánh một lá 5 bất kỳ"], answer: 0,
+    why: "9m là lá 1/9 (hạng B, không thua tanyao). Nếu lá đầu đi qua, lá 9m thứ hai thành genbutsu cho lượt sau." }
+]);
+
+MJ.mcq(document.getElementById("open"), [
+  { q: 'Người bên trái đã gọi 3 bộ, giữa ván.<span data-hand="234m 777p 567s" data-small></span>',
+    opts: ["Coi như đã tenpai", "Chưa chắc, cứ đánh tự do"], answer: 0,
+    why: "Dấu hiệu 1: ba bộ đã gọi trở lên. Họ chỉ còn 4 lá trong tay, nên rất thường đã tenpai." },
+  { q: 'Đối thủ pon <span data-tile="6z"></span>, chii 123s, sông toàn vạn và đồng. Lượt này họ đánh ra <span data-tile="8s"></span>.',
+    opts: ["Dấu hiệu tenpai honitsu sách", "Họ đã bỏ hướng honitsu"], answer: 0,
+    why: "Dấu hiệu 2: làm honitsu mà bắt đầu đánh lá của chính chất đó, nghĩa là tay đã đủ, đang chọn chờ." },
+  { q: 'Ván Đông 1, nhà cái pon Đông, bộ đã gọi còn có lá đỏ.<span data-hand="111z 406p" data-small></span> Nếu bạn đâm pháo, tối thiểu mất bao nhiêu?',
+    opts: ["5800", "2000"], answer: 0,
+    why: "Đông là gió ván và cũng là gió ghế của nhà cái (double, 2 han), cộng lá đỏ là 3 han. Nhà cái 3 han 30 fu = 5800." },
+  { q: 'Đối thủ đã chii 234m và 456p, đã thấy dora và cả 3 lá đỏ trên bàn. Bạn 1-shanten tay khá.',
+    opts: ["Tiếp tục tấn công, chỉ tránh lá quá nguy hiểm", "Bỏ cuộc ngay"], answer: 0,
+    why: "Tanyao không dora gần như chắc chắn chỉ 1000. Bỏ cuộc mỗi khi có người gọi lá là bạn sẽ không bao giờ thắng (RB1 §8.4.2)." },
+  { q: 'Đối thủ pon 3 bộ.<span data-hand="222m 999p 444s" data-small></span> Lá nào an toàn hơn?',
+    opts: ['<span data-tile="6z"></span> (đã ra 2 lá)', '<span data-tile="3m"></span> (suji, người đó đã đánh 6m)'], answer: 0,
+    why: "Tay toitoi chỉ chờ shanpon hoặc tanki, nên suji vô dụng. Phát đã lộ 2 lá thì shanpon Phát không thể có, chỉ còn tanki." },
+  { q: 'Đối thủ chii <span data-tile="4p"></span> thành 345p, rồi đánh ra <span data-tile="7s"></span>.',
+    opts: ["Quanh 7s rất nguy hiểm (5s, 6s, 8s, 9s)", "Quanh 7s an toàn"], answer: 0,
+    why: "Chii rồi đánh lá khác chất: 7s vừa tách khỏi một khối, phần còn lại của khối sát 7s chính là chờ (RB1 §8.4.4, trường hợp 2)." },
+  { q: 'Đối thủ chii <span data-tile="4p"></span> thành 345p, rồi đánh ra <span data-tile="6p"></span>.',
+    opts: ["Quanh 6p tương đối an toàn", "Quanh 6p rất nguy hiểm"], answer: 0,
+    why: "Chii rồi đánh lá cùng chất: chờ của họ thường không ở vùng đó (RB1 §8.4.4, trường hợp 1)." },
+  { q: 'Hololive Mahjong. Nhà con pon Phát, đang làm honitsu sách, có 1 dora. Nếu thắng, mấy điểm?',
+    opts: ["8000", "3900"], answer: 0,
+    why: "Honitsu mở 2 + Phát 1 + dora 1 = 4 han 30 fu. Luật thường là 7700, nhưng Holojan bật kiriage nên lên 8000." }
+]);
+</script>
+</body>
+</html>

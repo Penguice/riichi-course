@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 6 · Tăng giá trị tay</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+<script src="../assets/widgets2.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0005-calling.html">Bài 5</a> · <a href="../reference/hand-value.html">Bảng tra: Giá trị tay</a></div>
+
+<h1>Bài 6 · Tăng giá trị tay</h1>
+<p class="subtitle">Khi nào chịu chậm một chút để tay đắt hơn, và khi nào không.</p>
+<p class="meta">~35 phút · Ôn bài 4–5 → bảng điểm (5 bước + máy tính) → cách thêm han → 5 câu về điểm → 3 câu honitsu → 6 tay đánh bài</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Bảng điểm cần thuộc</h2>
+<p>Bạn không cần tự tính điểm, game tính hộ. Nhưng bạn cần <em>cảm</em> được một tay đáng bao nhiêu để quyết định nên chậm lại hay đi nhanh. Phần này đi từng bước.</p>
+
+
+<div id="hans" class="stage-slot"></div>
+<h3>Bước 1 · Đọc bảng</h3>
+<p>Mỗi hàng là một tay có bao nhiêu <strong>han</strong> (tổng han của yaku + dora). Hai cột giữa là điểm bạn <strong>nhận được khi ron</strong> (thắng bằng lá người khác đánh, người đánh lá đó trả toàn bộ):</p>
+<ul>
+<li><strong>Nhà con</strong>: bạn không phải nhà cái (3 trong 4 ván bạn ngồi ghế này).</li>
+<li><strong>Nhà cái</strong>: bạn đang là nhà cái (gió ghế Đông). Nhận gấp <strong>1,5 lần</strong>; đổi lại, khi người khác tsumo thì bạn trả phần gấp đôi.</li>
+</ul>
+<p>Ví dụ: bạn là nhà con, tay riichi + pinfu + 1 dora = 3 han, ron lá của người đối diện → người đó trả bạn <strong>3900</strong>.</p>
+<table>
+<tr><th>Han</th><th>Nhà con</th><th>Nhà cái</th><th>Thêm 1 han được</th></tr>
+<tr><td>1</td><td>1000</td><td>1500</td><td>—</td></tr>
+<tr><td>2</td><td>2000</td><td>2900</td><td>+1000</td></tr>
+<tr><td>3</td><td>3900</td><td>5800</td><td>+1900</td></tr>
+<tr><td>4</td><td>7700</td><td>11600</td><td><strong>+3800</strong></td></tr>
+<tr><td>5 · mangan</td><td>8000</td><td>12000</td><td><em>+300</em></td></tr>
+<tr><td>6–7 · haneman</td><td>12000</td><td>18000</td><td>+4000 (cần đủ 6 han)</td></tr>
+<tr><td>8–10 · baiman</td><td>16000</td><td>24000</td><td>+4000 (cần đủ 8 han)</td></tr>
+</table>
+<p>Cột cuối là <strong>chênh lệch so với hàng trên</strong>: thêm đúng 1 han thì bạn được thêm bao nhiêu. Đây là cột quan trọng nhất để ra quyết định.</p>
+
+<h3>Bước 2 · Vì sao mỗi han nhân đôi, rồi đứng yên?</h3>
+<p>Điểm được tính từ một con số gọi là <strong>điểm cơ bản</strong>:</p>
+<div class="rule-box" style="text-align:center">
+<strong>điểm cơ bản = fu × 2<sup>(han + 2)</sup></strong>, tối đa <strong>2000</strong> (mức trần này chính là mangan)<br>
+Ron nhà con = điểm cơ bản × 4 · Ron nhà cái = × 6 · làm tròn lên hàng trăm
+</div>
+<p>Vì han nằm ở số mũ của 2, <strong>mỗi han thêm vào nhân đôi điểm cơ bản</strong>. Nhưng điểm cơ bản bị chặn ở 2000, nên khi chạm trần thì thêm han không còn tác dụng. Với 30 fu:</p>
+<table>
+<tr><th>Han</th><th>30 × 2<sup>(han+2)</sup></th><th>× 4</th><th>Làm tròn</th></tr>
+<tr><td>1</td><td>30 × 8 = 240</td><td>960</td><td>1000</td></tr>
+<tr><td>2</td><td>30 × 16 = 480</td><td>1920</td><td>2000</td></tr>
+<tr><td>3</td><td>30 × 32 = 960</td><td>3840</td><td>3900</td></tr>
+<tr><td>4</td><td>30 × 64 = 1920</td><td>7680</td><td>7700</td></tr>
+<tr><td>5</td><td>30 × 128 = 3840 → <strong>chặn còn 2000</strong></td><td>8000</td><td>8000</td></tr>
+</table>
+<p>Nhìn bằng hình (nhà con, 30 fu):</p>
+<div class="bars" aria-label="Biểu đồ điểm theo han">
+<div><span>1 han</span><i style="width:6.25%"></i><b>1000</b></div>
+<div><span>2 han</span><i style="width:12.5%"></i><b>2000</b></div>
+<div><span>3 han</span><i style="width:24.4%"></i><b>3900</b></div>
+<div><span>4 han</span><i style="width:48.1%"></i><b>7700</b></div>
+<div><span>5 han</span><i style="width:50%"></i><b>8000</b></div>
+<div><span>6 han</span><i style="width:75%"></i><b>12000</b></div>
+<div><span>8 han</span><i style="width:100%"></i><b>16000</b></div>
+</div>
+<div class="aside"><strong>Trong Hololive Mahjong (game bạn chơi):</strong> phòng xếp hạng bật luật <em>切り上げ満貫</em> (kiriage mangan): tay 4 han 30 fu và 3 han 60 fu được <strong>làm tròn lên mangan</strong>. Nhà con được 8000 thay vì 7700, nhà cái 12000 thay vì 11600. Hệ quả: từ 3 lên 4 han được +4100, còn từ 4 lên 5 han <strong>không thêm gì</strong>. Bảng và biểu đồ ở trên dùng luật chuẩn (không làm tròn, như Mahjong Soul) để thấy rõ quy luật nhân đôi; khi chơi Holojan, nhớ thay 7700 bằng 8000 và 11600 bằng 12000.</div>
+<p class="meta">Thanh dài gấp đôi qua mỗi han từ 1 đến 4, rồi gần như đứng yên từ 4 sang 5. Sau mangan, điểm đi theo bậc cố định (haneman, baiman…) chứ không nhân đôi nữa.</p>
+
+<h3>Bước 3 · Fu là gì, và mốc 5200 từ đâu ra?</h3>
+<p><strong>Fu</strong> là điểm phụ theo hình tay và cách thắng. Chỉ cần nhớ 3 mức hay gặp:</p>
+
+<div id="k-fu"></div>
+<p>Bảng 40 fu: 1300 · 2600 · <strong>5200</strong> · mangan. Đây là gốc của "quy tắc 5200" ở bài 3.</p>
+<p>Để ý: 4 han 40 fu = 40 × 64 = 2560, vượt 2000, nên đã là mangan. Tay nhiều fu chạm trần sớm hơn.</p>
+
+<h3>Bước 4 · Tsumo thì sao?</h3>
+<p>Khi tsumo, ba người còn lại chia nhau trả, tổng gần bằng ron:</p>
+<ul>
+<li><strong>Nhà con tsumo:</strong> nhà cái trả điểm cơ bản × 2, mỗi nhà con trả × 1. Ví dụ 2 han 30 fu: nhà cái 1000, hai nhà con mỗi người 500 → tổng 2000.</li>
+<li><strong>Nhà cái tsumo:</strong> mỗi người trả điểm cơ bản × 2. Ví dụ 2 han 30 fu: mỗi người 1000 → tổng 3000.</li>
+</ul>
+<p>Ngoài ra người thắng nhận thêm các cây riichi trên bàn (1000 mỗi cây) và 300 mỗi honba (số ván nối).</p>
+<div id="pay" class="stage-slot"></div>
+
+
+<h3>Bước 5 · Dùng bảng để ra quyết định</h3>
+<div class="rule-box">
+<p><strong>Tay 1–3 han:</strong> +1 han ≈ ×2 điểm. Đáng mất vài lá ukeire để thêm han (giữ lá đỏ, đi tanyao, riichi thay vì dama).</p>
+<p><strong>Tay 4 han (7700):</strong> +1 han chỉ +300. Ưu tiên tốc độ, đừng chậm lại vì han; gọi lá để tenpai cũng được (bài 5).</p>
+<p style="margin-bottom:0"><strong>Tay 5 han (mangan):</strong> phải lên tận 6 han mới thêm 4000. Chỉ đáng nếu gần như không mất tốc độ.</p>
+</div>
+
+<h3>Tự thử: máy tính điểm</h3>
+<p class="meta">Đổi luật, han, fu, vị trí và cách thắng để xem điểm và cách tính. Thử 4 han 30 fu với cả hai luật.</p>
+<div class="calc">
+<label>Luật <select id="c-rule"><option value="kiri">Hololive Mahjong (切り上げ満貫)</option><option value="ms">Không làm tròn (Mahjong Soul)</option></select></label>
+<label>Han <select id="c-han"></select></label>
+<label>Fu <select id="c-fu"><option value="25">25 (chiitoitsu)</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option></select></label>
+<label>Bạn là <select id="c-seat"><option value="0">nhà con</option><option value="1">nhà cái</option></select></label>
+<label>Thắng bằng <select id="c-win"><option value="ron">ron</option><option value="tsumo">tsumo</option></select></label>
+<div id="c-out" class="fb show"></div>
+</div>
+
+<h2>Thêm han từ đâu?</h2>
+<p>RB1 nói thẳng: nhờ có lá đỏ, đuổi theo yaku khó không còn đáng như trước. Riichi + dora + 1 lá đỏ đã bằng ryanpeikou (3 han) mà dễ hơn rất nhiều.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 ch.5]</a> Xếp theo độ dễ:</p>
+
+<div id="k-han"></div>
+
+
+<div class="rule-box">
+<h3>Chọn khối nào để bỏ <span class="meta">(RB1 §4.3)</span></h3>
+<p>Khi tay có 6 khối và phải bỏ một, xét cùng lúc 3 tiêu chí: <strong>hiệu quả</strong> (ukeire), <strong>giá trị</strong> (han), <strong>an toàn</strong> (lá đánh ra có nguy hiểm không).</p>
+<p style="margin-bottom:0">Ukeire bằng nhau thì giá trị quyết định. Ukeire chênh vài lá thì chọn giá trị khi tay còn rẻ. Ukeire chênh nhiều thì chọn tốc độ.</p>
+</div>
+
+
+<div id="k-block"></div>
+
+<h3>Honitsu: khi nào đi?</h3>
+<p>Honitsu đáng giá vì còn 2 han khi mở tay và kết hợp được với yakuhai, toitoi, chanta. RB1 đặt 2 điều kiện:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §5.4.1]</a></p>
+
+<div id="k-hon"></div>
+
+<p>Ngược lại, nếu tay <em>đã</em> ≥ 5200 mà không cần honitsu thì giữ hiệu quả, đừng đổi hướng.</p>
+
+<h2>Luyện tập A: điểm</h2>
+<div id="points" class="quiz"></div>
+
+<h2>Luyện tập B: có đi honitsu không?</h2>
+<p>Đông 1, bạn ngồi Nam, lượt 6.</p>
+<div id="honitsu" class="quiz"></div>
+
+<h2>Luyện tập C: đánh lá nào?</h2>
+<p>Đông 1, bạn ngồi Nam, lượt 5, không ai riichi. Năm tay đầu là bài về giá trị: máy tính ukeire có thể đánh giá các lá ngang nhau, hoặc nghiêng nhẹ về lá khác, nhưng đáp án của khoá học tính cả han. Tay cuối là ôn bài 1, chấm theo ukeire thuần.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>: §4.3 <em>Selecting tile blocks</em> (trang 97–104) và chương 5 <em>Pursuing yaku</em>, đặc biệt §5.3 (pinfu) và §5.4.1 (điều kiện đi honitsu). Bảng điểm đầy đủ: chương 6, §6.4.
+<br><span class="meta">Muốn luyện đọc điểm nhanh: <a href="https://scoringtrainer.konbamwa.net/">Scoring Trainer</a>.</span>
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "sao 4 han lên 5 han lại gần như không thêm gì?" hay "khi nào bỏ lá đỏ được?". Báo điểm giúp mình nhé, kể cả chỉ một dòng "A 4/5, B 3/3, C 4/6". Bài 7 là <strong>Bản đồ yaku</strong>, rồi Bài 8 là <strong>Phòng thủ 2</strong>.
+</div>
+
+<footer>
+Trước: <a href="0005-calling.html">Bài 5 · Mở tay</a> · Tiếp theo: <a href="0007-yaku-map.html">Bài 7 · Bản đồ yaku</a> · <a href="../reference/hand-value.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-hon"), [{ t: "Đủ cả hai điều kiện", tag: "đi", p: "<strong>1. Đủ năm khối</strong> trong một chất cộng lá chữ (hoặc gần đủ). <strong>2. Có yaku khác đi kèm</strong>, thường là đôi yakuhai.", f: [ { hand: "23p 678p 99p 55z 66z 4m 2s", good: "5566z", say: "23p, 678p, 99p, Bạch, Phát: năm khối" }, { hand: "23p 678p 99p 55z 66z", river: "4m2s", say: "Honitsu + hai yakuhai: tới mangan" } ] },
+  { t: "Chỉ có honitsu trơn", tag: "đừng đi", p: "Khoảng 2000–2600, không đáng bỏ hiệu quả. Giữ kín và riichi.", f: [ { hand: "23p 678p 99p 33z 44z 67m", hot: "3344z", say: "Tây và Bắc không có giá với bạn" } ] }]);
+
+MJ.cards(document.getElementById("k-block"), [{ t: "Ukeire bằng nhau: nhìn giá trị và an toàn", p: "Sáu khối, thừa một trong hai kanchan. 57p giữ được tanyao, 13p thì không. Lá 1p còn an toàn hơn khi phải đánh ra.", f: [ { hand: "234m 67m 456s 88s 13p 57p", say: "Hai kanchan, mỗi cái chờ 4 lá" }, { hand: "234m 67m 456s 88s 57p", river: "13p", good: "57p", say: "Bỏ 13p: còn tanyao, và lá 1 dễ đi qua hơn" } ] }]);
+
+MJ.cards(document.getElementById("k-han"), [{ t: "1. Riichi", tag: "+1, có thể hơn", p: "1 han chắc chắn, cộng cơ hội ippatsu, tsumo và ura-dora. Vì vậy vào tenpai thường quan trọng hơn đuổi yaku.", f: [ { hand: "123m 678m 345p 99s 78s", say: "Tay trơn, chờ 6s, 9s" }, { hand: "123m 678m 345p 99s 78s", in: "6s", good: "6s", say: "Riichi + pinfu + tsumo = 3 han từ tay không có gì" } ] },
+  { t: "2. Dora và lá đỏ", tag: "+1 mỗi lá", p: "Giữ lại khi ukeire bằng hoặc thua rất ít.", f: [ { hand: "234m 3450p 678s 99s 67m", say: "Có hai lá 5p, một lá đỏ. Bỏ lá nào?" }, { hand: "234m 340p 678s 99s 67m", river: "5p", good: "0p", say: "Luôn bỏ lá thường, giữ lá đỏ" } ] },
+  { t: "3. Tanyao và pinfu", tag: "gần như miễn phí", p: "Hai khối ngang nhau thì bỏ khối có lá 1/9. Khi chọn đôi, đừng để lá yakuhai làm đầu: pinfu cần đôi không có giá.", f: [ { hand: "234m 567p 88s 67m 23s 78s", good: "67m", say: "Ba ryanmen, thừa một: 67m, 23s hay 78s?" }, { hand: "234m 567p 88s 67m 23s 78s", hot: "23s", say: "23s chờ 1s, 4s; bốc 1s là mất tanyao. Bỏ khối này" } ] },
+  { t: "4. Yakuhai", tag: "+1 mỗi bộ", p: "Một đôi rồng hoặc gió có giá là một vé để mở tay (bài 5).", f: [ { hand: "66z 234m 57p 99s 678s 1m", in: "6z", good: "6z", say: "Ai đó đánh Phát" }, { hand: "234m 57p 99s 678s", meld: "666z", river: "1m", say: "Đã có yaku, tay chạy được" } ] },
+  { t: "5. Sanshoku, ittsu, honitsu", tag: "chỉ khi gần sẵn", p: "Đi khi đã có khoảng 2/3 hình. Đừng mơ quá xa.", f: [ { hand: "234m 234p 24s 678m 55p", good: "234m234p24s", in: "3s", say: "Còn đúng 3s là sanshoku 234: đáng đợi" }, { hand: "234m 68p 5s 13s 678m 55p 9p", hot: "68p13s", say: "Mới có một dãy: đừng đuổi" } ] }]);
+
+MJ.payTable(document.getElementById("pay"));
+
+MJ.cards(document.getElementById("k-fu"), [{ t: "30 fu", tag: "gặp nhiều nhất", p: "Hầu hết tay mở, và tay kín toàn dãy chờ ryanmen.", f: [ { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Dãy và ryanmen: không có gì cộng thêm fu" } ] },
+  { t: "40 fu", tag: "kín, ron", p: "Tay kín ron mà chờ xấu (kanchan, penchan, tanki) hoặc có bộ ba kín.", f: [ { hand: "234m 567m 345p 99s 79s", in: "8s", hot: "79s", say: "Chờ kanchan" }, { hand: "234m 888m 345p 99s 78s", in: "6s", hot: "888m", say: "Hoặc có một bộ ba kín" } ] },
+  { t: "25 fu", tag: "luôn luôn", p: "Chiitoitsu, dù thắng kiểu gì.", f: [ { hand: "11m 44m 77p 99p 33s 66s 4z", in: "4z", good: "4z", say: "Bảy đôi" } ] }]);
+
+MJ.hanStack(document.getElementById("hans"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Bạn pon 5p, tay không có lá 2–8 thuần và không yakuhai. Tenpai rồi có ron được không?",
+    opts: ["Không, tay mở không có yaku", "Có, tenpai là ron được ngay"], answer: 0,
+    why: "Tay không có yaku thì không thắng được. Dora không phải yaku (bài 5)." },
+  { q: "Bạn có thể chii lá của ai?",
+    opts: ["Chỉ người ngồi bên trái", "Người đánh lá đó, ai cũng được"], answer: 0,
+    why: "Chii chỉ lấy lá của kamicha. Pon thì lấy của ai cũng được (bài 5)." },
+  { q: "Đối thủ riichi. Bạn tenpai, chờ ryanmen, tay chỉ 1000. Đẩy hay bỏ?",
+    opts: ["Đẩy: tenpai và chờ tốt", "Bỏ: tay quá rẻ để mạo hiểm"], answer: 0,
+    why: "2-trên-3: tenpai + chờ tốt là đủ để đẩy (bài 4)." }
+]);
+
+MJ.mcq(document.getElementById("points"), [
+  { q: "Nhà con, ron tay 2 han 30 fu. Được bao nhiêu?",
+    opts: ["2000", "2600"], answer: 0, why: "2 han 30 fu = 2000. 2600 là mức 40 fu." },
+  { q: "Tay riichi + pinfu + 1 lá đỏ (3 han). Bốc thêm 1 dora thì tay thành bao nhiêu?",
+    opts: ["8000, hơn gấp đôi", "5200, thêm khoảng 30%"], answer: 0,
+    why: "3 han 3900 → 4 han 30 fu: luật chuẩn là 7700, Hololive Mahjong làm tròn lên mangan 8000. Một han ở mức này là hơn gấp đôi điểm." },
+  { q: "Trên Hololive Mahjong, tay đang 4 han 30 fu. Thêm 1 han nữa thì sao?",
+    opts: ["Vẫn 8000, không thêm gì", "Thành 16000, gấp đôi"], answer: 0,
+    why: "4 han 30 fu đã được làm tròn lên mangan, mà 5 han cũng là mangan. Thêm han vô ích, nên ưu tiên tốc độ." },
+  { q: "Nhà cái ron 3 han 30 fu. Được bao nhiêu?",
+    opts: ["5800", "3900"], answer: 0, why: "Nhà cái nhận khoảng 1,5 lần nhà con: 3900 × 1,5 ≈ 5800." },
+  { q: "Tay 1 han (chỉ riichi). Bỏ 2 lá ukeire để giữ khả năng tanyao. Có đáng không?",
+    opts: ["Đáng: 1000 lên 2000", "Không đáng: tốc độ là tất cả"], answer: 0,
+    why: "Ở mức 1–2 han, thêm 1 han là nhân đôi điểm, trong khi 2 lá ukeire chỉ làm chậm rất ít." }
+]);
+
+MJ.mcq(document.getElementById("honitsu"), [
+  { q: 'Tây và Bắc không phải gió có giá. Có đi honitsu với tay này không?<span data-hand="23p45p67p78p1m9s33z44z" data-small></span>',
+    opts: ["Không: dễ thành honitsu trơn", "Có: đã đủ năm khối pinzu"], answer: 0,
+    why: "Đủ khối nhưng không có yaku nào khác: rất dễ thành honitsu trơn khoảng 2000–2600. Giữ tay kín, đi riichi (RB1 §5.4.1, ví dụ Honitsu 2)." },
+  { q: 'Có đi honitsu với tay này không?<span data-hand="234p67p99p55z66z2m7s1s" data-small></span>',
+    opts: ["Có: đủ khối, có hai đôi rồng", "Không: còn lá vạn và sách"], answer: 0,
+    why: "Hai đôi rồng là hai khối có giá, cộng 234p, 67p, 99p là đủ năm khối. Honitsu + yakuhai dễ lên mangan. Bỏ dần 2m, 7s, 1s." },
+  { q: "Tay đã có gió ghế + Phát + 1 lá đỏ (khoảng 5200), đang 1-shanten hai ryanmen. Có bỏ ryanmen ở chất khác để đi honitsu?",
+    opts: ["Không: tay đã đủ đắt", "Có: honitsu cộng thêm 2–3 han"], answer: 0,
+    why: "Tay đã ≥ 5200 thì giữ hiệu quả. RB1 §5.4.1, ví dụ Honitsu 3." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "12m567m46p56s888s22p", accept: "1m2m",
+    ctx: "Không có dora trong tay.",
+    explain: "<p>Sáu khối: phải bỏ 12m hoặc 46p, và hai cách bằng ukeire (12 lá). Bỏ 12m: tay thành <strong>tanyao</strong> (+1 han), và kanchan 46p còn có thể thành ryanmen khi bốc 3p hoặc 7p, còn penchan 12m thì không.</p>" },
+  { hand: "13m345m88m07p24s678s", accept: "1m3m",
+    ctx: "Có 1 lá đỏ 5p.",
+    explain: "<p>Ba kanchan, cả năm cách bỏ đều bằng ukeire. Giữ 57p vì có <strong>lá đỏ</strong>. Giữa 13m và 24s, bỏ 13m vì có 1m, giữ được <strong>tanyao</strong>. Cùng ukeire nhưng hơn 2 han.</p>" },
+  { hand: "456m207899p22567s", accept: "9p",
+    ctx: "Có 1 lá đỏ 5p.",
+    explain: "<p>Máy tính thích bỏ <span data-tile=\"0p\"></span> nhất (29 lá) vì <span data-tile=\"9p\"></span> ghép được với 789p. Nhưng bỏ 9p chỉ mất 2 lá (27) mà giữ được <strong>1 han chắc chắn</strong>, và lá 5 là lá lẻ tốt để ghép khối. Tay rẻ: chịu mất 2 lá để thêm 1 han là đáng.</p>" },
+  { hand: "234m567m34p67p45s4z5z", accept: "5z",
+    ctx: "Bạn ngồi Nam ở ván Đông: <span data-tile=\"4z\"></span> Bắc không có giá, <span data-tile=\"5z\"></span> Bạch có giá.",
+    explain: "<p>Hai lá chữ bằng ukeire. Tay toàn ryanmen, rõ ràng là tay <strong>pinfu</strong>, nhưng chưa có đôi. Bắc ghép đôi thì làm đầu pinfu được, còn Bạch thì không (đôi yakuhai phá pinfu). Bỏ Bạch (RB1 §5.3, ví dụ Pinfu 4).</p>" },
+  { hand: "567m57p66s22p56s99s9m", accept: "9m",
+    ctx: "Không dora.",
+    explain: "<p>Bỏ <span data-tile=\"9m\"></span> hoặc <span data-tile=\"5s\"></span> cùng 8 lá. Giữ 56s để còn <strong>sanshoku 567</strong> (đã có 567m, 57p chờ 6p). Sanshoku cộng 2 han cho tay kín.</p>" },
+  { hand: "234m56m345p77p3568s",
+    ctx: "Ôn bài 1.",
+    explain: "<p>Năm khối: 234m, 56m, 345p, 77p, và 3568s là khối thứ năm có một lá thừa. Bỏ 3s hoặc 8s, giữ 56s là ryanmen. Ở đây không có lựa chọn giá trị nào khác, nên chỉ cần tối đa ukeire.</p>" }
+], { key: "0006" });
+
+/* Máy tính điểm: điểm cơ bản = fu × 2^(han+2), trần 2000 (mangan) và các bậc trên. */
+(function () {
+  var hanSel = document.getElementById("c-han");
+  for (var h = 1; h <= 13; h++) {
+    var o = document.createElement("option"); o.value = h;
+    o.textContent = h + (h >= 13 ? "+ (yakuman)" : "");
+    if (h === 3) o.selected = true;
+    hanSel.appendChild(o);
+  }
+  var up = function (x) { return Math.ceil(x / 100) * 100; };
+  function calc() {
+    var han = +hanSel.value, fu = +document.getElementById("c-fu").value;
+    var dealer = document.getElementById("c-seat").value === "1";
+    var win = document.getElementById("c-win").value;
+    var kiri = document.getElementById("c-rule").value === "kiri";
+    var out = document.getElementById("c-out");
+    if (fu === 25 && han < 2) { out.innerHTML = "<p style=\"margin:0\">Chiitoitsu đã có sẵn 2 han. Hãy chọn từ 2 han trở lên.</p>"; return; }
+    var raw = fu * Math.pow(2, han + 2), base, tier = "";
+    if (han >= 13) { base = 8000; tier = "yakuman"; }
+    else if (han >= 11) { base = 6000; tier = "sanbaiman"; }
+    else if (han >= 8) { base = 4000; tier = "baiman"; }
+    else if (han >= 6) { base = 3000; tier = "haneman"; }
+    else if (han === 5 || raw >= 2000) { base = 2000; tier = "mangan"; }
+    else if (kiri && raw >= 1920) { base = 2000; tier = "mangan"; }
+    else base = raw;
+    var how = tier
+      ? "Đạt mức <strong>" + tier + "</strong>: điểm cơ bản cố định " + base + "." +
+        (han < 5 ? " (" + fu + " × 2<sup>" + (han + 2) + "</sup> = " + raw + (raw >= 2000 ? ", vượt trần 2000.)" : ", luật 切り上げ満貫 làm tròn lên mangan.)") : "")
+      : "Điểm cơ bản = " + fu + " × 2<sup>" + (han + 2) + "</sup> = " + raw + ".";
+    var res;
+    if (win === "ron") {
+      var k = dealer ? 6 : 4, t = up(base * k);
+      res = "Ron: người đánh lá trả <strong>" + t + "</strong> (" + base + " × " + k + " = " + base * k + ", làm tròn lên hàng trăm).";
+    } else if (dealer) {
+      var e = up(base * 2);
+      res = "Tsumo: mỗi người trả " + e + " → tổng <strong>" + 3 * e + "</strong>.";
+    } else {
+      var d = up(base * 2), n = up(base);
+      res = "Tsumo: nhà cái trả " + d + ", mỗi nhà con trả " + n + " → tổng <strong>" + (d + 2 * n) + "</strong>.";
+    }
+    out.innerHTML = "<p>" + how + "</p><p style=\"margin-bottom:0\">" + res + "</p>";
+  }
+  document.querySelectorAll(".calc select").forEach(function (el) { el.onchange = calc; });
+  calc();
+})();
+</script>
+</body>
+</html>

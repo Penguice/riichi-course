@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riichi lên rank cao</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="assets/course.css?v=41">
+<script src="assets/glossary.js?v=41"></script>
+<script src="assets/shanten.js?v=41"></script>
+<script src="assets/tiles.js?v=41"></script>
+<script src="assets/stage.js?v=41"></script>
+<script src="assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<h1 class="wide">Mỗi lượt một lá.<br>Bỏ đúng lá, lên đúng rank.</h1>
+<p class="subtitle wide">Khoá học riichi cá nhân cho Hololive Mahjong (ホロじゃん). Bài đã được chia sẵn, đánh thử luôn đi.</p>
+
+<div id="lab" class="stage-slot"></div>
+
+<h2 class="wide">Bài học</h2>
+<div id="path" class="path wide"></div>
+<p class="meta wide"><span id="sum"></span> <button type="button" id="copy" class="btn" style="font-size:.84rem;padding:.4rem .8rem">Chép kết quả để gửi thầy</button></p>
+
+<h2>Học theo thứ tự nào?</h2>
+<p>Đi từ 1 tới 14, mỗi bài mở đầu bằng vài câu ôn bài cũ. Mỗi tuần một đến hai bài là vừa với 3–5 giờ, xen với trận thật. Đã chơi rank rồi thì đọc trước <a href="lessons/0012-placement.html">Bài 12</a>: nó đổi kết quả nhanh nhất.</p>
+<p>Học xong, dùng <a href="lessons/0014-self-review.html">Bài 14</a> như một công cụ hằng tuần: máy phân tích tay và sổ lỗi nằm ở đó.</p>
+
+<h2>Bảng tra</h2>
+<ul><li><a href="reference/five-block.html">Năm khối &amp; ký hiệu mpsz</a></li><li><a href="reference/complex-shapes.html">Hình phức hợp</a></li><li><a href="reference/riichi-judgement.html">Riichi hay damaten</a></li><li><a href="reference/defense.html">Phòng thủ</a></li><li><a href="reference/calling.html">Mở tay</a></li><li><a href="reference/hand-value.html">Giá trị tay</a></li><li><a href="reference/yaku.html">Toàn bộ yaku</a></li><li><a href="reference/reading.html">Đọc sông bài</a></li><li><a href="reference/hand-plan.html">Hướng tay và tay xấu</a></li><li><a href="reference/placement.html">Thứ hạng và ván cuối</a></li><li><a href="reference/one-shanten.html">Các dạng 1-shanten</a></li><li><a href="reference/self-review.html">Xem lại một trận</a></li></ul>
+</main>
+<script>
+MJ.lab(document.getElementById("lab"), { hand: "234m56m345p77p3568s", title: "Bàn tập" });
+(function () {
+  var prog = MJ.getProgress(), path = document.getElementById("path"), lines = [], n = 0;
+  MJ.lessons.forEach(function (l, i) {
+    var p = prog[l[0].slice(0, 4)], ok = 0, done = 0, total = 0;
+    Object.keys(p || {}).forEach(function (k) { ok += p[k].ok; done += p[k].done; total += p[k].total; });
+    var a = document.createElement("a"); a.href = "lessons/" + l[0] + ".html";
+    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + (i + 1) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
+      (done ? "Đúng " + ok + " / " + done + " câu đã làm" : "Chưa làm bài tập") + '</small><div class="bar"><i style="width:' + (done ? Math.round(ok / Math.max(total, 1) * 100) : 0) + '%"></i></div></div>';
+    path.appendChild(a);
+    if (done) { n++; lines.push("Bài " + (i + 1) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
+  });
+  document.getElementById("sum").textContent = n ? "Đã làm bài tập của " + n + " / " + MJ.lessons.length + " bài." : "Làm bài tập xong, kết quả sẽ tự hiện ở đây.";
+  var c = document.getElementById("copy"); c.style.display = n ? "" : "none";
+  c.onclick = function () {
+    var t = "Kết quả khoá học riichi\n" + lines.join("\n");
+    navigator.clipboard.writeText(t).then(function () { c.textContent = "Đã chép"; }, function () { prompt("Chép dòng này:", t); });
+  };
+})();
+</script>
+</body>
+</html>

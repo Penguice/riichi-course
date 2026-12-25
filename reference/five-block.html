@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bảng tra · Năm khối</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · Học ở: <a href="../lessons/0001-five-block-method.html">Bài 1</a></div>
+<h1>Năm khối — bảng tra</h1>
+<p class="subtitle">In ra, dán cạnh màn hình khi chơi Hololive Mahjong.</p>
+
+<h2>Ký hiệu mpsz</h2>
+<p><code>m</code> = Vạn (萬), <code>p</code> = Đồng (●), <code>s</code> = Sách (索), <code>z</code> = chữ. <code>0</code> = năm đỏ.</p>
+<table>
+<tr><th>1z</th><th>2z</th><th>3z</th><th>4z</th><th>5z</th><th>6z</th><th>7z</th></tr>
+<tr><td><span data-tile="1z"></span> Đông</td><td><span data-tile="2z"></span> Nam</td><td><span data-tile="3z"></span> Tây</td><td><span data-tile="4z"></span> Bắc</td><td><span data-tile="5z"></span> Bạch</td><td><span data-tile="6z"></span> Phát</td><td><span data-tile="7z"></span> Trung</td></tr>
+</table>
+<p class="meta">Ví dụ: <code>234m56m345p77p3568s</code> =</p>
+<div data-hand="234m56m345p77p3568s" data-small></div>
+
+<h2>Các khối và số lá nhận</h2>
+<table>
+<tr><th>Khối</th><th>Ví dụ</th><th>Lá nhận</th><th>Ghi chú</th></tr>
+<tr><td>Ryanmen</td><td><div data-hand="45m" data-small></div></td><td>8</td><td>Tiêu chuẩn của khối "đủ mạnh"</td></tr>
+<tr><td>Ryankan</td><td><div data-hand="246p" data-small></div></td><td>8</td><td>3 lá; tốt khi còn xa tenpai, kém dần khi gần tenpai</td></tr>
+<tr><td>Ryanmen + 1</td><td><div data-hand="344m" data-small></div></td><td>10</td><td>Nhận 2m, 5m, và 4m (thành đôi/bộ) — RB1 bảng 3.2</td></tr>
+<tr><td>Kanchan</td><td><div data-hand="46p" data-small></div></td><td>4</td><td>Có thể nâng cấp lên ryanmen</td></tr>
+<tr><td>Penchan</td><td><div data-hand="12s" data-small></div></td><td>4</td><td>Yếu nhất trong các taatsu</td></tr>
+<tr><td>Đôi</td><td><div data-hand="77p" data-small></div></td><td>2</td><td>Tốt nhất khi có đúng 2 đôi</td></tr>
+</table>
+
+<h2>Quy trình mỗi lượt</h2>
+<ol>
+<li><strong>Chia khối, đếm.</strong></li>
+<li><strong>= 5 khối:</strong> đánh lá lẻ; hoặc tỉa khối 4 lá xuống 3.</li>
+<li><strong>&gt; 5 khối:</strong> còn lá lẻ vô dụng → đánh nó, giữ 6 khối. Không còn → bỏ khối yếu nhất (penchan, đôi thứ ba). Khi bỏ penchan 12, giữ lá nào nối được với khối khác.</li>
+<li><strong>&lt; 5 khối:</strong> giữ lá lẻ dễ nối (3–7), đánh lá khó nối (chữ lẻ không có giá trị, rồi 1/9).</li>
+</ol>
+<div class="rule-box">
+<h3>Hai quy tắc</h3>
+<ol><li>Không khối nào yếu hơn ryanmen một cách không cần thiết.</li><li>Mỗi khối tối đa 3 lá.</li></ol>
+</div>
+
+<h2>Tiêu chí chọn khối để bỏ</h2>
+<p>Theo thứ tự xem xét (RB1 §4.3): <strong>1.</strong> hiệu quả lá bài · <strong>2.</strong> giá trị tay (dora, năm đỏ, yaku) · <strong>3.</strong> độ an toàn của lá sẽ đánh.</p>
+
+<footer>Nguồn: Daina Chiba, <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, ch.3–4 (dựa trên Fukuchi Makoto, <em>Haikouritsu Nyumon Doriru 76</em>).</footer>
+</main>
+</body>
+</html>

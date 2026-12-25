@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 3 · Riichi hay damaten</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0002-complex-shapes.html">Bài 2</a> · <a href="../reference/riichi-judgement.html">Bảng tra: Riichi</a></div>
+
+<h1>Bài 3 · Riichi hay damaten</h1>
+<p class="subtitle">Bạn đã tenpai. Chọn chờ nào, và có hô riichi không?</p>
+<p class="meta">~25 phút · Ôn bài 1–2 → kiến thức → 8 tay chọn chờ → 6 tình huống riichi</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Vì sao quan trọng</h2>
+<p>Riichi Book 1 gọi riichi là chiến thuật tấn công <strong>"rủi ro thấp, lợi nhuận cao"</strong>, và coi việc giữ damaten vô cớ là một trong hai lỗi lớn nhất của riichi mahjong.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.1, §7.3]</a> Khi bạn riichi, đối thủ phải chậm lại hoặc bỏ cuộc. Họ khó tenpai hơn, nên bạn có thêm lượt bốc và cũng ít bị đâm pháo hơn. Ở rank thấp trên các game online, người mới thường mắc cả hai lỗi: riichi những tay vô giá trị với chờ tệ, và giữ dama những tay đáng riichi.</p>
+
+<h2>Thuật ngữ</h2>
+
+<div id="k-terms"></div>
+
+
+<h2>Bước 1: chờ tốt hay xấu?</h2>
+<p>Một chờ được gọi là <strong>tốt</strong> khi có ít nhất 2 loại lá và hơn 4 lá để thắng.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 bảng 7.1]</a></p>
+<table>
+<tr><th>Chờ</th><th>Ví dụ</th><th>Thắng bằng</th><th>Số lá</th><th></th></tr>
+<tr><td>3 mặt</td><td><div data-hand="34567m" data-small></div></td><td>2m 5m 8m</td><td>tới 11</td><td>tốt</td></tr>
+<tr><td>Ryanmen</td><td><div data-hand="45s" data-small></div></td><td>3s 6s</td><td>8</td><td>tốt</td></tr>
+<tr><td>Nobetan</td><td><div data-hand="3456m" data-small></div></td><td>3m 6m</td><td>6</td><td>tốt</td></tr>
+<tr><td>Shanpon (2 đôi)</td><td><div data-hand="55m 99p" data-small></div></td><td>5m 9p</td><td>4</td><td>xấu</td></tr>
+<tr><td>Kanchan / Penchan</td><td><div data-hand="46s" data-small></div></td><td>5s</td><td>4</td><td>xấu</td></tr>
+<tr><td>Tanki (chờ đơn)</td><td><div data-hand="1z" data-small></div></td><td>1z</td><td>3</td><td>xấu</td></tr>
+</table>
+<p class="aside">Đó là số lá trên lý thuyết. Khi chơi, hãy trừ đi những lá đã lộ (trong sông bài, trong bộ người khác đã gọi). Ryanmen 6–9s mà bốn lá 9s đều đã bị đánh ra thì thực chất chỉ còn là penchan.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.3.1]</a></p>
+
+
+<div id="race" class="stage-slot"></div>
+<p>Ví dụ phần "trừ đi lá đã lộ":</p>
+<div id="k-dead"></div>
+
+<h2>Bước 2: có riichi không?</h2>
+<div class="rule-box">
+<h3>Quy tắc riichi <span class="meta">(RB1 §7.1)</span></h3>
+<p>Hô riichi nếu đúng <strong>ít nhất một</strong> trong ba điều kiện:</p>
+<ol>
+<li>Tay có ít nhất <strong>1 han ngoài riichi</strong> (tính cả dora, năm đỏ).</li>
+<li>Tay có <strong>chờ tốt</strong>.</li>
+<li>Bạn là <strong>nhà cái</strong> (dealer).</li>
+</ol>
+<p style="margin-bottom:0">Trường hợp duy nhất không riichi: <em>không phải nhà cái + chỉ có riichi (0 han khác) + chờ xấu</em>. Khi đó giữ dama và tìm cách cải thiện tay. Còn khi đã riichi thì <strong>riichi ngay</strong>.</p>
+</div>
+
+
+<div id="rule" class="stage-slot"></div>
+<h2>Bước 3: chờ tốt hay giá trị cao?</h2>
+<p>Đôi khi bạn chọn được giữa một chờ tốt mà tay rẻ, và một chờ xấu mà tay đắt hơn.</p>
+<div class="rule-box">
+<p>Giá trị <strong>tối thiểu</strong> của tay (khi ron) <strong>dưới 5200</strong> → ưu tiên <strong>giá trị</strong>.<br>Từ <strong>5200 trở lên</strong> → ưu tiên <strong>chờ tốt</strong>.</p>
+<p class="meta" style="margin-bottom:0">Lý do: dưới 5200, thêm 1 han gần như nhân đôi điểm, trong khi chờ xấu hiếm khi làm khả năng thắng giảm quá một nửa.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.2.2]</a></p>
+</div>
+
+<h3>Các lý do chính đáng để dama <span class="meta">(chi tiết ở bài sau)</span></h3>
+<p>RB1 §7.3 liệt kê năm trường hợp. Hai trường hợp gặp nhiều nhất: (a) tay đã <strong>đắt sẵn, từ 7700 trở lên</strong> mà không cần riichi (khi chơi có năm đỏ, như Hololive Mahjong), và có yaku để ron; (b) bạn <strong>dẫn xa ở ván cuối</strong> và riichi sẽ tạo cơ hội cho người khác vượt bạn.</p>
+<div id="k-dama"></div>
+
+
+<h2>Luyện tập A: chọn chờ khi tenpai</h2>
+<p>Mỗi tay đều có thể tenpai bằng nhiều cách. Bấm vào lá cần đánh để có chờ nhiều lá nhất. Bài được chấm bằng máy tính; "ukeire" ở đây chính là số lá thắng. Có hai tay ôn lại bài 1–2.</p>
+<div id="drill" class="drill"></div>
+
+<h2>Luyện tập B: riichi hay damaten?</h2>
+<p>Các tình huống đều ở lượt 6–8 của ván Đông 1, trừ khi đề ghi khác.</p>
+<div id="scen" class="quiz"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chương 7: Riichi judgement</em> (trang 163–188). Đặc biệt §7.1 (quy tắc ba điều kiện), §7.2.2 (chờ tốt hay giá trị cao) và §7.3 (năm lý do để dama). Chương này có quy tắc riêng cho tay chiitoitsu mà bài này chưa nói tới.
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "tay tôi có pinfu không?", "làm sao biết tay này bao nhiêu điểm?", hay dán một tình huống tenpai từ ván của bạn. Lần này nhớ báo điểm nhé: mình vẫn chưa có kết quả của bài 1–2, mà cần nó để biết nên đi tiếp sang <em>phòng thủ</em> hay ôn thêm hiệu quả lá bài.
+</div>
+
+<footer>
+Trước: <a href="0002-complex-shapes.html">Bài 2 · Hình phức hợp</a> · Tiếp theo: <a href="0004-defense-basics.html">Bài 4 · Đẩy hay bỏ cuộc</a> · <a href="../reference/riichi-judgement.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-dama"), [{ t: "Đắt sẵn, có yaku", tag: "dama", p: "Tanyao + pinfu + 1 năm đỏ + 2 dora = 5 han, đã là mangan. Riichi thêm 1 han vẫn 8000, chỉ làm người khác sợ và thôi đánh lá bạn cần.", f: [ { hand: "234m 340p 678p 55s 67s", good: "0p5s", say: "Dora 5s. Chờ 5s, 8s", in: "4s", l: { in: "Lá chỉ dora" } } ] },
+  { t: "Đắt nhưng không yaku", tag: "phải riichi", p: "Cũng nhiều dora, nhưng có 1m và 9p nên không tanyao, chờ kanchan nên không pinfu. Dama thì không ron được.", f: [ { hand: "123m 789p 340p 55s 68s", hot: "1m9p68s", good: "0p5s", say: "Không có yaku" } ] }]);
+
+MJ.cards(document.getElementById("k-dead"), [{ t: "Ryanmen chỉ còn cái tên", p: "Hình 78s chờ 6s và 9s, trên lý thuyết 8 lá. Bốn lá 9s đã ra hết thì chỉ còn 4 lá 6s, y như penchan.", f: [ { hand: "234m 567m 345p 66p 78s", in: "6s 9s", good: "69s", say: "8 lá thắng", l: { in: "Chờ" } }, { hand: "234m 567m 345p 66p 78s", in: "6s", river: "9999s", hot: "9s", say: "Còn 4 lá thắng: chờ xấu", l: { in: "Chờ", river: "Đã lộ trên bàn" } } ] },
+  { t: "Chờ kanchan mà dễ trúng", p: "Ngược lại, chờ ít loại nhưng lá đó không ai cần thì vẫn tốt hơn vẻ ngoài.", f: [ { hand: "234m 567m 345p 66p 79s", in: "8s", good: "8s", river: "99s7s", say: "7s, 9s đã ra nhiều: ít ai còn giữ 8s", l: { in: "Chờ", river: "Đã lộ trên bàn" } } ] }]);
+
+MJ.cards(document.getElementById("k-terms"), [{ t: "Damaten (dama)", p: "Tenpai với tay kín nhưng không hô riichi. Chỉ ron được khi tay có sẵn yaku.", f: [ { hand: "234m 567m 345p 66s 78s", say: "Tenpai chờ 6s, 9s. Im lặng." } ] },
+  { t: "Riichi ngay (insta-riichi)", p: "Hô riichi ngay lượt vừa tenpai, không chờ thời điểm đẹp.", f: [ { hand: "234m 56m 345p 66s 78s 1z", in: "7m", good: "7m", say: "Bốc 7m, vừa tenpai" }, { hand: "234m 567m 345p 66s 78s", river: "1z", say: "Đánh Đông xoay ngang và đặt 1000 ngay lượt này" } ] },
+  { t: "Han, dora, năm đỏ", p: "Han là đơn vị giá trị tay. Mỗi lá dora, mỗi năm đỏ cộng 1 han. Phòng 4 người có 3 năm đỏ, mỗi chất một lá.", f: [ { in: "7s", hand: "234m 067m 340p 66s 78s", good: "0m0p", say: "Lá chỉ dora 7s thì dora là 8s", l: { in: "Lá chỉ dora" } }, { hand: "234m 067m 340p 66s 78s", good: "0m0p8s", say: "2 năm đỏ + 1 dora = thêm 3 han" } ] }]);
+
+MJ.waitRace(document.getElementById("race"));
+MJ.riichiRule(document.getElementById("rule"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Tay có 7 khối, trong đó có penchan 89m và kanchan 46m. Nên bỏ khối nào trước?",
+    opts: ["Bỏ penchan 89m trước", "Bỏ kanchan 46m trước", "Giữ cả hai, bỏ đôi", "Không bỏ khối nào cả"], answer: 0,
+    why: "Penchan là khối yếu nhất. Đánh 9m thì 8m còn ghép được với 46m (bài 2, tay 3)." },
+  { q: "Nakabukure 3445m: giữ tới khi nào?",
+    opts: ["Tới khi tay 1-shanten", "Tới khi tay tenpai", "Phá ngay lập tức", "Giữ tới cuối ván"], answer: 0,
+    why: "Giữ khi còn từ 2-shanten trở lên; tới 1-shanten thì phá, vì nếu còn nguyên khi tenpai thì chờ rất tệ." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "457m234p678s345s11z",
+    explain: '<p>Đánh <span data-tile="7m"></span> để giữ ryanmen <span data-tile="4m"></span><span data-tile="5m"></span> (chờ 3m, 6m = 8 lá). Đánh 4m thì còn kanchan 57m, chỉ 4 lá.</p>' },
+  { hand: "556m99p234p678s345s",
+    explain: '<p>Đánh <span data-tile="5m"></span>: còn ryanmen 56m (4m, 7m = 8 lá) và đôi 99p làm đầu. Đánh 6m thì thành shanpon 55m + 99p, chỉ 4 lá.</p>' },
+  { hand: "12m34m567p2p88p345s6z",
+    explain: '<p><em>Ôn bài 1.</em> Đủ 5 khối. Lá lẻ 2p có thể thay thế penchan 12m, còn Phát lẻ thì không. Đánh <span data-tile="6z"></span>.</p>' },
+  { hand: "3456m234p678s345s1z",
+    explain: '<p>Đánh <span data-tile="1z"></span>: nobetan <span data-tile="3m"></span><span data-tile="4m"></span><span data-tile="5m"></span><span data-tile="6m"></span> chờ 3m và 6m (6 lá). Giữ 1z thì chỉ chờ đơn 1z (3 lá).</p>' },
+  { hand: "34567m234p678s11z9p",
+    explain: '<p>Đánh <span data-tile="9p"></span>: <span data-tile="3m"></span>…<span data-tile="7m"></span> là chờ <strong>3 mặt</strong>: 2m, 5m, 8m (11 lá).</p>' },
+  { hand: "2445p68m345s11z789s",
+    explain: '<p><em>Ôn bài 2.</em> Đánh 2p, còn 445p (ryanmen + 1). Tay vẫn đúng 2 đôi.</p>' },
+  { hand: "1113m234p678s345s5z",
+    explain: '<p>Đánh <span data-tile="5z"></span>. Hình <span data-tile="1m"></span><span data-tile="1m"></span><span data-tile="1m"></span><span data-tile="3m"></span> chờ <strong>2 loại</strong>: 2m (đôi 11m làm đầu + dãy 123m) và 3m (bộ 111m + đôi 33m). Tổng 7 lá, so với chờ đơn Bạch chỉ 3 lá. Hình này dễ bỏ sót!</p>' },
+  { hand: "4566m234p678s345s1z",
+    explain: '<p>Đánh <span data-tile="1z"></span>. <span data-tile="4m"></span><span data-tile="5m"></span><span data-tile="6m"></span><span data-tile="6m"></span> chờ 3m và 6m: hoặc 45m + đôi 66m, hoặc 456m + chờ đơn 6m. Tổng 6 lá.</p>' }
+], { key: "0003" });
+
+MJ.mcq(document.getElementById("scen"), [
+  { q: 'Bạn là nhà con (không phải nhà cái), không có dora. Vừa tenpai: <div data-hand="234m567p34s678s99s"></div>Chờ 2s–5s, tay có pinfu.',
+    opts: ["Riichi ngay lượt này", "Damaten, không riichi"], answer: 0,
+    why: "Có pinfu (1 han) và chờ ryanmen: thoả cả điều kiện 1 lẫn 2. Riichi ngay — đừng chờ đổi sang tanyao." },
+  { q: 'Bạn là nhà con, không có dora. Vừa tenpai: <div data-hand="234m567p46s678s99p"></div>Chờ kanchan 5s, tay không có yaku nào.',
+    opts: ["Riichi ngay lượt này", "Damaten, không riichi"], answer: 1,
+    why: "Đây đúng là trường hợp duy nhất RB1 cấm riichi: nhà con + chỉ có riichi + chờ xấu. Giữ dama và chờ bốc được 3s hoặc 7s để đổi sang ryanmen." },
+  { q: 'Cùng tay đó, nhưng lần này <strong>bạn là nhà cái</strong>: <div data-hand="234m567p46s678s99p"></div>',
+    opts: ["Riichi ngay lượt này", "Damaten, không riichi"], answer: 0,
+    why: "Điều kiện 3: nhà cái được điểm gấp 1,5 lần, và nếu thắng thì được làm cái tiếp. Riichi." },
+  { q: 'Bạn là nhà con. Tay giống hệt, nhưng lá 5p là <strong>năm đỏ</strong>: <div data-hand="234m067p46s678s99p"></div>',
+    opts: ["Riichi ngay lượt này", "Damaten, không riichi"], answer: 0,
+    why: "Năm đỏ = 1 han ngoài riichi (điều kiện 1). Đã riichi thì riichi ngay, dù chờ kanchan." },
+  { q: 'Nhà con, không dora. Đánh lá nào thì cũng tenpai: <div data-hand="234m567p678p455s55z"></div>Đánh 5s → ryanmen 3s–6s (8 lá), tay chỉ có riichi. Đánh 4s → shanpon 5s + Bạch (4 lá); thắng bằng Bạch thì có thêm yakuhai.',
+    opts: ["Riichi, đánh 5s, chờ 3s–6s", "Riichi, đánh 4s, chờ shanpon"], answer: 1,
+    why: "Tay tối thiểu (riichi 1 han ≈ 1300) còn xa 5200, nên ưu tiên giá trị: thắng bằng Bạch được gấp đôi điểm. Đây là ví dụ kiểu RB1 §7.2.2. Bạn vẫn riichi trong cả hai cách." },
+  { q: 'Nam 4 (ván cuối), bạn là nhà cái và dẫn đầu: <strong>Bạn 39000</strong>, Nam 22900, Tây 13000, Bắc 25100. Bạn tenpai với chờ ryanmen tốt, tay có yaku.',
+    opts: ["Riichi ngay lượt này", "Damaten, không riichi"], answer: 1,
+    why: "Cách dama sẵn đã đủ an toàn: không ai lật được bạn chỉ bằng một mangan. Riichi tốn 1000 điểm và bạn mất khả năng phòng thủ, khiến Bắc có thể vượt bằng mangan tsumo. Đây chính là ví dụ trong RB1 §7.3.2." }
+]);
+</script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 12 · Chiến lược thứ hạng</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+<script src="../assets/widgets2.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0011-bad-hands.html">Bài 11</a> · <a href="../reference/placement.html">Bảng tra: Thứ hạng và ván cuối</a></div>
+
+<h1>Bài 12 · Chiến lược thứ hạng</h1>
+<p class="subtitle">Rank không đếm bạn thắng bao nhiêu ván. Nó đếm bạn đứng thứ mấy khi trận kết thúc.</p>
+<p class="meta">~35 phút · Ôn bài 9–11 → điểm rank của Holojan → Nam 4 cần tay bao nhiêu → khi dẫn đầu → 12 câu</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Rank Hololive Mahjong hoạt động thế nào</h2>
+<p>Bậc rank đi từ <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, trên cùng là <strong>L1</strong>. Bốn người và ba người tính riêng. Phòng Bronze dành cho D tới C++, nên từ B bạn sẽ phải sang phòng cao hơn.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
+<p>Bảng trong game ghi "điểm rank cơ bản" (ảnh bạn gửi): tonpuu +20 / +10 / 0 / −5 đến −20, hanchan gấp đôi. Nhưng điểm thật cộng thêm hai phần nữa. Trang holojong.com có bốn kết quả thật ở tonpuu, và cả bốn khớp với một công thức:</p>
+<div class="rule-box" style="text-align:center"><strong>điểm rank = cơ bản + uma + (điểm cuối − 25000) ÷ 1000</strong>, làm tròn lên<br><span class="meta">uma: +15 / +5 / −5 / −15</span></div>
+<table>
+<tr><th>Hạng</th><th>Điểm cuối</th><th>Cơ bản + uma + điểm số</th><th>Game cho</th></tr>
+<tr><td>1</td><td>37100</td><td>20 + 15 + 13 = 48</td><td>+48</td></tr>
+<tr><td>2</td><td>26000</td><td>10 + 5 + 1 = 16</td><td>+16</td></tr>
+<tr><td>3</td><td>19800</td><td>0 − 5 − 5 = −10</td><td>−10</td></tr>
+<tr><td>4</td><td>17100</td><td>−10 − 15 − 7 = −32</td><td>−32</td></tr>
+</table>
+<p class="aside">Công thức này do khoá học suy ra từ bốn kết quả của một trận, game không công bố. Sau trận tới, hãy so với số bạn nhận được. Nếu lệch, chụp gửi mình để sửa.</p>
+<div id="pt" class="stage-slot"></div>
+<p>Rút ra ba điều:</p>
+<ol>
+<li><strong>Lên một hạng đáng khoảng 20.000 điểm trên bàn.</strong> Hạng 3 lên 2, hay 2 lên 1, đều +20 điểm rank ở tonpuu. Một tay mangan chỉ +8. Ở ván cuối, tay 1000 điểm đổi được hạng quý hơn haneman không đổi được gì.</li>
+<li><strong>Hạng 4 đắt dần theo rank.</strong> Khoảng cách 3–4 là 15 lúc phạt nhẹ nhất, 30 lúc nặng nhất. Càng lên cao, tránh bét càng quan trọng hơn cố về nhất.</li>
+<li><strong>Hanchan không gấp đôi hoàn toàn.</strong> Chỉ phần cơ bản gấp đôi, uma và điểm số giữ nguyên. Tính theo giờ chơi thì tonpuu cho bạn nhiều uma hơn, cả khi thắng lẫn khi thua. (Lần trước mình nói hai kiểu "ngang nhau" theo giờ, chỗ đó chưa chính xác.)</li>
+</ol>
+
+<h2>Nam 4: ba cách vượt</h2>
+<p>Trước khi ván cuối chia bài, hãy tính khoảng cách với người ngay trên bạn. Có ba cách vượt, và cần ba tay khác nhau:</p>
+<ul>
+<li><strong>Ron người khác:</strong> bạn chỉ được số điểm của tay. Đòi tay đắt nhất, nhưng thực tế nhất. RB1 khuyên lấy cách này làm mốc.</li>
+<li><strong>Tsumo:</strong> người kia cũng phải trả, nên khoảng cách thu hẹp nhiều hơn số bạn nhận.</li>
+<li><strong>Ron đúng người đó:</strong> khoảng cách thu hẹp gấp đôi. Đừng trông vào nó, vì họ đang thủ.</li>
+</ul>
+<div id="gap" class="stage-slot"></div>
+<div id="last" class="stage-slot"></div>
+<p>Những con số nên thuộc, khi bạn là nhà con:</p>
+<table>
+<tr><th>Tsumo</th><th>Thu hẹp với nhà con</th><th>Thu hẹp với nhà cái</th></tr>
+<tr><td>2 han (500–1000)</td><td>2500</td><td>3000</td></tr>
+<tr><td>3 han (1000–2000)</td><td>5000</td><td>6000</td></tr>
+<tr><td>3 han 40 fu (1300–2600)</td><td>6500</td><td>7800</td></tr>
+<tr class="isbest"><td>Mangan (2000–4000)</td><td>10000</td><td>12000</td></tr>
+<tr><td>Haneman (3000–6000)</td><td>15000</td><td>18000</td></tr>
+</table>
+<p class="meta">Mỗi honba thêm 400. Bảng theo RB1 bảng 10.1–10.4; ở Hololive Mahjong 4 han 30 fu đã là mangan.</p>
+
+<h2>Trước đó: Nam 3 là lúc sửa khoảng cách</h2>
+<div class="rule-box"><p><strong>Đang thua:</strong> đưa khoảng cách về <strong>dưới 10000</strong> trước khi vào Nam 4. Đó là một mangan tsumo.</p>
+<p><strong>Đang dẫn:</strong> đẩy khoảng cách lên <strong>trên 10000</strong>, hoặc trên 12000 nếu bạn làm cái ở Nam 4.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §10.2]</a></p></div>
+<p>Vì vậy ở Nam 3, dẫn 1000 điểm mà tenpai thì cứ riichi. Thắng dama rồi dẫn 3600 cũng mong manh như dẫn 1000. Với tonpuu, đọc "Nam 3" thành "Đông 3".</p>
+
+<h2>Khi bạn dẫn đầu ở ván cuối</h2>
+<ol>
+<li><strong>Kiểm tra mốc 30000 trước.</strong> Chưa ai có 30000 thì hết Nam 4 vẫn chơi tiếp, và ai chạm 30000 là trận dừng. Dẫn với 28500 thì bạn cần thắng thêm một tay, không phải cần ngồi yên.</li>
+<li><strong>Tay rẻ và nhanh.</strong> Pon yakuhai, tanyao mở, 1000 điểm là đủ. Đây là lúc quy tắc "đừng mở tay rẻ" của Bài 5 không áp dụng.</li>
+<li><strong>Không riichi nếu không cần.</strong> Riichi mất 1000 đặt cược và khoá tay bạn lại đúng lúc cần phòng thủ.</li>
+<li><strong>Biết ai làm hại được mình.</strong> Dẫn 15200 thì haneman tsumo của nhà con cũng không vượt được. Thứ duy nhất đáng sợ là bạn tự đâm mangan cho họ.</li>
+<li><strong>Để người khác thắng giúp.</strong> Hạng 3 và 4 thắng nhỏ cũng kết thúc trận. Đánh lá dễ gọi cho họ là một nước đi thật sự.</li>
+</ol>
+
+<div id="k-lead"></div>
+
+<h2>Khi bạn đang bét</h2>
+<ul>
+<li>Riichi mọi tay riichi được. Giá của việc thua thêm điểm nhỏ (−1 điểm rank mỗi 1000), giá của một hạng thì lớn.</li>
+<li>Nhưng nhìn thanh âm điểm: tobi kết thúc trận ngay với bạn ở hạng 4.</li>
+<li>Khoảng cách không thể vượt bằng một tay thì giữ cho nó không tệ hơn, và cố giữ lượt cái.</li>
+</ul>
+
+<h2>Luyện tập A · Cần tay bao nhiêu?</h2>
+<p>Nam 4, bạn là nhà con. Tự tính trước, rồi kiểm lại bằng bàn thử ở trên.</p>
+<div id="a" class="quiz"></div>
+
+<h2>Luyện tập B · Quyết định theo hạng</h2>
+<div id="b" class="quiz"></div>
+
+<div class="source"><strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chương 10 (trang 235–247). Ngắn, và là chương đổi kết quả nhanh nhất. <br><span class="meta">Rank Holojan: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (trang do người chơi làm, cập nhật 24/12/2026; điểm của phòng Silver trở lên vẫn chưa có), và ảnh chụp luật trong game của bạn.</span></div>
+
+<div class="callout ask"><strong>Giúp mình hoàn thiện bài này.</strong> Khi mở được phòng Silver, chụp bảng ランクポイント変動 của phòng đó. Và cho mình biết bạn muốn lên tới bậc nào: B, A hay S?</div>
+
+<footer>
+Trước: <a href="0011-bad-hands.html">Bài 11 · Tay xấu</a> · Tiếp theo: <a href="0013-advanced-efficiency.html">Bài 13 · Hiệu quả nâng cao</a> · <a href="../reference/placement.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-lead"), [{ t: "Dẫn đầu, có đôi yakuhai", tag: "pon ngay", p: "Tay này ở ván đầu là rẻ và chậm. Ở ván cuối khi bạn đang nhất, 1000 điểm là tay đẹp nhất trên đời.", f: [ { hand: "77z 246m 88p 5678s 3p 9m", in: "7z", good: "7z", say: "Nam 4, bạn nhất với 38000" }, { hand: "246m 88p 5678s 3p", meld: "777z", river: "9m", say: "Thắng tay nào cũng về nhất" } ] },
+  { t: "Dẫn đầu, có người riichi", tag: "phá tay", p: "Bạn hơn người nhì 15200: haneman tsumo cũng không vượt được. Chỉ đâm pháo mới mất hạng.", l: { river: "Sông của người riichi" }, f: [ { hand: "234m 678m 45p 99p 57s 2s", river: "9p4z2m8p", say: "1-shanten khá đẹp" }, { hand: "234m 678m 45p 9p 57s 2s", river: "9p4z2m8p", good: "9p2m", say: "Phá đôi 9p, rồi 2m: genbutsu cả hai" } ] }]);
+
+MJ.gapBars(document.getElementById("gap"));
+
+MJ.rankPt(document.getElementById("pt"));
+MJ.lastHand(document.getElementById("last"));
+MJ.mcq(document.getElementById("review"), [
+  { q: "Tay vừa rẻ vừa chậm, không yakuhai. Kế hoạch?", opts: ["Thủ, giữ kín", "Mở để nhanh hơn"], answer: 0, why: "Mở tay rẻ và chậm là điều cấm kỵ (bài 5, 11)." },
+  { q: "5 đôi, một đôi là đôi chết. Vừa có bộ ba. Đi đâu?", opts: ["Chiitoitsu", "Toitoi"], answer: 0, why: "Có đôi chết thì chỉ còn chiitoitsu (bài 10)." },
+  { q: "Đối thủ bỏ sạch vạn và sách. Lá nào an toàn hơn?", opts: ["Lá vạn chưa ai đánh", "Lá đồng suji"], answer: 0, why: "Họ gom đồng: suji không cứu được (bài 9)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: "Người trên bạn hơn 1800, là nhà con. Tay nhỏ nhất để ron người khác mà vượt?", opts: ["2 han (2000)", "1 han (1000)"], answer: 0, why: "Cần hơn 1800. Thêm đúng một han là đổi được cả một hạng." },
+  { q: "Hơn 9500, nhà con. Tsumo tay nào vượt được?", opts: ["Mangan", "3 han 40 fu"], answer: 0, why: "Mangan tsumo thu hẹp 8000 + 2000 = 10000. Tsumo 5200 chỉ thu hẹp 6500." },
+  { q: "Hơn 11000, và người đó đang làm cái. Mangan tsumo có đủ không?", opts: ["Đủ", "Không đủ"], answer: 0, why: "Nhà cái trả 4000: 8000 + 4000 = 12000." },
+  { q: "Hơn 15200, nhà con. Ron thẳng người đó thì cần gì?", opts: ["Mangan", "Haneman"], answer: 0, why: "Ron trực tiếp thu hẹp gấp đôi: 8000 × 2 = 16000." },
+  { q: "Bạn nhì, cách nhất 3300. Tenpai pinfu chờ đẹp, dama được 1000. Làm gì?", opts: ["Riichi", "Dama"], answer: 0, why: "1000 không đổi được gì. Riichi + pinfu + tsumo là 700–1300, thu hẹp 3400: vừa đủ vượt. Ví dụ này lấy từ RB1 §10.1." }
+]);
+MJ.mcq(document.getElementById("b"), [
+  { q: "Hết Nam 4. Bạn dẫn với 29000, không ai có 30000. Chuyện gì xảy ra?", opts: ["Chơi tiếp sang vòng Tây", "Bạn về nhất"], answer: 0, why: "Luật Holojan: cần 30000 để kết thúc. Ai chạm trước thì trận dừng." },
+  { q: "Nam 4, bạn nhất, hơn người nhì 15200, cả hai là nhà con. Có người riichi, tay bạn 1-shanten.", opts: ["Bỏ cuộc hoàn toàn", "Đẩy tới tenpai"], answer: 0, why: "Haneman tsumo cũng không vượt được bạn. Chỉ có đâm pháo mới làm bạn mất nhất." },
+  { q: "Nam 3, bạn hơn người nhì 1000. Tenpai chờ đẹp, dama có yaku.", opts: ["Riichi", "Dama cho chắc"], answer: 0, why: "Mục tiêu là vào Nam 4 với hơn 10000. Dẫn 3600 vẫn dễ bị vượt (RB1 §10.2)." },
+  { q: "Nam 4, bạn nhất với 38000, hơn nhì 6000. Có đôi Trung, tay còn lại lộn xộn. Ai đó đánh Trung.", opts: ["Pon", "Bỏ qua, tay rẻ quá"], answer: 0, why: "Bất kỳ tay thắng nào cũng kết thúc trận ở hạng 1. Giá trị tay không còn quan trọng." },
+  { q: "Nam 4, bạn hạng 3, cách nhì 14000, hơn bét 900. Tay rẻ, sắp tenpai.", opts: ["Thắng tay rẻ, giữ hạng 3", "Phá tay, đuổi haneman"], answer: 0, why: "Hạng 3 xuống 4 mất 15–30 điểm rank. Giữ cái chắc trong tay." },
+  { q: "Ở tonpuu, tay nào đáng hơn cho rank?", opts: ["1000 điểm, lên được một hạng", "8000 điểm, hạng không đổi"], answer: 0, why: "Lên một hạng khoảng +20 và điểm số +1, so với +8." },
+  { q: "Nam 4, bạn nhất và là nhà cái, hơn nhì 5000. Hết bài, bạn tenpai không ai biết.", opts: ["Úp bài, nhận noten", "Lật bài tenpai"], answer: 0, why: "Noten làm bạn mất tối đa 4000 khoảng cách mà trận kết thúc. Lật tenpai là giữ lượt cái, phải đánh thêm ván nữa (RB1 §10.2). Nhớ kiểm tra bạn có trên 30000 sau khi trả." }
+]);
+</script>
+</body>
+</html>

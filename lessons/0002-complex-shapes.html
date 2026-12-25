@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 2 · Hình phức hợp</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0001-five-block-method.html">Bài 1</a> · <a href="../reference/complex-shapes.html">Bảng tra: Hình phức hợp</a></div>
+
+<h1>Bài 2 · Hình phức hợp</h1>
+<p class="subtitle">Khi đếm số lá trước mắt chưa đủ: nhận ra những hình 3–4 lá đáng giữ.</p>
+<p class="meta">~25 phút · Ôn bài 1 → kiến thức → luyện 8 tay bài</p>
+
+<h2>Ôn bài 1</h2>
+<p>Trả lời từ trí nhớ trước khi đọc tiếp.</p>
+<div id="review" class="quiz"></div>
+
+<h2>Vì sao cần bài này</h2>
+<p>Ở <a href="0001-five-block-method.html">bài 1</a>, đáp án luôn là lá cho ukeire cao nhất. Nhưng ukeire chỉ nhìn <em>một</em> lượt bốc. Có những hình chưa nhận nhiều lá ngay bây giờ nhưng sau đó sinh ra <strong>chờ ryanmen</strong>. Người chơi mạnh giữ những hình này. Riichi Book 1 gọi việc chạy theo số lá trước mắt mà phá chúng là "quá thiển cận" (<em>too myopic</em>).<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.2]</a></p>
+<p>Khi leo rank, điều này quan trọng vì chất lượng chờ quyết định bạn thắng được bao nhiêu ván khi đã riichi.</p>
+
+<h2>Bốn hình cần nhận ra</h2>
+<div id="shapes" class="stage-slot"></div>
+
+
+<h3>1. Taatsu + 1</h3>
+<p>Một taatsu kèm một lá trùng, ví dụ <span data-tile="3m"></span><span data-tile="4m"></span><span data-tile="4m"></span> (ryanmen + 1) hay <span data-tile="5p"></span><span data-tile="5p"></span><span data-tile="7p"></span> (kanchan + 1). Hình này vừa có thể thành dãy (run), vừa có thể thành bộ ba (set), nên nhận thêm lá.</p>
+<table>
+<tr><th>Hình</th><th>Ví dụ</th><th>Số lá nhận</th></tr>
+<tr><td>Ryanmen + 1</td><td><div data-hand="344m" data-small></div></td><td>3 loại · 10 lá</td></tr>
+<tr><td>Kanchan + 1</td><td><div data-hand="557p" data-small></div></td><td>2 loại · 6 lá</td></tr>
+<tr><td>Penchan + 1</td><td><div data-hand="122s" data-small></div></td><td>2 loại · 6 lá</td></tr>
+</table>
+<div class="rule-box"><strong>Phải phá một trong hai hình +1?</strong> Phá hình có taatsu <em>mạnh</em> (ryanmen đủ mạnh để đứng một mình) bằng cách đánh lá "+1" của nó. Giữ lá đệm cho taatsu <em>yếu</em>.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.1]</a></div>
+<div id="k-plus"></div>
+
+
+<h3>2. Nobetan: bốn lá liên tiếp</h3>
+<div data-hand="3456p"></div>
+<p>Hình này là ứng viên cho <strong>hai dãy</strong>: bốc <span data-tile="4p"></span> thì thành 345 + ryanmen 46… Hai hình giữa là 3456 và 4567 nhận tới <strong>8 loại · 28 lá</strong>, nhiều nhất trong các hình 4 lá. 2345 và 5678 nhận 7 loại · 24 lá; 1234 và 6789 nhận 6 loại · 20 lá.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 bảng 3.3]</a></p>
+<div class="rule-box"><strong>Giữ 3456 / 4567 cho tới khi tay 1-shanten.</strong> Đừng phá chỉ vì ukeire trước mắt nhỉnh hơn một chút.</div>
+
+<h3>3. Nakabukure: lá phồng giữa dãy</h3>
+<div data-hand="3445m"></div>
+<p>Đây là một dãy 345 kèm một lá 4 thừa ở giữa. Mọi hình từ 2334 đến 6778 đều có <strong>4 loại lá</strong> biến nó thành một dãy hoàn chỉnh + một ryanmen. Với 3445: bốc 2, 3, 5 hoặc 6.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.2]</a></p>
+<div class="rule-box"><strong>Giữ nakabukure cho tới khi tay 1-shanten.</strong> Nếu nó còn nguyên khi tenpai thì chờ rất tệ (chờ lá 4 mà bạn đã giữ 2 lá), nên tới 1-shanten thì được phá.</div>
+
+<h3>4. Hình nhảy: lá cách dãy hai bậc</h3>
+<div data-hand="3457p"></div>
+<p>Lá <span data-tile="7p"></span> ở đây quý hơn một lá 7p đứng lẻ, vì nó có thể kết hợp với dãy để tạo thêm taatsu hoặc chờ 3 mặt. Khi phải chọn giữa lá nhảy và một lá lẻ thật sự, hãy đánh lá lẻ.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 bảng 3.4]</a></p>
+
+<h2>Kiểm tra nhanh</h2>
+<div id="mcq" class="quiz"></div>
+
+<h2>Luyện tập: 8 tay bài</h2>
+<p>Có hai tay ôn bài 1, xen giữa các tay mới. Ở vài tay, máy tính cho hai lá hoà ukeire nhưng khoá học chỉ chấp nhận một lá — lá giữ được hình tốt. Đó chính là điểm của bài này. Hãy gọi tên hình trong đầu trước khi bấm.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>§3.3 Complex shapes</em> (trang 65–75) và <em>§3.4 Waits</em> (trang 76–81). Các bảng 3.3 và 3.4 liệt kê đầy đủ số lá nhận của từng hình nobetan và hình nhảy.
+<br><span class="meta">Luyện thêm: <a href="https://euophrys.itch.io/mahjong-efficiency-trainer">Mahjong Efficiency Trainer</a>. Nhớ rằng trainer chấm theo ukeire, nên thỉnh thoảng sẽ "phạt" bạn vì giữ nobetan — đó là lúc bạn đúng.</span>
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ: "tại sao 3456 lại là hai dãy?", hay "tay này từ ván của tôi thì sao?". Làm xong, báo điểm cả hai phần (ôn tập + tay bài) để mình biết nên củng cố hay đi tiếp sang <em>quyết định riichi</em>.
+</div>
+
+<footer>
+Trước: <a href="0001-five-block-method.html">Bài 1 · Năm khối</a> · Tiếp theo: <a href="0003-riichi-judgement.html">Bài 3 · Riichi hay damaten</a> · <a href="../reference/complex-shapes.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-plus"), [{ t: "Hai hình +1, phải bỏ một lá", p: "344m và 557p đều có lá đệm. 34m tự đứng được vì là ryanmen, nên bỏ đệm của nó.", f: [
+    { hand: "123s 789s 344m 557p", say: "Hai hình +1" }, { hand: "123s 789s 344m 557p", hot: "4m", good: "557p", say: "Bỏ 4m: 34m vẫn chờ 2m và 5m như cũ" }, { hand: "123s 789s 34m 557p", river: "4m", say: "557p giữ được cả 6p lẫn 5p" } ] }]);
+
+MJ.shapeLab(document.getElementById("shapes"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Tay chuẩn có mấy khối, và quy tắc 2 của năm khối là gì?",
+    opts: ["5 khối; mỗi khối tối đa ba lá", "5 khối; mỗi khối tối thiểu ba lá", "6 khối; mỗi khối tối đa ba lá", "4 khối; mỗi khối tối đa bốn lá"], answer: 0,
+    why: "4 bộ + 1 đôi = 5 khối. Khối có 4 lá thường chứa một lá thừa." },
+  { q: "Tay 1-shanten nghĩa là gì?",
+    opts: ["Cần thêm một lá tốt để tenpai", "Cần thêm một lá tốt để thắng", "Còn đúng một khối chưa xong", "Đã có một bộ ba hoàn chỉnh"], answer: 0,
+    why: "Tenpai = 0-shanten (thiếu 1 lá là thắng). 1-shanten thiếu 1 lá tốt nữa mới tới tenpai." }
+]);
+
+MJ.mcq(document.getElementById("mcq"), [
+  { q: "Nên giữ hình nobetan 3456 cho tới khi nào?",
+    opts: ["Tới khi tay 1-shanten", "Tới khi tay 3-shanten", "Tới khi ai đó riichi", "Tới khi hết bài bốc"], answer: 0,
+    why: "RB1: giữ 3456/4567 cho tới khi tay 1-shanten hoặc tenpai, vì chúng sinh ra hai dãy và chờ ryanmen." },
+  { q: "Tay có 344m và 557p, phải phá một hình. Đánh lá nào?",
+    opts: ["Đánh 4m, giữ 34m", "Đánh 5p, giữ 57p", "Đánh 7p, giữ 55p", "Đánh 3m, giữ 44m"], answer: 0,
+    why: "Ryanmen 34m đủ mạnh, không cần lá đệm; kanchan 57p yếu nên giữ lá 5p thừa để có thể thành bộ ba." },
+  { q: "Trong 3457p, lá 7p so với một lá 7p đứng lẻ thì sao?",
+    opts: ["Giá trị cao hơn lá lẻ", "Giá trị thấp hơn lá lẻ", "Giá trị bằng với lá lẻ", "Không thể so sánh được"], answer: 0,
+    why: "Lá nhảy kết hợp được với dãy bên cạnh, nên nhận nhiều loại lá hơn một lá lẻ." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "344m557p234s678s99m", accept: "4m",
+    explain: '<p>Chia khối:</p><div data-hand="344m 557p 234s 678s 99m" data-small></div><p>Hai hình +1 và ba đôi (44m, 55p, 99m) — phải phá một. Đánh 4m hay 5p đều nhận 16 lá. Nhưng ryanmen <span data-tile="3m"></span><span data-tile="4m"></span> đứng một mình vẫn mạnh, còn kanchan <span data-tile="5p"></span><span data-tile="7p"></span> thì yếu. Nên đánh <span data-tile="4m"></span> và giữ lá đệm cho 557p.</p>' },
+  { hand: "345m3p5p7p678s99s23s9m",
+    explain: '<p><em>Ôn bài 1.</em> Chia khối:</p><div data-hand="345m 357p 678s 99s 23s 9m" data-small></div><p>Đủ 5 khối (357p là ryankan, tính là một khối 3 lá), còn lá lẻ <span data-tile="9m"></span>. Đánh 9m.</p>' },
+  { hand: "3456p46m79s12s55z89m", accept: "9m",
+    explain: '<p>Chia khối:</p><div data-hand="3456p 46m 89m 79s 12s 55z" data-small></div><p>Quá nhiều khối: nobetan 3456p tính như hai, cộng thêm 4 taatsu và một đôi. Đánh 9m, 3p hay 6p đều nhận 16 lá. Nhưng đánh 3p/6p là phá nobetan để đổi lấy một dãy, khiến tay chỉ còn toàn kanchan/penchan. Đánh <span data-tile="9m"></span> thì bỏ được penchan, và 8m còn ghép với 46m thành ryankan 468m.</p>' },
+  { hand: "3457p23m678s46m99s2s",
+    explain: '<p>Chia khối:</p><div data-hand="345p 7p 23m 678s 46m 99s 2s" data-small></div><p>Đủ 5 khối, hai lá "lẻ": <span data-tile="7p"></span> và <span data-tile="2s"></span>. Nhưng 7p là lá nhảy của 3457p, nên quý hơn. Đánh <span data-tile="2s"></span> (nhận 46 lá so với 39).</p>' },
+  { hand: "3445m13p57s79p11z2s9s", accept: "2s",
+    explain: '<p>Chia khối:</p><div data-hand="3445m 13p 79p 57s 11z 2s 9s" data-small></div><p>Tay 2-shanten, toàn kanchan. Đánh 4m (thành dãy 345m) và đánh 2s đều nhận 16 lá. Nhưng 4m là lá phồng của nakabukure 3445m. Giữ nó thì bốc 2m/3m/5m/6m sẽ có ngay dãy + ryanmen — thứ tay này đang thiếu. Đánh lá lẻ <span data-tile="2s"></span>. (9s đi với 57s thành ryankan, nên giữ.)</p>' },
+  { hand: "234m678p45s99s19m5p2z", ctx: "Ván Đông, bạn ngồi Bắc → Nam (2z) không phải yakuhai.",
+    explain: '<p><em>Ôn bài 1.</em> Chia khối:</p><div data-hand="234m 678p 45s 99s 1m 9m 5p 2z" data-small></div><p>Chỉ có 4 khối, nên cần lá lẻ dễ nối nhất. Đánh Nam lẻ <span data-tile="2z"></span>. Bạn còn nhớ tay này từ bài 1 không?</p>' },
+  { hand: "2445p68m345s11z789s",
+    explain: '<p>Chia khối:</p><div data-hand="2445p 68m 345s 789s 11z" data-small></div><p>Khối đồng có 4 lá. Đánh <span data-tile="2p"></span> để còn <span data-tile="4p"></span><span data-tile="4p"></span><span data-tile="5p"></span>: ryanmen + 1, nhận 3p, 6p và 4p, đồng thời tay vẫn đúng 2 đôi. Đánh 4p hoặc 5p chỉ còn 12 lá.</p>' },
+  { hand: "3445m79p13s678s11z9p",
+    explain: '<p>Chia khối:</p><div data-hand="3445m 799p 13s 678s 11z" data-small></div><p>Tay đã <strong>1-shanten</strong>, đúng thời điểm RB1 cho phép phá nakabukure. Nếu giữ 3445m tới tenpai thì chờ rất tệ. Đánh <span data-tile="4m"></span>: còn dãy 345m sạch, nhận 12 lá. So sánh với tay 5: cùng hình 3445m, nhưng ở 2-shanten thì giữ, còn ở 1-shanten thì phá.</p>' }
+], { key: "0002" });
+</script>
+</body>
+</html>

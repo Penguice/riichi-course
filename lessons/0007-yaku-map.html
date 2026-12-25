@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 7 · Bản đồ yaku</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="0006-hand-value.html">Bài 6</a> · <a href="../reference/yaku.html">Bảng tra: Toàn bộ yaku</a></div>
+
+<h1>Bài 7 · Bản đồ yaku</h1>
+<p class="subtitle">Có hơn 40 yaku, nhưng chỉ khoảng 10 cái quyết định phần lớn ván thắng. Học đúng thứ tự.</p>
+<p class="meta">~30 phút · Ôn bài 5–6 → 3 nhóm yaku → 9 tay nhận diện yaku → 3 tay chọn hướng</p>
+
+<h2>Ôn bài trước</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Nhắc lại: yaku là gì?</h2>
+<p><strong>Yaku</strong> là điều kiện để được thắng. Tay phải có <em>ít nhất một yaku</em> thì mới ron hoặc tsumo được. Dora và lá đỏ làm tay đắt hơn, nhưng <strong>không phải yaku</strong>: tay có 5 dora mà không có yaku vẫn không thắng được.</p>
+<div id="k-noyaku"></div>
+
+<p>Tay kín luôn có sẵn một "yaku dự phòng": tuyên bố <strong>riichi</strong>. Tay mở thì không, nên trước khi gọi pon/chii phải biết yaku của mình đến từ đâu (bài 5).</p>
+
+
+<div id="morph" class="stage-slot"></div>
+<h2>Nhóm 1 · Xương sống: học thuộc ngay</h2>
+<p>Bốn yaku riichi, tanyao, pinfu, yakuhai có mặt trong phần lớn ván thắng. Riêng với tay mở, dữ liệu phòng Houou của Tenhou cho thấy khoảng <strong>64%</strong> có yakuhai và khoảng <strong>28%</strong> có tanyao: hai yaku này gần như là "vé" duy nhất để mở tay.<a class="cite" href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">[Path of Houou]</a></p>
+<table>
+<tr><th>Yaku</th><th>Han</th><th>Điều kiện</th><th>Ví dụ</th></tr>
+<tr><td>Riichi</td><td>1 · chỉ kín</td><td>Tenpai tay kín, đặt 1000 và tuyên bố</td><td>—</td></tr>
+<tr><td>Menzen tsumo</td><td>1 · chỉ kín</td><td>Tay kín tự bốc được lá thắng</td><td>—</td></tr>
+<tr><td>Tanyao</td><td>1 · kín/mở</td><td>Chỉ lá 2–8, không 1, 9, không lá chữ</td><td><span data-hand="234m 567m 345p 678s 55s" data-small></span></td></tr>
+<tr><td>Pinfu</td><td>1 · chỉ kín</td><td>4 dãy + đôi không có giá + thắng bằng ryanmen</td><td><span data-hand="123m 456p 789p 345s 99s" data-small></span></td></tr>
+<tr><td>Yakuhai</td><td>1 mỗi bộ</td><td>Bộ ba rồng, gió ván, hoặc gió ghế của bạn</td><td><span data-hand="555z 234m 678p 345s 22s" data-small></span></td></tr>
+</table>
+<p class="aside">Gió ván: Đông ở ván Đông, Nam ở ván Nam. Gió ghế: Đông nếu bạn là nhà cái; nhà con ngồi sau nhà cái là Nam, rồi đến Tây, Bắc. Nhà cái ở ván Đông có Đông là <em>double</em> (2 han).</p>
+<div id="k-wind"></div>
+
+
+<h2>Nhóm 2 · Theo khi tay gợi ý</h2>
+<p>Không chủ động đuổi từ đầu ván. Theo khi tay đã có sẵn khoảng 2/3 hình (bài 6).</p>
+<table>
+<tr><th>Yaku</th><th>Kín / mở</th><th>Điều kiện</th><th>Ví dụ</th></tr>
+<tr><td>Iipeikou</td><td>1 / —</td><td>Hai dãy giống hệt nhau</td><td><span data-hand="223344m" data-small></span></td></tr>
+<tr><td>Sanshoku</td><td>2 / 1</td><td>Cùng một dãy ở cả ba chất</td><td><span data-hand="345m 345p 345s" data-small></span></td></tr>
+<tr><td>Ittsu</td><td>2 / 1</td><td>123-456-789 cùng một chất</td><td><span data-hand="123456789p" data-small></span></td></tr>
+<tr><td>Honitsu</td><td>3 / 2</td><td>Một chất + lá chữ</td><td><span data-hand="123p 678p 999p 666z 11z" data-small></span></td></tr>
+<tr><td>Toitoi</td><td>2 / 2</td><td>Bốn bộ ba</td><td><span data-hand="222m 888p 444s 777z 33z" data-small></span></td></tr>
+<tr><td>Chiitoitsu</td><td>2 / —</td><td>Bảy đôi khác nhau</td><td><span data-hand="11m 44m 77p 22s 55s 88s 33z" data-small></span></td></tr>
+<tr><td>Chanta</td><td>2 / 1</td><td>Mọi bộ và đôi chứa 1, 9 hoặc lá chữ</td><td><span data-hand="123m 789p 789s 111z 99m" data-small></span></td></tr>
+</table>
+<h3>Dấu hiệu nên theo</h3>
+<div id="k-sign"></div>
+
+
+<h2>Nhóm 3 · Đến thì nhận</h2>
+<p>Không xây tay để lấy những yaku này. Chỉ cần biết chúng tồn tại để không bỏ lỡ.</p>
+<h3>Do may mắn hoặc thời điểm</h3>
+<div id="k-luck"></div>
+<h3>Hiếm</h3>
+<div id="k-rare"></div>
+<h3>Yakuman</h3>
+<p>32000 điểm, nhà cái 48000. Đừng đuổi theo, trừ khi đã có sẵn 2 bộ rồng hoặc 9 loại lá 1/9/chữ ngay từ đầu.</p>
+<div id="k-ykm"></div>
+
+<p>Bảng đầy đủ cả nhóm 3 (kèm số han và tay ví dụ) ở <a href="../reference/yaku.html">bảng tra yaku</a>.</p>
+
+<h2>Luyện tập A: tay này có yaku gì?</h2>
+<p>Mặc định: Đông 1, bạn ngồi Nam (gió ghế Nam). Tay được tách thành từng bộ cho dễ đọc. Bộ đã gọi (pon/chii) luôn nằm cuối và được ghi trong đề.</p>
+<div id="identify" class="quiz"></div>
+
+<h2>Luyện tập B: nên theo hướng nào?</h2>
+<div id="direction" class="quiz"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://riichi.wiki/List_of_yaku">riichi.wiki — List of yaku</a>: danh sách đầy đủ có ví dụ cho từng yaku. Đọc kỹ nhóm 1 và 2, lướt nhóm 3.
+<br><span class="meta">Chiến lược theo yaku: <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, chương 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Tỷ lệ yaku trong tay mở: <a href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">Path of Houou — Yaku rates by hand type</a>.</span>
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Ví dụ "sao pinfu cần chờ ryanmen?" hay "tay này có chanta không?". Mẹo: rê chuột vào tên yaku bất kỳ trong khoá học để xem định nghĩa. Bài 8 là <strong>Phòng thủ 2</strong>.
+</div>
+
+<footer>
+Trước: <a href="0006-hand-value.html">Bài 6 · Tăng giá trị tay</a> · Tiếp theo: <a href="0008-defense-2.html">Bài 8 · Phòng thủ 2</a> · <a href="../reference/yaku.html">Bảng tra</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-ykm"), [{ t: "Kokushi musou", p: "Mỗi loại 1, 9, chữ một lá, thêm một lá trùng.", f: [ { hand: "19m 19p 19s 1234567z 7z" } ] },
+  { t: "Suuankou", p: "Bốn bộ ba kín.", f: [ { hand: "222m 555p 888s 444z 99m" } ] },
+  { t: "Daisangen", p: "Ba bộ rồng.", f: [ { hand: "555z 666z 777z 234m 99p", good: "567z" } ] },
+  { t: "Tsuuiisou", p: "Toàn lá chữ.", f: [ { hand: "111z 222z 555z 666z 33z" } ] },
+  { t: "Ryuuiisou", p: "Toàn lá xanh: 2, 3, 4, 6, 8 sách và Phát.", f: [ { hand: "234s 234s 666s 888s 66z" } ] },
+  { t: "Chinroutou", p: "Toàn lá 1 và 9.", f: [ { hand: "111m 999m 111p 999s 11s" } ] },
+  { t: "Chuuren poutou", p: "1112345678999 cùng chất, thêm một lá bất kỳ của chất đó.", f: [ { hand: "1112345678999m 5m", good: "" } ] },
+  { t: "Shousuushii, daisuushii", p: "Ba bộ gió và đôi gió thứ tư, hoặc đủ bốn bộ gió.", f: [ { hand: "111z 222z 333z 44z 567p", good: "1234z", say: "Shousuushii" }, { hand: "111z 222z 333z 444z 55p", good: "1234z", say: "Daisuushii" } ] },
+  { t: "Suukantsu", p: "Bốn lần kan.", f: [ { hand: "77z", meld: "1111m 5555p 9999s 3333z" } ] },
+  { t: "Tenhou, chiihou", p: "Nhà cái được chia sẵn tay thắng (tenhou), hoặc nhà con tsumo ngay lá bốc đầu tiên khi chưa ai gọi (chiihou).", f: [ { hand: "123m 456m 789p 345s 22z", say: "Hình gì cũng được, chỉ cần thắng ở lượt đầu" } ] }]);
+
+MJ.cards(document.getElementById("k-rare"), [{ t: "Sanankou", tag: "2 han", p: "Ba bộ ba kín, tự bốc đủ. Bộ còn lại là gì cũng được.", f: [ { hand: "222m 555p 888s 345s 99m", good: "2m5p" } ] },
+  { t: "Shousangen", tag: "2 han + 2 yakuhai", p: "Hai bộ rồng và đôi rồng thứ ba.", f: [ { hand: "555z 666z 77z 234m 678p", good: "567z" } ] },
+  { t: "Sanshoku doukou", tag: "2 han", p: "Cùng một bộ ba ở cả ba chất.", f: [ { hand: "777m 777p 777s 234m 55p", good: "7m7p7s" } ] },
+  { t: "Honroutou", tag: "2 han", p: "Chỉ có 1, 9 và chữ. Luôn đi cùng toitoi hoặc chiitoitsu.", f: [ { hand: "111m 999p 111s 333z 99s" } ] },
+  { t: "Sankantsu", tag: "2 han", p: "Ba lần kan.", f: [ { hand: "345s 88s", meld: "2222m 7777p 5555z", good: "" } ] },
+  { t: "Junchan", tag: "3 han, mở 2", p: "Khối nào cũng có 1 hoặc 9, không có lá chữ.", f: [ { hand: "123m 789m 123p 999s 11s", good: "19m1p19s" } ] },
+  { t: "Ryanpeikou", tag: "3 han, chỉ kín", p: "Hai lần iipeikou.", f: [ { hand: "234m 234m 678p 678p 55s" } ] },
+  { t: "Chinitsu", tag: "6 han, mở 5", p: "Đúng một chất, không lá chữ.", f: [ { hand: "123s 456s 678s 888s 55s" } ] }]);
+
+MJ.cards(document.getElementById("k-luck"), [{ t: "Ippatsu", tag: "1 han", p: "Thắng trong vòng một lượt sau khi riichi, và chưa ai gọi lá xen vào.", f: [ { hand: "234m 567m 345p 99s 78s", river: "4z", say: "Lượt 7: riichi, chờ 6s, 9s" }, { hand: "234m 567m 345p 99s 78s", river: "4z", in: "6s", good: "6s", say: "Ngay vòng đó có người đánh 6s. Ippatsu!" } ] },
+  { t: "Double riichi", tag: "2 han", p: "Riichi ngay lượt đầu tiên, khi chưa ai gọi lá. Thay cho 1 han riichi thường.", f: [ { hand: "234m 567m 345p 99s 78s 1z", say: "Vừa chia bài xong đã đủ tenpai" }, { hand: "234m 567m 345p 99s 78s", river: "1z", say: "Đánh Đông ở lượt 1 và riichi" } ] },
+  { t: "Haitei", tag: "1 han", p: "Tự bốc lá thắng bằng <strong>lá cuối cùng</strong> của tường.", l: { in: "Lá cuối của tường" }, f: [ { hand: "234m 567m 345p 99s 78s", say: "Tường còn đúng một lá, tới lượt bạn" }, { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Tsumo lá cuối" } ] },
+  { t: "Houtei", tag: "1 han", p: "Ron lá <strong>bị đánh ra sau cùng</strong> của ván. Vì vậy lá cuối luôn phải đánh thật an toàn.", l: { in: "Lá đánh cuối ván" }, f: [ { hand: "234m 567m 345p 99s 78s", say: "Hết tường. Người cuối phải đánh một lá" }, { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Ron lá đó" } ] },
+  { t: "Rinshan kaihou", tag: "1 han", p: "Khai kan rồi thắng bằng chính lá bù.", l: { in: "Lá bù", meld: "Kan" }, f: [ { hand: "234m 567m 99s 78s 5555p", good: "5p", say: "Tenpai và có đủ bốn lá 5p" }, { hand: "234m 567m 99s 78s", meld: "5555p", say: "Khai kan, được bốc một lá bù" }, { hand: "234m 567m 99s 78s", meld: "5555p", in: "6s", good: "6s", say: "Lá bù là lá thắng" } ] },
+  { t: "Chankan", tag: "1 han", p: "Đối thủ đã pon, giờ thêm lá thứ tư để thành kan. Nếu đó là lá bạn chờ thì bạn ron được, dù lá đó không phải lá đánh ra.", l: { meld: "Bộ pon của đối thủ", in: "Họ định thêm vào" }, f: [ { hand: "234m 567m 345p 99s 78s", meld: "666s", say: "Bạn chờ 6s, nhưng họ giữ ba lá" }, { hand: "234m 567m 345p 99s 78s", meld: "666s", in: "6s", good: "6s", say: "Họ bốc lá thứ tư và gọi kan. Ron!" } ] }]);
+
+MJ.cards(document.getElementById("k-sign"), [{ t: "Sanshoku, ittsu", p: "Khi đã có 2 trong 3 dãy, và dãy thứ ba đã có mầm.", f: [ { hand: "345m 345p 35s 678m 22p", good: "345m345p35s", say: "Đủ hai dãy 345, thiếu 4s" }, { hand: "345m 345p 345s 678m 22p", good: "345m345p345s", say: "Sanshoku" } ] },
+  { t: "Honitsu", p: "Một chất cộng chữ chiếm khoảng 9–10 lá, và có đôi yakuhai.", f: [ { hand: "1134678s 55z 2z 4m 9p 7p", good: "1134678s55z2z", say: "10 lá sách và chữ" }, { hand: "11s 345s 678s 555z 2z 9s", good: "5z", say: "Vài lượt sau: honitsu + Bạch" } ] },
+  { t: "Chiitoitsu", p: "Khi có 5 đôi trở lên mà các khối khác rời rạc.", f: [ { hand: "11m 44m 77p 99p 33s 6s 2z 5z", good: "14m79p3s", say: "Năm đôi, ba lá lẻ" } ] },
+  { t: "Toitoi", p: "Khi có nhiều đôi và đã pon được 1–2 lần.", f: [ { hand: "88p 444s 33s", meld: "222m 777z", good: "8p3s", say: "Hai đôi còn lại: ra lá nào cũng thắng" } ] }]);
+
+MJ.cards(document.getElementById("k-wind"), [{ t: "Ván Đông, bạn ngồi Nam", p: "Gió ván là Đông (của cả bàn), gió ghế là Nam (của riêng bạn). Tây và Bắc không có giá với bạn.", f: [ { hand: "111z 222z", good: "1z2z", say: "Mỗi bộ 1 han" }, { hand: "333z 444z", dim: "34z", say: "0 han" } ] },
+  { t: "Ván Đông, bạn là nhà cái", p: "Đông vừa là gió ván vừa là gió ghế của bạn.", f: [ { hand: "111z", good: "1z", say: "Một bộ, 2 han (double)" } ] }], { small: true });
+
+MJ.cards(document.getElementById("k-noyaku"), [{ t: "3 dora, 0 yaku", tag: "không ron được", p: "Kín nhưng không riichi, có 1m và 9p, chờ kanchan. Người khác đánh 7s cũng đành nhìn.", f: [ { hand: "123m 789p 340p 55s 68s", good: "0p5s", say: "Dora 5s: ba han, không yaku nào" }, { hand: "123m 789p 340p 55s 68s", in: "7s", hot: "7s", say: "Không ron được", l: { in: "Người khác đánh" } } ] },
+  { t: "0 dora, 1 yaku", tag: "ron được", p: "Tay rẻ nhất vẫn thắng được, miễn có một yaku.", f: [ { hand: "234m 678p 99s 45s", meld: "666z", say: "Đã pon Phát" }, { hand: "234m 678p 99s 45s", meld: "666z", in: "3s", good: "3s6z", say: "Ron, 1000 điểm", l: { in: "Người khác đánh" } } ] }]);
+
+MJ.yakuMorph(document.getElementById("morph"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Tay đang 3 han. Thêm 1 han nữa thì điểm (nhà con) thay đổi thế nào?",
+    opts: ["3900 lên 8000", "3900 lên 5200"], answer: 0, why: "1–4 han: mỗi han gần như nhân đôi. Hololive Mahjong còn làm tròn 4 han 30 fu lên 8000 (bài 6)." },
+  { q: "Tay rẻ, gọi xong vẫn 2-shanten với kanchan. Có nên pon?",
+    opts: ["Không: rẻ và chậm", "Có: gọi là nhanh hơn"], answer: 0, why: "Quy tắc không gọi số 1 (bài 5)." },
+  { q: "Hai lá chữ lẻ bằng ukeire: Bạch và Bắc (bạn ngồi Nam, ván Đông). Tay hướng pinfu, chưa có đôi. Bỏ lá nào?",
+    opts: ["Bạch, vì không làm đầu pinfu được", "Bắc, vì không có giá"], answer: 0,
+    why: "Đầu pinfu không được là đôi có giá (bài 6, RB1 §5.3)." }
+]);
+
+MJ.mcq(document.getElementById("identify"), [
+  { q: 'Tay kín đã riichi, ron <span data-tile="2m"></span> (chờ 34m).<span data-hand="234m 567p 345s 678s 99p" data-small></span>',
+    opts: ["Riichi + pinfu", "Riichi + pinfu + tanyao"], answer: 0,
+    why: "Đủ pinfu: 4 dãy, đôi 99p không có giá, thắng bằng ryanmen. Không có tanyao vì đôi là 9p." },
+  { q: 'Đã pon Bạch, ron.<span data-hand="234m 678p 345s 33s 555z" data-small></span>',
+    opts: ["Chỉ yakuhai (Bạch)", "Yakuhai + tanyao"], answer: 0,
+    why: "Có bộ Bạch nên không thể có tanyao. 1 han." },
+  { q: 'Đã chii 345m, ron.<span data-hand="678p 234s 666s 55m 345m" data-small></span>',
+    opts: ["Tanyao (mở), 1 han", "Không có yaku nào"], answer: 0,
+    why: "Mọi lá đều 2–8: tanyao. Hololive Mahjong cho tanyao khi tay mở (喰いタン あり)." },
+  { q: 'Tay kín, không riichi, tự bốc <span data-tile="2p"></span> (chờ đơn 2p).<span data-hand="123m 456m 789m 345s 22p" data-small></span>',
+    opts: ["Ittsu + menzen tsumo, 3 han", "Chỉ ittsu, 2 han"], answer: 0,
+    why: "Ittsu kín 2 han + menzen tsumo 1 han. Không có pinfu vì chờ đơn (tanki)." },
+  { q: 'Đã chii 234p, ron. Bao nhiêu han?<span data-hand="234m 234s 678m 11z 234p" data-small></span>',
+    opts: ["1 han (sanshoku mở)", "2 han (sanshoku)"], answer: 0,
+    why: "Sanshoku bị giảm 1 han khi mở. Đôi Đông là gió ván, nhưng chỉ <em>bộ ba</em> yakuhai mới có han, đôi thì không." },
+  { q: 'Đã pon Phát, ron.<span data-hand="234p 567p 999p 11p 666z" data-small></span>',
+    opts: ["Honitsu + Phát, 3 han", "Chinitsu + Phát, 6 han"], answer: 0,
+    why: "Một chất pinzu + lá chữ (Phát) là honitsu, mở còn 2 han, cộng 1 han Phát. Chinitsu không được có lá chữ." },
+  { q: 'Tay kín, đã riichi, ron.<span data-hand="11m 33m 55p 77p 22s 66s 44z" data-small></span>',
+    opts: ["Riichi + chiitoitsu", "Riichi, không có yaku khác"], answer: 0,
+    why: "Bảy đôi khác nhau: chiitoitsu 2 han. Đây là ngoại lệ duy nhất không theo dạng 4 bộ + 1 đôi." },
+  { q: 'Tay kín, damaten (không riichi), có 3 dora. Người khác đánh <span data-tile="5s"></span>.<span data-hand="123m 789p 46s 678s 99s" data-small></span>',
+    opts: ["Không ron được: không có yaku", "Ron được: 3 dora là 3 han"], answer: 0,
+    why: "Dora không phải yaku. Kín mà không riichi, không tanyao (có 1m, 9p), không pinfu (chờ kanchan): không có yaku. Tsumo thì được (menzen tsumo)." },
+  { q: 'Đã pon 2m và 8p, ron <span data-tile="4s"></span> (chờ shanpon 3s/4s).<span data-hand="444s 777z 33s 222m 888p" data-small></span>',
+    opts: ["Toitoi + Trung, 3 han", "Chỉ Trung, 1 han"], answer: 0,
+    why: "Bốn bộ ba: toitoi 2 han, kể cả khi tay mở. Bộ ba Trung kín là yakuhai +1 han." }
+]);
+
+MJ.mcq(document.getElementById("direction"), [
+  { q: 'Đầu ván, tay này nên đi hướng nào?<span data-hand="23m 567m 34p 678p 45s 77s" data-small></span>',
+    opts: ["Giữ kín: riichi + tanyao/pinfu", "Mở sớm để vào tenpai nhanh"], answer: 0,
+    why: "Toàn ryanmen 2–8: tay riichi + tanyao + pinfu tự nhiên. Mở là mất pinfu và riichi, còn tanyao 1 han." },
+  { q: 'Tay này nên đi hướng nào?<span data-hand="55z 66z 234p 57p 9p 2m 8m 1s 4z" data-small></span>',
+    opts: ["Pon rồng, hướng honitsu pinzu", "Giữ kín, đợi riichi"], answer: 0,
+    why: "Hai đôi rồng là hai vé yakuhai. Pinzu đã có 234p, 57p, 9p: hướng honitsu + yakuhai dễ lên mangan. Bỏ dần 2m, 8m, 1s, 4z." },
+  { q: 'Tay này nên đi hướng nào?<span data-hand="11m 44m 77p 99p 33s 6s 2z 3z 8m" data-small></span>',
+    opts: ["Chiitoitsu", "Tay thường, giữ 6s 8m làm khối"], answer: 0,
+    why: "Đã có 5 đôi, phần còn lại là lá lẻ rời rạc: chiitoitsu chỉ còn 1-shanten. Khi chọn lá chờ đơn, lá chữ thường là chờ tốt vì đối thủ hay đánh ra." }
+]);
+</script>
+</body>
+</html>

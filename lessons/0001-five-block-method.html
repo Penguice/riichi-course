@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 1 · Phương pháp năm khối</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=41">
+<script src="../assets/glossary.js?v=41"></script>
+<script src="../assets/shanten.js?v=41"></script>
+<script src="../assets/tiles.js?v=41"></script>
+<script src="../assets/stage.js?v=41"></script>
+<script src="../assets/quiz.js?v=41"></script>
+<script src="../assets/widgets.js?v=41"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="../reference/five-block.html">Bảng tra: Năm khối</a></div>
+
+<h1>Bài 1 · Phương pháp năm khối</h1>
+<p class="subtitle">Chọn lá đánh nhanh và đúng trong vài giây — nền móng của mọi kỹ thuật khác.</p>
+<p class="meta">~20 phút · Kiến thức → luyện 7 tay bài có chấm tự động</p>
+
+
+<div id="scene1" class="stage-slot"></div>
+<h2>Vì sao học cái này trước</h2>
+<p>Bạn muốn leo lên rank cao trên <strong>Hololive Mahjong</strong>. Mọi chủ đề nâng cao bạn hỏi — khi nào mở tay (gọi pon/chii), chơi tay xấu thế nào, khi nào bỏ cuộc — đều giả định bạn đã <em>tự động</em> biết lá nào là thừa trong tay. Nếu mỗi lượt bạn còn phải nghĩ "đánh gì đây", đầu óc sẽ không còn chỗ cho việc đọc đối thủ hay tính điểm.</p>
+<p>Riichi Book 1 của Daina Chiba gọi đây là cách "ưu tiên giữa các nguyên tắc cạnh tranh và tìm lá đánh hiệu quả nhất một cách nhanh chóng" — dựa trên sách của chuyên gia Nhật Fukuchi Makoto.<a class="cite" href="https://dainachiba.github.io/RiichiBooks/">[RB1 ch.4]</a> Một lộ trình học phổ biến cho rằng nội dung cuốn sách này đủ đưa người chơi tới phòng Ngọc (Jade) trên Mahjong Soul.<a class="cite" href="https://pathofhouou.blogspot.com/2020/09/guide-starting-mahjong.html">[Path of Houou]</a></p>
+
+<h2>Kiến thức: khối là gì</h2>
+<p>Một tay chuẩn để thắng gồm <strong>4 bộ + 1 đôi = 5 khối</strong> (trừ Thất đối và Quốc sĩ vô song).<a class="cite" href="https://dainachiba.github.io/RiichiBooks/">[RB1 §3.2.2]</a> Khi tay chưa xong, mỗi khối là một bộ hoàn chỉnh hoặc một <em>ứng viên</em> sẽ thành bộ/đôi. Các loại khối, từ mạnh đến yếu:</p>
+
+<table>
+<tr><th>Khối</th><th>Ví dụ</th><th>Chờ</th><th>Số lá nhận</th></tr>
+<tr><td>Bộ (run / set)</td><td><div data-hand="345p" data-small></div></td><td>—</td><td>đã xong</td></tr>
+<tr><td>Ryanmen (chờ hai đầu)</td><td><div data-hand="45m" data-small></div></td><td><span data-tile="3m"></span><span data-tile="6m"></span></td><td>8</td></tr>
+<tr><td>Kanchan (chờ giữa)</td><td><div data-hand="46p" data-small></div></td><td><span data-tile="5p"></span></td><td>4</td></tr>
+<tr><td>Penchan (chờ biên)</td><td><div data-hand="12s" data-small></div></td><td><span data-tile="3s"></span></td><td>4</td></tr>
+<tr><td>Đôi (dùng như ứng viên bộ)</td><td><div data-hand="77p" data-small></div></td><td><span data-tile="7p"></span></td><td>2</td></tr>
+<tr><td>Lá lẻ (floater)</td><td><div data-hand="5z" data-small></div></td><td>—</td><td>chưa phải khối</td></tr>
+</table>
+<p class="aside">Số lá nhận (ukeire) = số lá còn lại trong bộ bài có thể làm tay bạn tiến gần tenpai hơn. Penchan kém hơn kanchan dù cùng 4 lá, vì kanchan còn có thể "nâng cấp" thành ryanmen (<span data-tile="4p"></span><span data-tile="6p"></span> + <span data-tile="7p"></span> → <span data-tile="6p"></span><span data-tile="7p"></span>), còn penchan thì khó hơn.<a class="cite" href="https://mahjong-media.pages.dev/en/articles/strategy/five-block">[five-block guide]</a></p>
+
+<div class="rule-box">
+<h3>Shanten (向聴) — tay còn cách tenpai bao xa</h3>
+<p><strong>Shanten</strong> là số lá <em>tốt</em> tối thiểu bạn còn cần bốc để tay thành <strong>tenpai</strong> (chỉ cần thêm 1 lá là thắng).<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.2.3]</a></p>
+<p><strong>Tenpai = 0-shanten</strong>, chờ <span data-tile="3s"></span><span data-tile="6s"></span>:</p>
+<div data-hand="123m 456p 789s 45s 11z" data-small></div>
+<p><strong>1-shanten</strong>: cần 1 lá tốt nữa (vd <span data-tile="3s"></span>, <span data-tile="5s"></span>, <span data-tile="6s"></span>…) để thành tenpai:</p>
+<div data-hand="123m 456p 789s 4s 8s 11z" data-small></div>
+<p><strong>2-shanten</strong>: cần 2 lá tốt nữa:</p>
+<div data-hand="123m 456p 46s8s 11z 9m 5z" data-small></div>
+<p class="meta" style="margin-bottom:0">Đánh lá tối ưu = giữ shanten thấp nhất, rồi trong số đó chọn lá giữ ukeire (số lá làm giảm shanten) cao nhất. Từ 3-shanten trở lên thì khác biệt không còn quan trọng lắm.</p>
+</div>
+
+<h2>Phương pháp</h2>
+<p>Mỗi lượt, <strong>chia tay bài thành các khối và đếm</strong>:</p>
+
+<div id="k-count"></div>
+
+
+<div class="rule-box">
+<h3>Hai quy tắc của năm khối <span class="meta">(Riichi Book 1, §4.1)</span></h3>
+<ol>
+<li><strong>Không để khối nào quá yếu.</strong> "Yếu" = kém hơn một ryanmen. Đừng đánh lá làm một khối tốt thành lá lẻ hoặc thành chờ tệ.</li>
+<li><strong>Mỗi khối tối đa 3 lá.</strong> Khối có 4 lá thường chứa một lá thừa — tỉa nó.</li>
+</ol>
+<p class="meta" style="margin-bottom:0">Bổ sung: hai đôi trong tay là lý tưởng; ba đôi làm mọi đôi đều yếu.</p>
+</div>
+
+<h3>Ví dụ có lời giải</h3>
+<div data-hand="234m56m345p77p3568s"></div>
+<p>Chia khối:</p>
+<div data-hand="234m 56m 345p 77p 3568s" data-small></div>
+<p>Đã có 5 khối, nên không cần khối mới. Khối sách <span data-tile="3s"></span><span data-tile="5s"></span><span data-tile="6s"></span><span data-tile="8s"></span> có <strong>4 lá</strong> — vi phạm quy tắc 2. Trong đó <span data-tile="5s"></span><span data-tile="6s"></span> là ryanmen, nên không được đụng vào (quy tắc 1). Đánh <span data-tile="3s"></span> hoặc <span data-tile="8s"></span>: cả hai giữ nguyên ryanmen kèm một lá hỗ trợ, cả tay nhận 19 lá. Đánh <span data-tile="5s"></span> hay <span data-tile="6s"></span> chỉ còn 15 lá.</p>
+
+<h2>Bàn tập tự do</h2>
+<p>Chơi thử vài lượt trước khi làm bài. Tắt <strong>Soi lá</strong> khi muốn tự kiểm tra mình, bật <strong>Chia khối</strong> khi bí.</p>
+<div id="lab" class="stage-slot"></div>
+
+<h2>Kiểm tra nhanh</h2>
+<p>Trả lời từ trí nhớ, đừng cuộn lên.</p>
+<div id="mcq" class="quiz"></div>
+
+<h2>Luyện tập: 7 tay bài</h2>
+<p>Bấm vào lá bạn muốn đánh. Bài được chấm bằng <strong>máy tính shanten/ukeire thật</strong> (<a href="../assets/shanten.js">shanten.js</a>): lá đúng là lá giữ tay gần tenpai nhất và nhận được nhiều lá nhất; nếu nhiều lá hoà điểm, chọn lá nào trong số đó cũng đúng. Trước khi bấm, hãy <em>chia khối trong đầu</em> — đó mới là kỹ năng cần luyện.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source">
+<strong>Nguồn chính nên đọc</strong>
+<a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a> (PDF miễn phí, tiếng Anh). Đọc <em>Chương 3.2–3.3</em> (các khối, hình phức hợp) và <em>Chương 4.1–4.2</em> (năm khối, có 7 bài tập kèm đáp án). Bỏ qua chương 1–2 (nói về Tenhou).
+<br><span class="meta">Luyện thêm: <a href="https://euophrys.itch.io/mahjong-efficiency-trainer">Mahjong Efficiency Trainer</a> — 10 phút/ngày. Lưu ý: hiệu quả lá bài chỉ là một phần của chiến lược.</span>
+</div>
+
+<div class="callout ask">
+<strong>Có gì chưa rõ? Hỏi thầy.</strong> Quay lại cuộc trò chuyện và hỏi bất cứ điều gì — ví dụ "vì sao tay 5 lại hoà điểm?", hoặc dán một tay bài từ ván Hololive Mahjong của bạn để phân tích. Khi làm xong, báo điểm của bạn để mình chọn bài tiếp theo cho vừa sức.
+</div>
+
+<footer>
+Tiếp theo: <a href="0002-complex-shapes.html">Bài 2 · Hình phức hợp</a> · Bảng tra: <a href="../reference/five-block.html">Năm khối</a> · <a href="../index.html">Mục lục khoá học</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-count"), [{ t: "Đúng 5 khối", tag: "đánh lá lẻ", p: "Không cần thêm hay bớt. Đánh lá lẻ, hoặc tỉa một lá thừa trong khối quá dày.", f: [
+    { hand: "234m 56m 345p 77p 678s 4z", say: "5 khối, dư một lá Bắc" }, { hand: "234m 56m 345p 77p 678s", river: "4z", say: "Bỏ Bắc: tenpai chờ 4m, 7m" } ] },
+  { t: "Hơn 5 khối", tag: "bỏ khối yếu nhất", p: "Sớm muộn phải bỏ một khối: penchan trước, hoặc đôi thứ ba. Nếu còn lá lẻ vô dụng thì đánh lá lẻ trước, giữ 6 khối để chờ xem khối nào phát triển.", f: [
+    { hand: "234m 56m 12p 345s 78s 99p", say: "6 khối. Khối nào yếu nhất?" }, { hand: "234m 56m 12p 345s 78s 99p", hot: "12p", say: "12p là penchan, chỉ chờ 3p" }, { hand: "234m 56m 345s 78s 99p", river: "12p", say: "Bỏ cả hai lá, còn đúng 5 khối tốt" } ] },
+  { t: "Ít hơn 5 khối", tag: "nuôi khối mới", p: "Giữ lá lẻ dễ nối nhất (3–7), đánh lá khó nối nhất trước: lá chữ lẻ, rồi 1 và 9.", f: [
+    { hand: "234p 678p 99m 45s 5m 9s 1z 4z", say: "4 khối và bốn lá lẻ" }, { hand: "234p 678p 99m 45s 5m 9s 1z 4z", good: "5m", hot: "1z4z", say: "5m nối được với 3, 4, 6, 7. Chữ thì không nối với gì" }, { hand: "234p 678p 99m 45s 5m 6m 9s", river: "1z4z", good: "56m", say: "Bốc 6m: có khối thứ năm" } ] }]);
+
+MJ.scene(document.getElementById("scene1"), {
+  title: "Một tay bài, từ 14 lá rời tới Tsumo", intro: "Bấm Tiếp, hoặc dùng phím mũi tên.",
+  steps: [
+    { t: "14 lá, nhìn thế nào?", p: "Nhìn từng lá thì có 14 thứ phải nghĩ. Người chơi giỏi không nhìn như vậy.", hand: "23456m34577p3568s", g: { "Shanten": 1 } },
+    { t: "Chia thành khối", p: "Tách tay ra: hai dãy, một ryanmen, một đôi, và một cụm sách. Đủ <strong>5 khối</strong>, vậy là không cần tạo thêm.", hand: "234m 56m 345p 77p 3568s", g: { "Shanten": 1, "Khối": 5 } },
+    { t: "Tìm khối quá dày", p: "Mỗi khối tối đa 3 lá. Khối sách có 4, nên lá thừa nằm ở đây.", hand: "234m 56m 345p 77p 3568s", hot: "3568s", g: { "Shanten": 1, "Khối": 5 } },
+    { t: "Bạn đánh lá nào?", p: "56s là ryanmen, đang nhận 4s và 7s. Đừng làm hỏng nó.", hand: "234m 56m 345p 77p 3568s", g: { "Shanten": 1, "Khối": 5 }, ask: { tile: "38s", no: "Lá đó đang giữ một khối tốt. Tìm trong cụm sách, và chừa 56s ra." } },
+    { t: "Bỏ 8s, giữ 19 lá", p: "Bỏ 3s cũng được 19 lá. Nếu bỏ 5s hoặc 6s thì chỉ còn 15.", hand: "234m 56m 345p 77p 356s", river: "8s", g: { "Shanten": 1, "Ukeire": 19, "Khối": 5 } },
+    { t: "Bốc 7m: tenpai", p: "56m thành dãy 567m. Giờ dư đúng một lá. Bỏ lá nào?", hand: "234m 567m 345p 77p 356s", good: "7m", river: "8s", g: { "Shanten": "Tenpai", "Khối": 5 }, ask: { tile: "3s", no: "Bỏ lá đó thì chờ hẹp đi hoặc mất tenpai. Giữ lại 56s." } },
+    { t: "Chờ 4s và 7s", p: "Ryanmen: 8 lá thắng. Đây là lúc đặt que riichi.", hand: "234m 567m 345p 77p 56s", pool: "4s 7s", river: "8s3s", good: "47s", g: { "Shanten": "Tenpai", "Ukeire": 8, "Khối": 5 } },
+    { t: "Tsumo!", p: "4 bộ và 1 đôi. Cả ván chỉ cần hai quyết định đúng, và cả hai đều đến từ việc đếm khối.", hand: "234m 567m 345p 77p 567s", river: "8s3s", good: "7s", g: { "Shanten": "Thắng", "Khối": 5 } }
+  ]
+});
+MJ.lab(document.getElementById("lab"));
+
+MJ.mcq(document.getElementById("mcq"), [
+  { q: "Một tay chuẩn để thắng cần tổng cộng bao nhiêu khối?",
+    opts: ["Bốn khối", "Năm khối", "Sáu khối", "Bảy khối"], answer: 1,
+    why: "4 bộ + 1 đôi = 5 khối." },
+  { q: "Khối nào sau đây nhận nhiều lá nhất?",
+    opts: ["Ryanmen 45m", "Kanchan 46p", "Penchan 12s", "Một đôi 77p"], answer: 0,
+    why: "Ryanmen chờ hai loại (3m, 6m) = 8 lá; kanchan, penchan chỉ 4; đôi chỉ 2." },
+  { q: "Tay đã có 5 khối, nhưng một khối có 4 lá (vd 2466p). Nên làm gì?",
+    opts: ["Tỉa khối xuống ba lá", "Giữ nguyên cả bốn lá", "Bỏ hẳn cả khối đó", "Phá một khối mạnh khác"], answer: 0,
+    why: "Quy tắc 2: mỗi khối tối đa 3 lá. Lá thứ tư gần như luôn thừa." },
+  { q: "Tay chỉ có 4 khối, còn các lá lẻ 9m, 5p và Nam (không phải yakuhai). Giữ lá nào?",
+    opts: ["Giữ lá chín vạn", "Giữ lá năm đồng", "Giữ lá Nam lẻ", "Giữ cả ba lá"], answer: 1,
+    why: "Cần thêm 1 khối, nên giữ lá dễ nối nhất. 5p nối được với 3p–7p; Nam lẻ chỉ thành khối khi bốc đúng Nam." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "12m34m567p2p88p345s6z",
+    explain: '<p>Chia khối:</p><div data-hand="12m 34m 567p 88p 345s 2p 6z" data-small></div><p>Đã đủ 5 khối, còn hai lá lẻ <span data-tile="2p"></span> và <span data-tile="6z"></span>. Lá lẻ nào tốt hơn? <span data-tile="2p"></span> có thể tạo khối mới (bốc 1p–4p) để <em>thay</em> khối yếu nhất là penchan <span data-tile="1m"></span><span data-tile="2m"></span>. Phát lẻ chỉ có ích khi bốc thêm đúng Phát. Đánh <span data-tile="6z"></span>.</p>' },
+  { hand: "345m67m12p46p789s22z",
+    explain: '<p>Chia khối:</p><div data-hand="345m 67m 12p 46p 789s 22z" data-small></div><p><strong>6 khối</strong> → bỏ khối yếu nhất: penchan <span data-tile="1p"></span><span data-tile="2p"></span>. Nhưng đánh <span data-tile="1p"></span>, không phải <span data-tile="2p"></span>: giữ 2p thì <span data-tile="2p"></span><span data-tile="4p"></span><span data-tile="6p"></span> thành hình <em>ryankan</em> (hai kanchan chồng nhau), nhận cả 3p lẫn 5p = 8 lá (RB1 §3.3.1).</p>' },
+  { hand: "22m456m33p678p55s78s",
+    explain: '<p>Chia khối:</p><div data-hand="22m 456m 33p 678p 55s 78s" data-small></div><p>6 khối và <strong>ba đôi</strong>. Ba đôi làm mọi đôi đều yếu: một đôi dùng làm ứng viên bộ chỉ nhận 2 lá, còn ryanmen <span data-tile="7s"></span><span data-tile="8s"></span> nhận 8. Phá một đôi — 2m, 3p hay 5s đều cho ukeire như nhau. Đừng phá ryanmen.</p>' },
+  { hand: "234m678p45s99s19m5p2z", ctx: "Ván Đông, bạn ngồi Bắc → Nam (2z) không phải yakuhai.",
+    explain: '<p>Chia khối:</p><div data-hand="234m 678p 45s 99s 1m 9m 5p 2z" data-small></div><p>Chỉ có <strong>4 khối</strong> → cần tạo thêm một khối, nên phải giữ các lá lẻ có khả năng nối. Nam lẻ (không phải yakuhai) là lá kém nhất: chỉ thành khối khi bốc đúng Nam. <span data-tile="5p"></span> là lá lẻ quý nhất (nối với 3p–7p). Đánh <span data-tile="2z"></span>.</p>' },
+  { hand: "44m678m2466p35s666z",
+    explain: '<p>Chia khối:</p><div data-hand="44m 678m 2466p 35s 666z" data-small></div><p>Đủ 5 khối, nhưng khối đồng <span data-tile="2p"></span><span data-tile="4p"></span><span data-tile="6p"></span><span data-tile="6p"></span> có <strong>4 lá</strong> → tỉa xuống 3. Đánh 2p (còn 466p: kanchan + đôi, tổng cộng 2 đôi) hoặc 6p (còn 246p: ryankan) — hoà điểm. Đánh từ <span data-tile="3s"></span><span data-tile="5s"></span> sẽ giết một khối (vi phạm quy tắc 1).</p>' },
+  { hand: "23m57m456p99p34s79s1z", ctx: "Ván Nam, bạn ngồi Tây → Đông (1z) không phải yakuhai.",
+    explain: '<p>Chia khối:</p><div data-hand="23m 57m 456p 99p 34s 79s 1z" data-small></div><p>6 khối + 1 lá lẻ. Tay còn xa tenpai (2-shanten), nên chưa cần quyết định bỏ kanchan nào — đánh lá Đông lẻ vô dụng trước và giữ 6 khối để xem khối nào phát triển (ukeire 24 so với 20).</p>' },
+  { hand: "23m456m34p678p55s7s4z", ctx: "Ván Đông, bạn ngồi Nam → Bắc (4z) không phải yakuhai.",
+    explain: '<p>Chia khối:</p><div data-hand="23m 456m 34p 678p 55s 7s 4z" data-small></div><p>Đủ 5 khối, hai lá lẻ, và <strong>cả hai đều không đóng góp gì</strong> (ukeire bằng nhau). Đánh lá nào cũng đúng về hiệu quả. Cách phân xử: Riichi Book 1 (bài tập 4 của chương 4) giữ lá chữ lại làm <em>lá an toàn</em> để phòng thủ sau này và đánh lá số vô dụng trước. Ta sẽ học phòng thủ ở các bài sau.</p>' }
+], { key: "0001" });
+</script>
+</body>
+</html>
