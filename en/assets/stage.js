@@ -205,6 +205,7 @@
 
   
   var LESSONS = [
+    ["0000-basics", "Basic rules", "The tiles, taking a turn, how to win", "123m"],
     ["0001-five-block-method", "Five blocks", "Split a hand into blocks, cut the right spare", "456p"], ["0002-complex-shapes", "Complex shapes", "Spot 3–4 tile shapes worth keeping", "345m"],
     ["0003-riichi-judgement", "Riichi or damaten", "Choose waits, decide on riichi", "678s"], ["0004-defense-basics", "Push or fold", "Genbutsu, suji, the safety map", "147p"],
     ["0005-calling", "Calling", "When to pon, chii, or let it go", "777z"], ["0006-hand-value", "Raising hand value", "Stack han, read the score table", "340p"],
@@ -213,6 +214,7 @@
     ["0011-bad-hands", "Bad hands", "Run, value or defend", "1m5p4z"], ["0012-placement", "Placement strategy", "Uma, last hand, sudden death", "1234z"],
     ["0013-advanced-efficiency", "Advanced efficiency", "Which 1-shanten gives good waits", "667s"], ["0014-self-review", "Self-review", "Hand analyzer, mistake journal, final test", "0m0p0s"]
   ];
+  var num = function (l) { return +l[0].slice(0, 4); };
   var getProg = function () { try { return JSON.parse(localStorage.getItem("mj-progress") || "{}"); } catch (e) { return {}; } };
 
   function chrome() {
@@ -220,8 +222,8 @@
     var bar = h("div", "topbar"), in_ = h("div"); bar.appendChild(in_);
     var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Course index"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi level-up")); in_.appendChild(home);
     var nav = h("nav"); nav.setAttribute("aria-label", "Lessons");
-    LESSONS.forEach(function (l, i) {
-      var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), i + 1); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Lesson " + (i + 1) + ": " + l[1]; nav.appendChild(a);
+    LESSONS.forEach(function (l) {
+      var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), num(l)); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Lesson " + num(l) + ": " + l[1]; nav.appendChild(a);
     });
     in_.appendChild(nav); setTimeout(function () { var on = nav.querySelector(".on"); if (on) nav.scrollLeft = on.offsetLeft - nav.clientWidth / 2; }, 0);
     var pop = h("div", "tools-pop"), more = h("button", "more", "Options"); more.type = "button"; more.setAttribute("aria-expanded", false);
@@ -265,7 +267,7 @@
       if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = hs.length - 1;
       if (k === now && nx.textContent) return; now = k;
       [].forEach.call(dots.children, function (d, j) { d.className = j < k ? "past" : j === k ? "now" : ""; });
-      nx.textContent = k + 1 < hs.length ? "Next: " + name(hs[k + 1]).replace(/^(Luyện tập|Kiểm tra tổng hợp|Practice|Final test) ([A-D])\W.*/, "$1 $2").slice(0, 34) : nl ? "Go to lesson " + (li + 2) + ": " + nl[1] : "Back to index";
+      nx.textContent = k + 1 < hs.length ? "Next: " + name(hs[k + 1]).replace(/^(Luyện tập|Kiểm tra tổng hợp|Practice|Final test) ([A-D])\W.*/, "$1 $2").slice(0, 34) : nl ? "Go to lesson " + num(nl) + ": " + nl[1] : "Back to index";
     }
     addEventListener("scroll", spy, { passive: true }); spy();
   }

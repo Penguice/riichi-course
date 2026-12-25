@@ -8,12 +8,12 @@
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="assets/course.css?v=66">
-<script src="assets/glossary.js?v=66"></script>
-<script src="assets/shanten.js?v=66"></script>
-<script src="assets/tiles.js?v=66"></script>
-<script src="assets/stage.js?v=66"></script>
-<script src="assets/widgets.js?v=66"></script>
+<link rel="stylesheet" href="assets/course.css?v=67">
+<script src="assets/glossary.js?v=67"></script>
+<script src="assets/shanten.js?v=67"></script>
+<script src="assets/tiles.js?v=67"></script>
+<script src="assets/stage.js?v=67"></script>
+<script src="assets/widgets.js?v=67"></script>
 </head>
 <body>
 <main>
@@ -27,11 +27,11 @@
 <p class="meta wide"><span id="sum"></span> <button type="button" id="copy" class="btn" style="font-size:.84rem;padding:.4rem .8rem">Copy results</button></p>
 
 <h2>Who is this course for?</h2>
-<p>For people who know the basic rules: you can build 4 sets and a pair, you have played a few hands, and you want to play more solidly. Choosing discards, riichi, defense and calling work the same in Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong or at a real table. Where rules differ, the lesson says so.</p>
-<p>Don't know the rules yet? Start with <a href="https://pathofhouou.blogspot.com/2020/09/guide-starting-mahjong.html">Path of Houou's beginner guide</a> (free, in English) or play the tutorial in any riichi game, then come back to Lesson 1.</p>
+<p>For everyone, from people who don't know the rules yet to people who want to play more solidly. Choosing discards, riichi, defense and calling work the same in Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong or at a real table. Where rules differ, the lesson says so.</p>
+<p>Never played before? Start with <a href="lessons/0000-basics.html">Lesson 0</a>: from the tile faces to your first hand, about 30 minutes.</p>
 
 <h2>What order should I study in?</h2>
-<p>Go from 1 to 14; each lesson opens with a few review questions. One or two lessons a week fits 3–5 hours, mixed with real games. If you already play regularly and tend to lose places in the last hand, read <a href="lessons/0012-placement.html">Lesson 12</a> first: it changes results the fastest.</p>
+<p>Go from Lesson 0 to Lesson 14. If you already know the rules, start at Lesson 1. One or two lessons a week fits 3–5 hours, mixed with real games. If you already play regularly and tend to lose places in the last hand, read <a href="lessons/0012-placement.html">Lesson 12</a> first: it changes results the fastest.</p>
 <p>When you finish, use <a href="lessons/0014-self-review.html">Lesson 14</a> as a weekly tool: the hand analyzer and mistake journal live there.</p>
 
 <h2>Reference sheets</h2>
@@ -41,14 +41,14 @@
 MJ.lab(document.getElementById("lab"), { hand: "234m56m345p77p3568s", title: "Practice table" });
 (function () {
   var prog = MJ.getProgress(), path = document.getElementById("path"), lines = [], n = 0;
-  MJ.lessons.forEach(function (l, i) {
+  MJ.lessons.forEach(function (l) {
     var p = prog[l[0].slice(0, 4)], ok = 0, done = 0, total = 0;
     Object.keys(p || {}).forEach(function (k) { ok += p[k].ok; done += p[k].done; total += p[k].total; });
     var a = document.createElement("a"); a.href = "lessons/" + l[0] + ".html";
-    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + (i + 1) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
+    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + +l[0].slice(0, 4) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
       (done ? "Correct: " + ok + " / " + done + " answered" : "No exercises done yet") + '</small><div class="bar"><i style="width:' + (done ? Math.round(ok / Math.max(total, 1) * 100) : 0) + '%"></i></div></div>';
     path.appendChild(a);
-    if (done) { n++; lines.push("Lesson " + (i + 1) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
+    if (done) { n++; lines.push("Lesson " + +l[0].slice(0, 4) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
   });
   document.getElementById("sum").textContent = n ? "Exercises done in " + n + " / " + MJ.lessons.length + " lessons." : "Finish some exercises and your results will appear here.";
   var c = document.getElementById("copy"); c.style.display = n ? "" : "none";

@@ -2612,3 +2612,188 @@ d9497a4c	How many ranking points is a game worth?
 4bc02a81	Example from Hololive Mahjong, Bronze room, 4 players. Choose a place and drag the final score.
 7cd0cf34	Enter the scores from your game. It finds the smallest hand for each way of winning, with kiriage mangan.
 4cf0278f	Copy journal
+d226b552	For everyone, from people who don't know the rules yet to people who want to play more solidly. Choosing discards, riichi, defense and calling work the same in Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong or at a real table. Where rules differ, the lesson says so.
+dd70a44e	Never played before? Start with ‹1›Lesson 0‹/1›: from the tile faces to your first hand, about 30 minutes.
+2a1e9714	Go from Lesson 0 to Lesson 14. If you already know the rules, start at Lesson 1. One or two lessons a week fits 3–5 hours, mixed with real games. If you already play regularly and tend to lose places in the last hand, read ‹1›Lesson 12‹/1› first: it changes results the fastest.
+b78f1ce2	Lesson 0 · Basic rules
+69305b98	‹1›← Course‹/1› · ‹2›Reference: All yaku‹/2›
+940215cc	Never played mahjong? Start here. By the end of this lesson you can play your first hand.
+3a2a14f4	~30 minutes · Tiles → sets and pairs → taking a turn → how to win → yaku → play a practice hand → 17 exercises
+47537358	The tiles: 34 kinds
+56c67c0c	There are three number suits, 1 to 9: <strong>man</strong> (characters, m), <strong>pin</strong> (circles, p) and <strong>sou</strong> (bamboo, s). The rest are <strong>honors</strong> (z): four winds, East, South, West and North, and three dragons, Haku, Hatsu and Chun. There are 4 copies of each kind, 136 tiles in all.
+2e1b09d4	The small code under each tile, such as 5m or 1z, is how riichi players write tiles. This course uses it in every lesson. The 1 of sou is drawn as a bird; don't mistake it for a dragon.
+b20d136d	The goal: 4 sets and 1 pair
+e085d830	You hold 13 tiles. When a 14th tile turns the hand into <strong>4 sets and 1 pair</strong>, it has the shape of a winning hand. A set is a run or a triplet:
+a0a48445	Two special hands don't follow this shape: chiitoitsu (7 different pairs) and kokushi (all 13 kinds of 1s, 9s and honors). You'll meet them in ‹1›Lesson 7‹/1›.
+3533f30e	Try sorting a hand
+1f3af9fd	Taking a turn
+df4e07a7	Four people sit around the table. On your turn you <strong>draw one tile, then discard one tile</strong>, so your hand always goes back to 13. Discards lie face up in front of you, in your <strong>discard pile</strong>. Play moves counterclockwise: after you comes the player on your right.
+d5c31d5c	Being exactly one tile away from winning is called <strong>tenpai</strong>. The tile you are waiting for is your <strong>winning tile</strong>.
+00b167ed	Two ways to win
+1365f6ca	You need a yaku to win
+1d9c791a	Having 4 sets and 1 pair is not enough. The hand must also contain at least one <strong>yaku</strong>, a special condition from a fixed list. This is where beginners trip up most. To start with, you only need these four:
+d860d2da	<strong>The safe way for beginners:</strong> keep your hand closed, and declare riichi when you reach tenpai. That way you always have a yaku.
+c2718e99	Taking someone's discard
+338c3117	You can take a tile someone has just discarded to complete a set right away. That set must be laid face up for everyone to see, and your hand becomes an <strong>open hand</strong>: you can no longer declare riichi.
+306efd74	If you aren't sure which yaku your hand will have after calling, don't call. ‹1›Lesson 5‹/1› covers when calling is right.
+d9cea021	Winds, dora and when the game ends
+da0a76b1	Try a practice hand
+8293a5dc	In this practice hand you play alone: draw, discard, declare riichi, then draw your own winning tile. The two numbers in the corner will stay with you through the whole course:
+53dd4506	<strong>Shanten:</strong> how many steps you are from tenpai. Smaller is closer.
+8cc3001a	<strong>Ukeire:</strong> how many tiles would move your hand one step forward. Bigger is easier.
+4cb962ac	Practice A · Tiles and sets
+4309c52c	Practice B · Can you win yet?
+e27ba53d	Is the shape complete? Is there a yaku? Answer both before you choose.
+52059108	Practice C · Which tile do you discard?
+14660386	Find the tile that doesn't help any set. Some questions have more than one right answer.
+647dd596	<strong>Main source worth reading</strong> ‹1›Riichi Rulebook 2025‹/1›: complete tournament rules, for looking up unusual situations. Online games may differ in small details.
+86c4a7e7	<strong>Try it in a real game.</strong> Play a hand against bots or in a beginner room. Set just two goals: don't call any tiles, and declare riichi once. Winning or losing doesn't matter yet.
+0dd07f07	Next: ‹1›Lesson 1 · Five blocks‹/1› · ‹2›Yaku reference‹/2› · ‹3›Index‹/3›
+71a1bfed	Run
+c5e58f97	Three numbers in a row, all in the same suit.
+35f04acb	3-4-5 of pin
+84b57507	Triplet
+3fb3ac3d	Three identical tiles. Honors work too.
+4fd3f71e	Three 7s of sou
+aa01c090	Three Haku
+48986725	exactly 1 needed
+4f234c9d	Two identical tiles.
+3ca16c77	Not a set
+57342820	common mistakes
+3dab3d57	Mixing suits, wrapping from 9 to 1, or making a run out of honors: none of these work.
+b50d849c	Mixed suits
+c5a081b3	No wrapping from 9 to 1
+b6bca097	Honors don't form runs
+619f3cab	From 13 tiles to a win
+18698521	Your discard pile
+21892aff	You are dealt 13 tiles
+a2cc4099	You already have two sets: 234m and 456p. The 88s pair is done too.
+a9c3a172	Draw a tile
+994dc638	It's 8m. Look at your 67m.
+e390ae32	Discard a tile
+b5b728ea	678m is your third set. Now one tile must go. Which one stands alone, with nothing near it?
+e2f5a0b1	That tile is part of a set or a pair, or can still connect easily. Look for a lonelier one.
+770ef8d4	The discard goes to your pile
+3a0bf5a3	East can't form a run and you only have one, so throw it. 9p is a good discard too. Now it's the right player's turn.
+5fe6d951	Next turn: draw 6s, cut 9p
+3090857f	5s and 6s sit side by side. The hand is one tile short: <strong>tenpai</strong>. The winning tiles are 4s and 7s.
+2b54f94d	Draw 7s: you win
+28d81edd	567s is the fourth set. Four sets, one pair, and you drew the last tile yourself: <strong>tsumo</strong>.
+89e28652	self-drawn
+cf69cbb2	You draw your winning tile yourself. All three other players pay.
+ca619355	You draw 7s
+dd42a553	You draw
+12721d1f	someone else's discard
+0cd552b6	Someone discards your winning tile. That player alone pays the full amount.
+91f11e3e	An opponent discards 4s
+6a7ab4a8	Opponent discards
+0e29ef17	no ron
+5f5edc57	If any of your winning tiles is already in <em>your own discard pile</em>, you can't ron at all. You can still win by drawing it yourself.
+7b7b285b	You once cut 7s: you can't ron on 4s either
+4af30f14	closed hand
+0b7507b2	Your closed hand is tenpai: bet 1000 points and declare riichi. From then on you can't change your hand.
+d66929ac	Tenpai, waiting on 1s and 4s: declare riichi
+c12927af	Your hand is closed and you draw the winning tile yourself.
+c1695b69	You draw 4s yourself
+9f3aa226	closed or open
+8ba82b41	Every tile is from 2 to 8, with no 1s, 9s or honors. Most rules also allow it with an open hand.
+26c6f938	A triplet of dragons, of your own wind, or of the round's wind.
+4766c217	A triplet of Chun
+f7d5e63e	Right shape, no yaku
+79038a26	A closed hand without riichi, with 1s and 9s, and no valuable honor triplet. If someone discards 5p you can only watch it go by.
+3f286aa3	4 sets and 1 pair, but 0 yaku
+c700ca67	from anyone
+c374090b	You have a pair and take the third copy to make a triplet.
+3fd1f720	The Chun triplet lies face up
+01d8b3ab	only from the player on your left
+37746bc6	You have two tiles and take a third to make a run.
+7fe723a6	The left player discards 7p
+b08da5bb	The 567p run lies face up
+4b7aebc4	four of a kind
+9a89c821	Four identical tiles, counted as one set. You draw a replacement tile, and a new dora is revealed. You don't need it as a beginner.
+631f3283	The fourth 8p
+56812693	Kan: then draw a replacement
+da375340	After calling
+2363c142	After pon or chii you don't draw; you only discard. Then it's the turn of the player on your right.
+07a49dc9	Just called chii
+7fc2e8d0	Your wind
+a8c7e33e	The dealer is always East. In turn order, the next three are South, West and North. The dealer gets more points for winning.
+4d8ac6b1	East → South → West → North
+2858662c	+1 han per tile
+4d65f285	Bonus tiles: they make a hand more expensive but <em>are not a yaku</em>. The tile turned face up is the dora indicator; the dora is the tile <em>after</em> it.
+95b88412	The tile after 3s
+a287d93b	After 9 comes 1 again
+2c0eeb72	East → South → West → North → East
+09b58f25	Haku → Hatsu → Chun → Haku
+05269cae	The end of a hand
+c0d06655	A hand ends when someone wins, or when there are no tiles left to draw. If the tiles run out, players who aren't tenpai pay those who are.
+27ae9f7b	Tiles ran out, you are tenpai: you get points
+5bd876e2	The end of a game
+16fb8c3a	Everyone starts with about 25000 points. A short game (tonpuu) plays the East round; a long game (hanchan) plays the East and South rounds. Each round has at least four hands.
+82037cc1	Tonpuu: the East round
+8ccb663d	Hanchan: East round, then South round
+dce962d9	Your first hand
+e1f3e93a	Are these three tiles a set?‹1/›
+4f5154be	Yes, a run
+bbb6b3e9	Haku, Hatsu and Chun are honors. Honors don't form runs, only triplets or pairs.
+7f55f889	What about these three?‹1/›
+15c1c05b	6-7-8, all in sou.
+dfc4b267	And these three?‹1/›
+27e910e1	No, mixed suits
+eed1b1ec	The numbers are in a row, but 6p is pin while 4m and 5m are man.
+1913ca7b	Which tile turns 45p into a run?
+e16cbde2	3p or 6p
+e92ad6af	Only 6p
+7dc609a8	345p or 456p. Both ends work.
+df6ccc5f	The player opposite discards ‹1/›, and you have 5p and 6p. Can you chii?
+cfd6d5e7	Yes
+e1334bbc	Chii only takes from the player on your left. Pon can take from anyone.
+825e279c	The dora indicator is ‹1/›. Which tile is dora?
+c2654065	The dora is the tile after the indicator. After 9 comes 1 again.
+050bb14a	You have declared riichi. Someone discards ‹1/›.‹2/›
+c07478d4	You can ron
+0744e536	567s completes the hand, and riichi is a yaku.
+9de21ac6	Closed hand, no riichi. Someone discards ‹1/›.‹2/›
+a7f60cf6	The shape is complete but there is no yaku. With riichi, you could ron.
+1759f5a2	The same hand, still no riichi, but you draw ‹1/› yourself.‹2/›
+3d877d01	You can't win
+c30ff3b6	Drawing the winning tile yourself with a closed hand is a yaku, menzen tsumo.
+81cfb712	You have ponned ‹1/›, and hold the tiles below. Someone discards ‹2/›.‹3/›
+ddf728a6	The hand is open, so no riichi; it has 1s and 9s, so no tanyao; and a triplet of 2s isn't yakuhai. No yaku.
+5e3b9a04	You have ponned ‹1/›, and hold the tiles below. Someone discards ‹2/›. The rules allow open tanyao.‹3/›
+73192786	Every tile is from 2 to 8: tanyao.
+06dbfd4f	You have declared riichi, waiting on 4s and 7s. Your discard pile already has a 7s. Someone discards ‹1/›.
+1a90a335	Furiten: with one winning tile in your own discards, you can't ron on any of them. Drawing 4s or 7s yourself still wins.
+a1d6c9bf	Closed hand, no riichi, with 2 dora and no yaku at all. Someone discards your winning tile.
+f3a4bb0a	You can ron thanks to dora
+884c71e4	Dora makes a hand more expensive, but it isn't a yaku.
+034e375f	<p>Three sets, 234m, 567p and 345s, the 88p pair, and 67m. ‹1/› stands alone. Cut it and you are tenpai, waiting on 5m and 8m.</p>
+68769645	<p>Neither lone honor helps. Cut either one first.</p>
+ddac544a	<p>123m and 678p are done, 55s is the pair. 79m needs 8m, 45p needs 3p or 6p. ‹1/› and ‹2/› both stand alone, so either discard is right.</p>
+fea9c0a8	<p>Three runs and the 22s pair are done. ‹1/› is the only tile that can never form a run.</p>
+3f20e2b3	‹1›← Course‹/1› · ‹2›Lesson 0‹/2› · ‹3›Reference: Five blocks‹/3›
+1900e344	Previous: ‹1›Lesson 0 · Basic rules‹/1› · Next: ‹2›Lesson 2 · Complex shapes‹/2› · Reference: ‹3›Five blocks‹/3› · ‹4›Course index‹/4›
+907deb3e	Basic rules
+7bfee6b6	The tiles, taking a turn, how to win
+baf27a60	34 kinds of tiles, 4 copies each
+84184acf	Click a tile to see its name and the sets it can form.
+090ccc69	An edge tile: it belongs to only one run.
+c96cc9a8	It belongs to two runs.
+56f43423	It belongs to three runs. The closer to the middle, the easier a tile connects.
+3164732e	A wind tile.
+8ac09e3d	A dragon tile.
+e0157662	Honors can't form runs, only triplets or pairs.</p>
+f0eaa19d	Sort 14 tiles into 4 sets and 1 pair
+d6042563	Click three tiles that form a set. After four sets, the last two tiles are the pair.
+52afa5bc	Start over
+29a7ca1f	Next hand
+57c6b8f0	<p>Start with the set you see most clearly.</p>
+0dac82f3	Honors only work when all three tiles are identical.
+98e36f9f	These tiles are from different suits. A set must stay in one suit.
+360b67df	Not a set yet: you need three numbers in a row or three identical tiles.
+6cacb8d5	That is a set, but taking it out leaves tiles that can't all be sorted. Try another way.
+feaaed54	A triplet.
+7bc15fa1	A run.
+9e25cf3e	Sets left:
+28b97d5f	</p>
+cfc25b9f	<p>‹1›Done!‹/1› 4 sets + 1 pair: the shape of a winning hand.</p>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bài 0 · Luật cơ bản</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=67">
+<script src="../assets/glossary.js?v=67"></script>
+<script src="../assets/shanten.js?v=67"></script>
+<script src="../assets/tiles.js?v=67"></script>
+<script src="../assets/stage.js?v=67"></script>
+<script src="../assets/quiz.js?v=67"></script>
+<script src="../assets/widgets.js?v=67"></script>
+<script src="../assets/widgets0.js?v=67"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Khoá học</a> · <a href="../reference/yaku.html">Bảng tra: Toàn bộ yaku</a></div>
+
+<h1>Bài 0 · Luật cơ bản</h1>
+<p class="subtitle">Chưa từng chơi mahjong? Bắt đầu ở đây. Hết bài này là bạn chơi được ván đầu tiên.</p>
+<p class="meta">~30 phút · Lá bài → bộ và đôi → lượt chơi → cách thắng → yaku → đánh thử một ván → 17 bài tập</p>
+
+<h2>Bộ bài: 34 loại lá</h2>
+<p>Có ba chất số từ 1 tới 9: <strong>vạn</strong> (man, m), <strong>đồng</strong> (pin, p) và <strong>sách</strong> (sou, s). Còn lại là <strong>lá chữ</strong> (z): bốn lá gió Đông, Nam, Tây, Bắc và ba lá rồng Bạch, Phát, Trung. Mỗi loại có 4 lá, tổng cộng 136 lá.</p>
+<div id="chart" class="stage-slot"></div>
+<p class="aside">Ký hiệu nhỏ dưới mỗi lá, như 5m hay 1z, là cách viết chung của người chơi riichi. Khoá học dùng nó ở mọi bài. Lá 1 sách vẽ hình con chim, đừng nhầm với lá rồng.</p>
+
+<h2>Mục tiêu: 4 bộ và 1 đôi</h2>
+<p>Bạn cầm 13 lá. Lá thứ 14 làm tay thành <strong>4 bộ và 1 đôi</strong> thì tay đã đủ hình để thắng. Một bộ là một dãy hoặc một bộ ba:</p>
+<div id="k-set"></div>
+<p class="aside">Có hai tay đặc biệt không theo hình này: chiitoitsu (7 đôi khác nhau) và kokushi (13 loại 1, 9, chữ). Bạn sẽ gặp chúng ở <a href="0007-yaku-map.html">Bài 7</a>.</p>
+
+<h2>Thử xếp tay</h2>
+<div id="hunt" class="stage-slot"></div>
+
+<h2>Một lượt chơi</h2>
+<p>Bốn người ngồi quanh bàn. Tới lượt, bạn <strong>bốc một lá rồi đánh ra một lá</strong>, nên tay luôn trở về 13 lá. Lá đánh ra nằm ngửa trước mặt bạn, gọi là <strong>sông bài</strong>. Lượt đi ngược chiều kim đồng hồ: sau bạn là người bên phải.</p>
+<div id="turn" class="stage-slot"></div>
+<p>Còn thiếu đúng một lá để thắng gọi là <strong>tenpai</strong>. Lá bạn đang đợi gọi là <strong>lá chờ</strong>.</p>
+
+<h2>Hai cách thắng</h2>
+<div id="k-win"></div>
+
+<h2>Phải có yaku mới được thắng</h2>
+<p>Đủ hình 4 bộ 1 đôi vẫn chưa đủ. Tay phải có ít nhất một <strong>yaku</strong>, tức là một điều kiện đặc biệt có trong danh sách. Đây là chỗ người mới hay vấp nhất. Mới chơi, chỉ cần nhớ bốn yaku này:</p>
+<div id="k-yaku"></div>
+<div class="rule-box"><strong>Cách an toàn cho người mới:</strong> giữ tay kín, vào tenpai thì riichi. Như vậy bạn luôn có yaku.</div>
+
+<h2>Lấy lá người khác vừa đánh</h2>
+<p>Bạn có thể lấy lá người khác vừa đánh để ghép ngay một bộ. Bộ đó phải lật ngửa cho cả bàn thấy, và tay bạn trở thành <strong>tay mở</strong>: không riichi được nữa.</p>
+<div id="k-call"></div>
+<p class="aside">Khi chưa chắc tay mình có yaku nào sau khi gọi, đừng gọi. <a href="0005-calling.html">Bài 5</a> dạy kỹ khi nào nên gọi.</p>
+
+<h2>Gió, dora và khi nào hết trận</h2>
+<div id="k-round"></div>
+
+<h2>Thử một ván</h2>
+<p>Ván tập này chỉ có mình bạn: bốc, đánh, riichi, rồi tự bốc lá thắng. Hai con số ở góc bàn sẽ theo bạn suốt khoá học:</p>
+<ul>
+<li><strong>Shanten:</strong> còn cách tenpai mấy bước. Số càng nhỏ càng gần.</li>
+<li><strong>Ukeire:</strong> có bao nhiêu lá giúp tay bạn tiến thêm một bước. Số càng lớn càng dễ.</li>
+</ul>
+<div id="lab" class="stage-slot"></div>
+
+<h2>Luyện tập A · Lá và bộ</h2>
+<div id="a" class="quiz"></div>
+
+<h2>Luyện tập B · Thắng được chưa?</h2>
+<p>Đủ hình chưa? Có yaku chưa? Trả lời cả hai rồi hãy chọn.</p>
+<div id="b" class="quiz"></div>
+
+<h2>Luyện tập C · Bỏ lá nào?</h2>
+<p>Tìm lá không giúp gì cho bộ nào. Có câu nhiều lá cùng đúng.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source"><strong>Nguồn chính nên đọc</strong>
+<a href="https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf">Riichi Rulebook 2025</a> (tiếng Anh): luật thi đấu đầy đủ, dùng để tra khi có tình huống lạ. Game online có thể khác ở vài điểm nhỏ.</div>
+
+<div class="callout ask"><strong>Thử trong ván thật.</strong> Chơi một ván với máy hoặc ở phòng cho người mới. Chỉ đặt hai mục tiêu: không gọi lá nào, và tuyên bố riichi được một lần. Thắng hay thua chưa quan trọng.</div>
+
+<footer>
+Tiếp theo: <a href="0001-five-block-method.html">Bài 1 · Năm khối</a> · <a href="../reference/yaku.html">Bảng tra yaku</a> · <a href="../index.html">Mục lục</a>
+</footer>
+</main>
+
+<script>
+MJ.tileChart(document.getElementById("chart"));
+MJ.cards(document.getElementById("k-set"), [
+  { t: "Dãy", tag: "bộ", p: "Ba số liền nhau, cùng một chất.", f: [ { hand: "345p", say: "3-4-5 đồng" } ] },
+  { t: "Bộ ba", tag: "bộ", p: "Ba lá giống hệt nhau. Lá chữ cũng được.", f: [ { hand: "777s", say: "Ba lá 7 sách" }, { hand: "555z", say: "Ba lá Bạch" } ] },
+  { t: "Đôi", tag: "cần đúng 1", p: "Hai lá giống hệt nhau.", f: [ { hand: "22m" } ] },
+  { t: "Không phải bộ", tag: "hay nhầm", p: "Khác chất, vòng từ 9 về 1, hoặc xếp lá chữ thành dãy đều không được.", f: [ { hand: "3m4p5s", hot: "3m4p5s", say: "Khác chất" }, { hand: "891m", hot: "891m", say: "Không vòng từ 9 về 1" }, { hand: "123z", hot: "123z", say: "Lá chữ không có dãy" } ] }
+]);
+MJ.setHunt(document.getElementById("hunt"), ["123m 456p 789s 222z 55p", "234m 345m 678p 111s 99p", "111222333m 456s 77z"]);
+MJ.scene(document.getElementById("turn"), {
+  title: "Từ 13 lá tới lúc thắng", labels: { river: "Sông bài của bạn", pool: "Lá vừa bốc" },
+  steps: [
+    { t: "Nhận 13 lá", p: "Đã có hai bộ: 234m và 456p. Đôi 88s cũng xong.", hand: "234m 456p 88s 67m 5s 1z 9p", good: "234m456p88s" },
+    { t: "Bốc một lá", p: "Lá 8m. Nhìn vào 67m xem.", hand: "234m 456p 88s 67m 5s 1z 9p", pool: "8m", good: "67m8m" },
+    { t: "Đánh ra một lá", p: "678m thành bộ thứ ba. Giờ phải bỏ một lá. Lá nào đứng một mình, không gần lá nào khác?", hand: "234m 456p 678m 88s 5s 1z 9p", good: "678m", ask: { tile: "1z9p", no: "Lá đó đang nằm trong một bộ, một đôi, hoặc còn dễ ghép. Tìm lá lẻ loi hơn." } },
+    { t: "Lá đánh ra nằm trên sông", p: "Đông không ghép dãy được và bạn chỉ có một lá, nên bỏ nó. Bỏ 9p cũng tốt. Tới lượt người bên phải.", hand: "234m 456p 678m 88s 5s 9p", river: "1z", hot: "1z" },
+    { t: "Lượt sau: bốc 6s, bỏ 9p", p: "5s và 6s đứng cạnh nhau. Tay chỉ còn thiếu một lá: <strong>tenpai</strong>. Lá chờ là 4s hoặc 7s.", hand: "234m 456p 678m 88s 56s", river: "1z9p", good: "56s" },
+    { t: "Bốc 7s: thắng", p: "567s là bộ thứ tư. Bốn bộ, một đôi, tự mình bốc được: <strong>tsumo</strong>.", hand: "234m 456p 678m 567s 88s", river: "1z9p", good: "567s" }
+  ]
+});
+MJ.cards(document.getElementById("k-win"), [
+  { t: "Tsumo", tag: "tự bốc", p: "Bạn tự bốc được lá chờ. Cả ba người kia cùng trả điểm.", f: [ { hand: "234m 456p 678m 88s 56s", in: "7s", good: "567s", say: "Bốc được 7s", l: { in: "Bạn bốc" } } ] },
+  { t: "Ron", tag: "người khác đánh ra", p: "Có người đánh ra lá bạn chờ. Một mình người đó trả toàn bộ điểm.", f: [ { hand: "234m 456p 678m 88s 56s", in: "4s", good: "456s", say: "Đối thủ đánh 4s", l: { in: "Đối thủ đánh" } } ] },
+  { t: "Furiten", tag: "không được ron", p: "Nếu một trong các lá chờ đã nằm trên <em>chính sông của bạn</em>, bạn không ron được lá nào cả. Tự bốc thì vẫn thắng.", f: [ { hand: "234m 456p 678m 88s 56s", river: "1z7s9p", hot: "7s", say: "Từng bỏ 7s: ai đánh 4s cũng không ron được", l: { river: "Sông của bạn" } } ] }
+]);
+MJ.cards(document.getElementById("k-yaku"), [
+  { t: "Riichi", tag: "tay kín", p: "Tay kín đã tenpai: đặt cược 1000 điểm và tuyên bố riichi. Từ đó bạn không được đổi tay nữa.", f: [ { hand: "123m 456p 789s 99m 23s", good: "23s", say: "Tenpai, chờ 1s và 4s: hô riichi" } ] },
+  { t: "Menzen tsumo", tag: "tay kín", p: "Tay kín và tự bốc được lá thắng.", f: [ { hand: "123m 456p 789s 99m 23s", in: "4s", good: "234s", say: "Tự bốc 4s", l: { in: "Bạn bốc" } } ] },
+  { t: "Tanyao", tag: "kín hoặc mở", p: "Mọi lá đều từ 2 tới 8, không có 1, 9 hay lá chữ. Hầu hết luật cho dùng cả khi tay mở.", f: [ { hand: "234m 567m 345p 678s 55s" } ] },
+  { t: "Yakuhai", tag: "kín hoặc mở", p: "Bộ ba lá rồng, hoặc bộ ba gió của bạn, hoặc bộ ba gió của ván.", f: [ { hand: "777z 234m 567p 678s 99m", good: "777z", say: "Bộ ba Trung" } ] },
+  { t: "Đủ hình mà không có yaku", tag: "không ron được", p: "Tay kín chưa riichi, có 1 và 9, không có bộ ba lá chữ có giá trị. Người khác đánh 5p cũng phải nhìn nó đi qua.", f: [ { hand: "123m 789p 456s 99m 46p", in: "5p", hot: "5p", say: "Đủ 4 bộ 1 đôi, nhưng 0 yaku", l: { in: "Đối thủ đánh" } } ] }
+]);
+MJ.cards(document.getElementById("k-call"), [
+  { t: "Pon", tag: "từ bất kỳ ai", p: "Có sẵn một đôi, lấy lá thứ ba để thành bộ ba.", f: [ { hand: "77z 234m 56p", in: "7z", good: "7z", say: "Ai đó đánh Trung" }, { hand: "234m 56p", meld: "777z", good: "7z", say: "Bộ Trung lật ngửa" } ] },
+  { t: "Chii", tag: "chỉ từ người bên trái", p: "Có sẵn hai lá, lấy lá thứ ba để thành dãy.", f: [ { hand: "56p 234m 88s", in: "7p", good: "567p", say: "Người bên trái đánh 7p" }, { hand: "234m 88s", meld: "567p", good: "567p", say: "Dãy 567p lật ngửa" } ] },
+  { t: "Kan", tag: "bộ bốn", p: "Bốn lá giống hệt nhau, tính như một bộ. Bạn bốc bù một lá, và một dora mới được lật. Mới chơi thì chưa cần dùng.", f: [ { hand: "888p 234m", in: "8p", good: "8p", say: "Lá 8p thứ tư" }, { hand: "234m", meld: "8888p", good: "8p", say: "Kan: rồi bốc bù một lá" } ] },
+  { t: "Sau khi gọi", p: "Gọi pon hoặc chii xong thì bạn không bốc, chỉ đánh ra một lá. Sau đó tới lượt người bên phải bạn.", f: [ { hand: "234m 88s 45s 1z", meld: "567p", say: "Vừa chii xong" }, { hand: "234m 88s 45s", meld: "567p", river: "1z", hot: "1z", say: "Đánh ra một lá" } ] }
+]);
+MJ.cards(document.getElementById("k-round"), [
+  { t: "Gió của bạn", p: "Nhà cái luôn ngồi Đông. Theo lượt đi, ba người tiếp theo là Nam, Tây, Bắc. Nhà cái thắng thì được nhiều điểm hơn.", f: [ { hand: "1z 2z 3z 4z", good: "1z", say: "Đông → Nam → Tây → Bắc" } ] },
+  { t: "Dora", tag: "+1 han mỗi lá", p: "Lá thưởng, làm tay đắt hơn nhưng <em>không phải yaku</em>. Lá được lật là lá chỉ dora, còn dora là lá <em>kế tiếp</em> nó.", l: { in: "Lá chỉ dora", hand: "Dora" }, f: [ { in: "3s", hand: "4s", good: "4s", say: "Kế tiếp của 3s" }, { in: "9p", hand: "1p", good: "1p", say: "Sau 9 quay về 1" }, { in: "4z", hand: "1z", good: "1z", say: "Đông → Nam → Tây → Bắc → Đông" }, { in: "7z", hand: "5z", good: "5z", say: "Bạch → Phát → Trung → Bạch" } ] },
+  { t: "Hết một ván", p: "Ván dừng khi có người thắng, hoặc khi hết lá để bốc. Hết lá thì người không tenpai phải trả điểm cho người tenpai.", f: [ { hand: "234m 456p 678m 88s 56s", good: "56s", say: "Hết lá, bạn tenpai: được nhận điểm" } ] },
+  { t: "Hết một trận", p: "Mỗi người bắt đầu với khoảng 25000 điểm. Trận ngắn (tonpuu) chơi vòng Đông, trận dài (hanchan) chơi vòng Đông và vòng Nam. Mỗi vòng có ít nhất bốn ván.", f: [ { hand: "1z", say: "Tonpuu: vòng Đông" }, { hand: "1z 2z", say: "Hanchan: vòng Đông, rồi vòng Nam" } ] }
+]);
+MJ.lab(document.getElementById("lab"), { hand: "234m456p88s67m5s1z9p8m", title: "Ván đầu tiên của bạn" });
+
+MJ.mcq(document.getElementById("a"), [
+  { q: 'Ba lá này có phải một bộ không?<span data-hand="567z" data-small></span>', opts: ["Không", "Có, một dãy"], answer: 0, why: "Bạch, Phát, Trung là lá chữ. Lá chữ không ghép dãy, chỉ làm bộ ba hoặc đôi." },
+  { q: 'Còn ba lá này?<span data-hand="678s" data-small></span>', opts: ["Có, một dãy", "Không"], answer: 0, why: "6-7-8 cùng chất sách." },
+  { q: 'Và ba lá này?<span data-hand="4m5m6p" data-small></span>', opts: ["Không, khác chất", "Có, một dãy"], answer: 0, why: "Số liền nhau nhưng 6p là đồng, còn 4m và 5m là vạn." },
+  { q: 'Lá nào biến 45p thành một dãy?', opts: ["3p hoặc 6p", "Chỉ 6p"], answer: 0, why: "345p hoặc 456p. Hai đầu đều ghép được." },
+  { q: 'Người ngồi đối diện đánh <span data-tile="7p"></span>, bạn có 5p và 6p. Chii được không?', opts: ["Không", "Được"], answer: 0, why: "Chii chỉ lấy lá của người bên trái. Pon thì lấy của ai cũng được." },
+  { q: 'Lá chỉ dora là <span data-tile="9s"></span>. Dora là lá nào?', opts: ["1s", "8s"], answer: 0, why: "Dora là lá kế tiếp lá chỉ. Sau 9 quay về 1." }
+]);
+MJ.mcq(document.getElementById("b"), [
+  { q: 'Bạn đã riichi. Có người đánh <span data-tile="7s"></span>.<span data-hand="234m 456p 678m 88s 56s" data-small></span>', opts: ["Ron được", "Không ron được"], answer: 0, why: "567s hoàn thành tay, và riichi là yaku." },
+  { q: 'Tay kín, chưa riichi. Có người đánh <span data-tile="5p"></span>.<span data-hand="123m 789p 456s 99m 46p" data-small></span>', opts: ["Không ron được", "Ron được"], answer: 0, why: "Đủ hình nhưng không có yaku nào. Nếu đã riichi thì ron được." },
+  { q: 'Cùng tay đó, vẫn chưa riichi, nhưng chính bạn bốc được <span data-tile="5p"></span>.<span data-hand="123m 789p 456s 99m 46p" data-small></span>', opts: ["Thắng", "Không thắng được"], answer: 0, why: "Tay kín tự bốc được lá thắng là yaku menzen tsumo." },
+  { q: 'Bạn đã pon <span data-hand="222s" data-small></span>, trên tay còn các lá dưới đây. Có người đánh <span data-tile="4m"></span>.<span data-hand="789p 123p 99s 23m" data-small></span>', opts: ["Không ron được", "Ron được"], answer: 0, why: "Tay mở nên không có riichi, có 1 và 9 nên không có tanyao, bộ ba 2s không phải yakuhai. Không có yaku." },
+  { q: 'Bạn đã pon <span data-hand="555p" data-small></span>, trên tay còn các lá dưới đây. Có người đánh <span data-tile="8s"></span>. Luật cho tanyao mở.<span data-hand="345m 234s 66p 67s" data-small></span>', opts: ["Ron được", "Không ron được"], answer: 0, why: "Mọi lá đều từ 2 tới 8: tanyao." },
+  { q: 'Bạn đã riichi, chờ 4s và 7s. Trên sông của bạn đã có một lá 7s. Có người đánh <span data-tile="4s"></span>.', opts: ["Không ron được", "Ron được"], answer: 0, why: "Furiten: một lá chờ đã nằm trên sông của bạn thì không ron được lá nào. Tự bốc 4s hoặc 7s thì vẫn thắng." },
+  { q: 'Tay kín, chưa riichi, có 2 dora và không có yaku nào. Người khác đánh lá bạn chờ.', opts: ["Không ron được", "Ron được nhờ dora"], answer: 0, why: "Dora làm tay đắt hơn nhưng không phải yaku." }
+]);
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "234m567p345s88p67m1z", explain: "<p>Ba bộ 234m, 567p, 345s, đôi 88p và 67m. <span data-tile=\"1z\"></span> đứng một mình. Bỏ nó là tenpai, chờ 5m và 8m.</p>" },
+  { hand: "234m567p88p67m35s4z5z", explain: "<p>Hai lá chữ lẻ đều không giúp gì. Bỏ lá nào trước cũng được.</p>" },
+  { hand: "123m678p55s79m45p2z9s", explain: "<p>123m và 678p đã xong, 55s là đôi. 79m đợi 8m, 45p đợi 3p và 6p. Hai lá <span data-tile=\"2z\"></span> và <span data-tile=\"9s\"></span> đứng một mình, bỏ lá nào cũng được.</p>" },
+  { hand: "345m345p678s22s4p6s7z", explain: "<p>Ba dãy và đôi 22s đã xong. <span data-tile=\"7z\"></span> là lá duy nhất không thể ghép dãy với lá nào.</p>" }
+], { key: "0000" });
+</script>
+</body>
+</html>

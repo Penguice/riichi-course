@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 0 · Basic rules</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=67">
+<script src="../assets/glossary.js?v=67"></script>
+<script src="../assets/shanten.js?v=67"></script>
+<script src="../assets/tiles.js?v=67"></script>
+<script src="../assets/stage.js?v=67"></script>
+<script src="../assets/quiz.js?v=67"></script>
+<script src="../assets/widgets.js?v=67"></script>
+<script src="../assets/widgets0.js?v=67"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="../reference/yaku.html">Reference: All yaku</a></div>
+
+<h1>Lesson 0 · Basic rules</h1>
+<p class="subtitle">Never played mahjong? Start here. By the end of this lesson you can play your first hand.</p>
+<p class="meta">~30 minutes · Tiles → sets and pairs → taking a turn → how to win → yaku → play a practice hand → 17 exercises</p>
+
+<h2>The tiles: 34 kinds</h2>
+<p>There are three number suits, 1 to 9: <strong>man</strong> (characters, m), <strong>pin</strong> (circles, p) and <strong>sou</strong> (bamboo, s). The rest are <strong>honors</strong> (z): four winds, East, South, West and North, and three dragons, Haku, Hatsu and Chun. There are 4 copies of each kind, 136 tiles in all.</p>
+<div id="chart" class="stage-slot"></div>
+<p class="aside">The small code under each tile, such as 5m or 1z, is how riichi players write tiles. This course uses it in every lesson. The 1 of sou is drawn as a bird; don't mistake it for a dragon.</p>
+
+<h2>The goal: 4 sets and 1 pair</h2>
+<p>You hold 13 tiles. When a 14th tile turns the hand into <strong>4 sets and 1 pair</strong>, it has the shape of a winning hand. A set is a run or a triplet:</p>
+<div id="k-set"></div>
+<p class="aside">Two special hands don't follow this shape: chiitoitsu (7 different pairs) and kokushi (all 13 kinds of 1s, 9s and honors). You'll meet them in <a href="0007-yaku-map.html">Lesson 7</a>.</p>
+
+<h2>Try sorting a hand</h2>
+<div id="hunt" class="stage-slot"></div>
+
+<h2>Taking a turn</h2>
+<p>Four people sit around the table. On your turn you <strong>draw one tile, then discard one tile</strong>, so your hand always goes back to 13. Discards lie face up in front of you, in your <strong>discard pile</strong>. Play moves counterclockwise: after you comes the player on your right.</p>
+<div id="turn" class="stage-slot"></div>
+<p>Being exactly one tile away from winning is called <strong>tenpai</strong>. The tile you are waiting for is your <strong>winning tile</strong>.</p>
+
+<h2>Two ways to win</h2>
+<div id="k-win"></div>
+
+<h2>You need a yaku to win</h2>
+<p>Having 4 sets and 1 pair is not enough. The hand must also contain at least one <strong>yaku</strong>, a special condition from a fixed list. This is where beginners trip up most. To start with, you only need these four:</p>
+<div id="k-yaku"></div>
+<div class="rule-box"><strong>The safe way for beginners:</strong> keep your hand closed, and declare riichi when you reach tenpai. That way you always have a yaku.</div>
+
+<h2>Taking someone's discard</h2>
+<p>You can take a tile someone has just discarded to complete a set right away. That set must be laid face up for everyone to see, and your hand becomes an <strong>open hand</strong>: you can no longer declare riichi.</p>
+<div id="k-call"></div>
+<p class="aside">If you aren't sure which yaku your hand will have after calling, don't call. <a href="0005-calling.html">Lesson 5</a> covers when calling is right.</p>
+
+<h2>Winds, dora and when the game ends</h2>
+<div id="k-round"></div>
+
+<h2>Try a practice hand</h2>
+<p>In this practice hand you play alone: draw, discard, declare riichi, then draw your own winning tile. The two numbers in the corner will stay with you through the whole course:</p>
+<ul>
+<li><strong>Shanten:</strong> how many steps you are from tenpai. Smaller is closer.</li>
+<li><strong>Ukeire:</strong> how many tiles would move your hand one step forward. Bigger is easier.</li>
+</ul>
+<div id="lab" class="stage-slot"></div>
+
+<h2>Practice A · Tiles and sets</h2>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · Can you win yet?</h2>
+<p>Is the shape complete? Is there a yaku? Answer both before you choose.</p>
+<div id="b" class="quiz"></div>
+
+<h2>Practice C · Which tile do you discard?</h2>
+<p>Find the tile that doesn't help any set. Some questions have more than one right answer.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source"><strong>Main source worth reading</strong> <a href="https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf">Riichi Rulebook 2025</a>: complete tournament rules, for looking up unusual situations. Online games may differ in small details.</div>
+
+<div class="callout ask"><strong>Try it in a real game.</strong> Play a hand against bots or in a beginner room. Set just two goals: don't call any tiles, and declare riichi once. Winning or losing doesn't matter yet.</div>
+
+<footer>
+Next: <a href="0001-five-block-method.html">Lesson 1 · Five blocks</a> · <a href="../reference/yaku.html">Yaku reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.tileChart(document.getElementById("chart"));
+MJ.cards(document.getElementById("k-set"), [
+  { t: "Run", tag: "sets", p: "Three numbers in a row, all in the same suit.", f: [ { hand: "345p", say: "3-4-5 of pin" } ] },
+  { t: "Triplet", tag: "sets", p: "Three identical tiles. Honors work too.", f: [ { hand: "777s", say: "Three 7s of sou" }, { hand: "555z", say: "Three Haku" } ] },
+  { t: "Pair", tag: "exactly 1 needed", p: "Two identical tiles.", f: [ { hand: "22m" } ] },
+  { t: "Not a set", tag: "common mistakes", p: "Mixing suits, wrapping from 9 to 1, or making a run out of honors: none of these work.", f: [ { hand: "3m4p5s", hot: "3m4p5s", say: "Mixed suits" }, { hand: "891m", hot: "891m", say: "No wrapping from 9 to 1" }, { hand: "123z", hot: "123z", say: "Honors don't form runs" } ] }
+]);
+MJ.setHunt(document.getElementById("hunt"), ["123m 456p 789s 222z 55p", "234m 345m 678p 111s 99p", "111222333m 456s 77z"]);
+MJ.scene(document.getElementById("turn"), {
+  title: "From 13 tiles to a win", labels: { river: "Your discard pile", pool: "Tile drawn" },
+  steps: [
+    { t: "You are dealt 13 tiles", p: "You already have two sets: 234m and 456p. The 88s pair is done too.", hand: "234m 456p 88s 67m 5s 1z 9p", good: "234m456p88s" },
+    { t: "Draw a tile", p: "It's 8m. Look at your 67m.", hand: "234m 456p 88s 67m 5s 1z 9p", pool: "8m", good: "67m8m" },
+    { t: "Discard a tile", p: "678m is your third set. Now one tile must go. Which one stands alone, with nothing near it?", hand: "234m 456p 678m 88s 5s 1z 9p", good: "678m", ask: { tile: "1z9p", no: "That tile is part of a set or a pair, or can still connect easily. Look for a lonelier one." } },
+    { t: "The discard goes to your pile", p: "East can't form a run and you only have one, so throw it. 9p is a good discard too. Now it's the right player's turn.", hand: "234m 456p 678m 88s 5s 9p", river: "1z", hot: "1z" },
+    { t: "Next turn: draw 6s, cut 9p", p: "5s and 6s sit side by side. The hand is one tile short: <strong>tenpai</strong>. The winning tiles are 4s and 7s.", hand: "234m 456p 678m 88s 56s", river: "1z9p", good: "56s" },
+    { t: "Draw 7s: you win", p: "567s is the fourth set. Four sets, one pair, and you drew the last tile yourself: <strong>tsumo</strong>.", hand: "234m 456p 678m 567s 88s", river: "1z9p", good: "567s" }
+  ]
+});
+MJ.cards(document.getElementById("k-win"), [
+  { t: "Tsumo", tag: "self-drawn", p: "You draw your winning tile yourself. All three other players pay.", f: [ { hand: "234m 456p 678m 88s 56s", in: "7s", good: "567s", say: "You draw 7s", l: { in: "You draw" } } ] },
+  { t: "Ron", tag: "someone else's discard", p: "Someone discards your winning tile. That player alone pays the full amount.", f: [ { hand: "234m 456p 678m 88s 56s", in: "4s", good: "456s", say: "An opponent discards 4s", l: { in: "Opponent discards" } } ] },
+  { t: "Furiten", tag: "no ron", p: "If any of your winning tiles is already in <em>your own discard pile</em>, you can't ron at all. You can still win by drawing it yourself.", f: [ { hand: "234m 456p 678m 88s 56s", river: "1z7s9p", hot: "7s", say: "You once cut 7s: you can't ron on 4s either", l: { river: "Your discards" } } ] }
+]);
+MJ.cards(document.getElementById("k-yaku"), [
+  { t: "Riichi", tag: "closed hand", p: "Your closed hand is tenpai: bet 1000 points and declare riichi. From then on you can't change your hand.", f: [ { hand: "123m 456p 789s 99m 23s", good: "23s", say: "Tenpai, waiting on 1s and 4s: declare riichi" } ] },
+  { t: "Menzen tsumo", tag: "closed hand", p: "Your hand is closed and you draw the winning tile yourself.", f: [ { hand: "123m 456p 789s 99m 23s", in: "4s", good: "234s", say: "You draw 4s yourself", l: { in: "You draw" } } ] },
+  { t: "Tanyao", tag: "closed or open", p: "Every tile is from 2 to 8, with no 1s, 9s or honors. Most rules also allow it with an open hand.", f: [ { hand: "234m 567m 345p 678s 55s" } ] },
+  { t: "Yakuhai", tag: "closed or open", p: "A triplet of dragons, of your own wind, or of the round's wind.", f: [ { hand: "777z 234m 567p 678s 99m", good: "777z", say: "A triplet of Chun" } ] },
+  { t: "Right shape, no yaku", tag: "can't ron", p: "A closed hand without riichi, with 1s and 9s, and no valuable honor triplet. If someone discards 5p you can only watch it go by.", f: [ { hand: "123m 789p 456s 99m 46p", in: "5p", hot: "5p", say: "4 sets and 1 pair, but 0 yaku", l: { in: "Opponent discards" } } ] }
+]);
+MJ.cards(document.getElementById("k-call"), [
+  { t: "Pon", tag: "from anyone", p: "You have a pair and take the third copy to make a triplet.", f: [ { hand: "77z 234m 56p", in: "7z", good: "7z", say: "Someone cuts Chun" }, { hand: "234m 56p", meld: "777z", good: "7z", say: "The Chun triplet lies face up" } ] },
+  { t: "Chii", tag: "only from the player on your left", p: "You have two tiles and take a third to make a run.", f: [ { hand: "56p 234m 88s", in: "7p", good: "567p", say: "The left player discards 7p" }, { hand: "234m 88s", meld: "567p", good: "567p", say: "The 567p run lies face up" } ] },
+  { t: "Kan", tag: "four of a kind", p: "Four identical tiles, counted as one set. You draw a replacement tile, and a new dora is revealed. You don't need it as a beginner.", f: [ { hand: "888p 234m", in: "8p", good: "8p", say: "The fourth 8p" }, { hand: "234m", meld: "8888p", good: "8p", say: "Kan: then draw a replacement" } ] },
+  { t: "After calling", p: "After pon or chii you don't draw; you only discard. Then it's the turn of the player on your right.", f: [ { hand: "234m 88s 45s 1z", meld: "567p", say: "Just called chii" }, { hand: "234m 88s 45s", meld: "567p", river: "1z", hot: "1z", say: "Discard a tile" } ] }
+]);
+MJ.cards(document.getElementById("k-round"), [
+  { t: "Your wind", p: "The dealer is always East. In turn order, the next three are South, West and North. The dealer gets more points for winning.", f: [ { hand: "1z 2z 3z 4z", good: "1z", say: "East → South → West → North" } ] },
+  { t: "Dora", tag: "+1 han per tile", p: "Bonus tiles: they make a hand more expensive but <em>are not a yaku</em>. The tile turned face up is the dora indicator; the dora is the tile <em>after</em> it.", l: { in: "Dora indicator", hand: "Dora" }, f: [ { in: "3s", hand: "4s", good: "4s", say: "The tile after 3s" }, { in: "9p", hand: "1p", good: "1p", say: "After 9 comes 1 again" }, { in: "4z", hand: "1z", good: "1z", say: "East → South → West → North → East" }, { in: "7z", hand: "5z", good: "5z", say: "Haku → Hatsu → Chun → Haku" } ] },
+  { t: "The end of a hand", p: "A hand ends when someone wins, or when there are no tiles left to draw. If the tiles run out, players who aren't tenpai pay those who are.", f: [ { hand: "234m 456p 678m 88s 56s", good: "56s", say: "Tiles ran out, you are tenpai: you get points" } ] },
+  { t: "The end of a game", p: "Everyone starts with about 25000 points. A short game (tonpuu) plays the East round; a long game (hanchan) plays the East and South rounds. Each round has at least four hands.", f: [ { hand: "1z", say: "Tonpuu: the East round" }, { hand: "1z 2z", say: "Hanchan: East round, then South round" } ] }
+]);
+MJ.lab(document.getElementById("lab"), { hand: "234m456p88s67m5s1z9p8m", title: "Your first hand" });
+
+MJ.mcq(document.getElementById("a"), [
+  { q: 'Are these three tiles a set?<span data-hand="567z" data-small></span>', opts: ["No", "Yes, a run"], answer: 0, why: "Haku, Hatsu and Chun are honors. Honors don't form runs, only triplets or pairs." },
+  { q: 'What about these three?<span data-hand="678s" data-small></span>', opts: ["Yes, a run", "No"], answer: 0, why: "6-7-8, all in sou." },
+  { q: 'And these three?<span data-hand="4m5m6p" data-small></span>', opts: ["No, mixed suits", "Yes, a run"], answer: 0, why: "The numbers are in a row, but 6p is pin while 4m and 5m are man." },
+  { q: 'Which tile turns 45p into a run?', opts: ["3p or 6p", "Only 6p"], answer: 0, why: "345p or 456p. Both ends work." },
+  { q: 'The player opposite discards <span data-tile="7p"></span>, and you have 5p and 6p. Can you chii?', opts: ["No", "Yes"], answer: 0, why: "Chii only takes from the player on your left. Pon can take from anyone." },
+  { q: 'The dora indicator is <span data-tile="9s"></span>. Which tile is dora?', opts: ["1s", "8s"], answer: 0, why: "The dora is the tile after the indicator. After 9 comes 1 again." }
+]);
+MJ.mcq(document.getElementById("b"), [
+  { q: 'You have declared riichi. Someone discards <span data-tile="7s"></span>.<span data-hand="234m 456p 678m 88s 56s" data-small></span>', opts: ["You can ron", "Can't ron"], answer: 0, why: "567s completes the hand, and riichi is a yaku." },
+  { q: 'Closed hand, no riichi. Someone discards <span data-tile="5p"></span>.<span data-hand="123m 789p 456s 99m 46p" data-small></span>', opts: ["Can't ron", "You can ron"], answer: 0, why: "The shape is complete but there is no yaku. With riichi, you could ron." },
+  { q: 'The same hand, still no riichi, but you draw <span data-tile="5p"></span> yourself.<span data-hand="123m 789p 456s 99m 46p" data-small></span>', opts: ["Win", "You can't win"], answer: 0, why: "Drawing the winning tile yourself with a closed hand is a yaku, menzen tsumo." },
+  { q: 'You have ponned <span data-hand="222s" data-small></span>, and hold the tiles below. Someone discards <span data-tile="4m"></span>.<span data-hand="789p 123p 99s 23m" data-small></span>', opts: ["Can't ron", "You can ron"], answer: 0, why: "The hand is open, so no riichi; it has 1s and 9s, so no tanyao; and a triplet of 2s isn't yakuhai. No yaku." },
+  { q: 'You have ponned <span data-hand="555p" data-small></span>, and hold the tiles below. Someone discards <span data-tile="8s"></span>. The rules allow open tanyao.<span data-hand="345m 234s 66p 67s" data-small></span>', opts: ["You can ron", "Can't ron"], answer: 0, why: "Every tile is from 2 to 8: tanyao." },
+  { q: 'You have declared riichi, waiting on 4s and 7s. Your discard pile already has a 7s. Someone discards <span data-tile="4s"></span>.', opts: ["Can't ron", "You can ron"], answer: 0, why: "Furiten: with one winning tile in your own discards, you can't ron on any of them. Drawing 4s or 7s yourself still wins." },
+  { q: 'Closed hand, no riichi, with 2 dora and no yaku at all. Someone discards your winning tile.', opts: ["Can't ron", "You can ron thanks to dora"], answer: 0, why: "Dora makes a hand more expensive, but it isn't a yaku." }
+]);
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "234m567p345s88p67m1z", explain: "<p>Three sets, 234m, 567p and 345s, the 88p pair, and 67m. <span data-tile=\"1z\"></span> stands alone. Cut it and you are tenpai, waiting on 5m and 8m.</p>" },
+  { hand: "234m567p88p67m35s4z5z", explain: "<p>Neither lone honor helps. Cut either one first.</p>" },
+  { hand: "123m678p55s79m45p2z9s", explain: "<p>123m and 678p are done, 55s is the pair. 79m needs 8m, 45p needs 3p or 6p. <span data-tile=\"2z\"></span> and <span data-tile=\"9s\"></span> both stand alone, so either discard is right.</p>" },
+  { hand: "345m345p678s22s4p6s7z", explain: "<p>Three runs and the 22s pair are done. <span data-tile=\"7z\"></span> is the only tile that can never form a run.</p>" }
+], { key: "0000" });
+</script>
+</body>
+</html>

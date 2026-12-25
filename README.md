@@ -1,8 +1,8 @@
 # Riichi lên trình · Riichi level-up
 
-Khoá học riichi mahjong tương tác, miễn phí, 14 bài, tiếng Việt và tiếng Anh. Dành cho người đã biết luật cơ bản và muốn đánh giỏi hơn, chơi ở game nào hay bàn thật cũng được.
+Khoá học riichi mahjong tương tác, miễn phí, 15 bài, tiếng Việt và tiếng Anh. Bài 0 dạy luật cho người mới, các bài sau dạy đánh giỏi hơn, chơi ở game nào hay bàn thật cũng được.
 
-A free interactive riichi mahjong course: 14 lessons in Vietnamese and English, for anyone who knows the basic rules and wants to play better, online or at a real table.
+A free interactive riichi mahjong course: 15 lessons in Vietnamese and English. Lesson 0 teaches the rules; the rest make you play better, online or at a real table.
 
 **https://penguice.github.io/riichi-course/**
 

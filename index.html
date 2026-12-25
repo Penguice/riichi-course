@@ -8,12 +8,12 @@
 <link rel="icon" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <meta name="theme-color" content="#0e1715">
-<link rel="stylesheet" href="assets/course.css?v=66">
-<script src="assets/glossary.js?v=66"></script>
-<script src="assets/shanten.js?v=66"></script>
-<script src="assets/tiles.js?v=66"></script>
-<script src="assets/stage.js?v=66"></script>
-<script src="assets/widgets.js?v=66"></script>
+<link rel="stylesheet" href="assets/course.css?v=67">
+<script src="assets/glossary.js?v=67"></script>
+<script src="assets/shanten.js?v=67"></script>
+<script src="assets/tiles.js?v=67"></script>
+<script src="assets/stage.js?v=67"></script>
+<script src="assets/widgets.js?v=67"></script>
 </head>
 <body>
 <main>
@@ -27,11 +27,11 @@
 <p class="meta wide"><span id="sum"></span> <button type="button" id="copy" class="btn" style="font-size:.84rem;padding:.4rem .8rem">Chép kết quả</button></p>
 
 <h2>Khoá học dành cho ai?</h2>
-<p>Cho người đã biết luật cơ bản, tức là biết ghép 4 bộ và 1 đôi, từng chơi vài ván, và muốn đánh chắc tay hơn. Cách chọn lá, riichi, phòng thủ và mở tay giống nhau ở Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong hay bàn thật. Chỗ nào luật khác nhau, bài học ghi rõ.</p>
-<p>Chưa biết luật? Bắt đầu với <a href="https://pathofhouou.blogspot.com/2020/09/guide-starting-mahjong.html">hướng dẫn cho người mới của Path of Houou</a> (tiếng Anh, miễn phí) hoặc chơi phần hướng dẫn trong một game riichi, rồi quay lại Bài 1.</p>
+<p>Cho mọi người, từ chưa biết luật tới muốn đánh chắc tay hơn. Cách chọn lá, riichi, phòng thủ và mở tay giống nhau ở Tenhou, Mahjong Soul, Riichi City, Hololive Mahjong hay bàn thật. Chỗ nào luật khác nhau, bài học ghi rõ.</p>
+<p>Chưa từng chơi? Bắt đầu ở <a href="lessons/0000-basics.html">Bài 0</a>: từ mặt lá bài tới ván đầu tiên, khoảng 30 phút.</p>
 
 <h2>Học theo thứ tự nào?</h2>
-<p>Đi từ 1 tới 14, mỗi bài mở đầu bằng vài câu ôn bài cũ. Mỗi tuần một đến hai bài là vừa với 3–5 giờ, xen với trận thật. Đã chơi quen và hay tụt hạng ở ván cuối thì đọc trước <a href="lessons/0012-placement.html">Bài 12</a>: nó đổi kết quả nhanh nhất.</p>
+<p>Đi từ Bài 0 tới Bài 14. Đã biết luật thì bắt đầu từ Bài 1. Mỗi tuần một đến hai bài là vừa với 3–5 giờ, xen với trận thật. Đã chơi quen và hay tụt hạng ở ván cuối thì đọc trước <a href="lessons/0012-placement.html">Bài 12</a>: nó đổi kết quả nhanh nhất.</p>
 <p>Học xong, dùng <a href="lessons/0014-self-review.html">Bài 14</a> như một công cụ hằng tuần: máy phân tích tay và sổ lỗi nằm ở đó.</p>
 
 <h2>Bảng tra</h2>
@@ -41,14 +41,14 @@
 MJ.lab(document.getElementById("lab"), { hand: "234m56m345p77p3568s", title: "Bàn tập" });
 (function () {
   var prog = MJ.getProgress(), path = document.getElementById("path"), lines = [], n = 0;
-  MJ.lessons.forEach(function (l, i) {
+  MJ.lessons.forEach(function (l) {
     var p = prog[l[0].slice(0, 4)], ok = 0, done = 0, total = 0;
     Object.keys(p || {}).forEach(function (k) { ok += p[k].ok; done += p[k].done; total += p[k].total; });
     var a = document.createElement("a"); a.href = "lessons/" + l[0] + ".html";
-    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + (i + 1) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
+    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + +l[0].slice(0, 4) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
       (done ? "Đúng " + ok + " / " + done + " câu đã làm" : "Chưa làm bài tập") + '</small><div class="bar"><i style="width:' + (done ? Math.round(ok / Math.max(total, 1) * 100) : 0) + '%"></i></div></div>';
     path.appendChild(a);
-    if (done) { n++; lines.push("Bài " + (i + 1) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
+    if (done) { n++; lines.push("Bài " + +l[0].slice(0, 4) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
   });
   document.getElementById("sum").textContent = n ? "Đã làm bài tập của " + n + " / " + MJ.lessons.length + " bài." : "Làm bài tập xong, kết quả sẽ tự hiện ở đây.";
   var c = document.getElementById("copy"); c.style.display = n ? "" : "none";

@@ -378,3 +378,9 @@ p > .tile.sm, li > .tile.sm { margin-left: 1px; margin-right: 1px; }
   .dir { grid-template-columns: 1fr auto; gap: 5px 10px; } .dir em { grid-column: 1 / -1; order: 3; } .dir small { display: none; }
   .scores { grid-template-columns: 1fr 1fr; } .dots100 { grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 4px; } .ptbars > div { grid-template-columns: 96px 1fr 44px; }
 }
+
+/* ---------- Bài 0 ---------- */
+.chart-say { min-height: 9.5em; } .runs { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 0 0 .5rem; min-height: 46px; } .runs .hand { margin: 0; }
+.hunt { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 16px 0; --tw: clamp(22px, 6vw, 34px); }
+.hunt .slot { display: flex; gap: 2px; align-items: center; justify-content: center; width: calc(var(--tw) * 3 + 16px); min-height: calc(var(--tw) * 1.55 + 10px); border: 1.5px dashed rgba(255, 255, 255, .28); border-radius: 10px; }
+.hunt .slot.pair { width: calc(var(--tw) * 2 + 14px); } .hunt .slot.full { border: 1.5px solid var(--back); }

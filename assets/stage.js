@@ -217,6 +217,7 @@
 
   /* ---------- Thanh trên cùng, thanh phần học ---------- */
   var LESSONS = [
+    ["0000-basics", "Luật cơ bản", "Lá bài, lượt chơi, cách thắng", "123m"],
     ["0001-five-block-method", "Năm khối", "Chia tay thành khối, bỏ đúng lá thừa", "456p"], ["0002-complex-shapes", "Hình phức hợp", "Nhận ra hình 3–4 lá đáng giữ", "345m"],
     ["0003-riichi-judgement", "Riichi hay damaten", "Chọn chờ, quyết định riichi", "678s"], ["0004-defense-basics", "Đẩy hay bỏ cuộc", "Genbutsu, suji, bản đồ an toàn", "147p"],
     ["0005-calling", "Mở tay", "Khi nào pon, chii, khi nào để trôi qua", "777z"], ["0006-hand-value", "Tăng giá trị tay", "Xếp han, đọc bảng điểm", "340p"],
@@ -225,6 +226,7 @@
     ["0011-bad-hands", "Tay xấu", "Chạy, đắt hay thủ", "1m5p4z"], ["0012-placement", "Chiến lược thứ hạng", "Uma, ván cuối, sudden death", "1234z"],
     ["0013-advanced-efficiency", "Hiệu quả nâng cao", "1-shanten nào ra chờ tốt", "667s"], ["0014-self-review", "Tự phân tích", "Máy phân tích, sổ lỗi, kiểm tra tổng hợp", "0m0p0s"]
   ];
+  var num = function (l) { return +l[0].slice(0, 4); };
   var getProg = function () { try { return JSON.parse(localStorage.getItem("mj-progress") || "{}"); } catch (e) { return {}; } };
 
   function chrome() {
@@ -232,8 +234,8 @@
     var bar = h("div", "topbar"), in_ = h("div"); bar.appendChild(in_);
     var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Mục lục khoá học"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi lên trình")); in_.appendChild(home);
     var nav = h("nav"); nav.setAttribute("aria-label", "Bài học");
-    LESSONS.forEach(function (l, i) {
-      var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), i + 1); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Bài " + (i + 1) + ": " + l[1]; nav.appendChild(a);
+    LESSONS.forEach(function (l) {
+      var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), num(l)); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Bài " + num(l) + ": " + l[1]; nav.appendChild(a);
     });
     in_.appendChild(nav); setTimeout(function () { var on = nav.querySelector(".on"); if (on) nav.scrollLeft = on.offsetLeft - nav.clientWidth / 2; }, 0);
     var pop = h("div", "tools-pop"), more = h("button", "more", "Tuỳ chọn"); more.type = "button"; more.setAttribute("aria-expanded", false);
@@ -277,7 +279,7 @@
       if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = hs.length - 1;
       if (k === now && nx.textContent) return; now = k;
       [].forEach.call(dots.children, function (d, j) { d.className = j < k ? "past" : j === k ? "now" : ""; });
-      nx.textContent = k + 1 < hs.length ? "Tiếp: " + name(hs[k + 1]).replace(/^(Luyện tập|Kiểm tra tổng hợp|Practice|Final test) ([A-D])\W.*/, "$1 $2").slice(0, 34) : nl ? "Sang bài " + (li + 2) + ": " + nl[1] : "Về mục lục";
+      nx.textContent = k + 1 < hs.length ? "Tiếp: " + name(hs[k + 1]).replace(/^(Luyện tập|Kiểm tra tổng hợp|Practice|Final test) ([A-D])\W.*/, "$1 $2").slice(0, 34) : nl ? "Sang bài " + num(nl) + ": " + nl[1] : "Về mục lục";
     }
     addEventListener("scroll", spy, { passive: true }); spy();
   }
