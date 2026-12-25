@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 10 · Choosing a direction</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0009-reading-discards.html">Lesson 9</a> · <a href="../reference/hand-plan.html">Reference: Hand direction and bad hands</a></div>
+
+<h1>Lesson 10 · Choosing a direction</h1>
+<p class="subtitle">Standard hand, chiitoitsu, toitoi or honitsu? Choose within the first few turns, and know when you may change your mind.</p>
+<p class="meta">~30 minutes · Review lessons 7–9 → measure directions → 4 forks → 7 questions → 4 hands</p>
+
+<div id="dirs" class="stage-slot"></div>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Distance and price</h2>
+<p>Each direction has two numbers: how many steps away it is, and what it pays when you get there. A standard hand is almost always closest, and it gets riichi, dora and ippatsu on top. So special directions are only worth it when they are <strong>about as close or closer</strong> <em>and</em> more expensive.</p>
+<p>RB1 is clear: with red fives, chasing difficult yaku is worth much less. An expensive yaku should be something that appears, not something you chase from the start.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 ch.5]</a></p>
+
+<h2>Fork 1 · Many pairs: standard hand or chiitoitsu?</h2>
+<p>5 pairs is a 1-shanten chiitoitsu, which sounds close. But it accepts at most 9 tiles and always ends in a tanki. Count the ryanmen:</p>
+<ul>
+<li><strong>Many ryanmen</strong> (2 or more): go for the standard hand, even if you step back 1 shanten.</li>
+<li><strong>Few ryanmen, scattered pairs:</strong> go for chiitoitsu or toitoi.</li>
+</ul>
+<div id="fork" class="stage-slot"></div>
+<p class="meta">The rule follows RB1 §5.5.2; the example hand was built for this course and computed.</p>
+
+<h2>Fork 2 · Chiitoitsu or toitoi?</h2>
+<p>A pair just became a triplet. Keep it or cut it? RB1 §5.5.1 chooses <strong>chiitoitsu</strong> if <em>any one of three</em> things is true:</p>
+<div id="k-chi"></div>
+<p>If none apply, go for toitoi. One yakuhai pair makes about 5200, two make mangan.</p>
+
+<h2>Fork 3 · Honitsu</h2>
+<p>You know the conditions from Lesson 6: five blocks in one suit plus honors, and another yaku. Here are two tips once you have decided:</p>
+<ul>
+<li><strong>Hide your suit.</strong> You collect man and must throw both pin and sou. Throw <em>one suit completely first</em> and hold the other. With two suits missing, opponents can't tell which one you want, and the player on your left keeps feeding you man.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §5.4.2]</a></li>
+<li><strong>The first call must leave a path to mangan.</strong> Pon dragons first; don't rush a chii that leaves a bare 2000-point honitsu.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §5.4.3]</a></li>
+</ul>
+<div id="hide" class="stage-slot"></div>
+<div id="k-first"></div>
+
+
+<h2>Fork 4 · When can you change your mind?</h2>
+<ul>
+<li><strong>Before 1-shanten:</strong> freely. Keep two directions open if it costs nothing.</li>
+<li><strong>At 1-shanten:</strong> only switch if you are still 1-shanten afterwards. RB1 says so directly about sanshoku: don't step back to 2-shanten to chase it.</li>
+<li><strong>When someone riichis:</strong> the best direction is the one that holds safe tiles. Honitsu and toitoi often keep honors, which is a bonus.</li>
+</ul>
+
+<h2>Practice A · Choose a direction</h2>
+<p>East 1, you are South, turn 5, unless stated otherwise.</p>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · Which tile do you cut?</h2>
+<p>On the second hand the course disagrees with the machine: the machine only sees the next step.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §5.4 (honitsu, pages 128–133) and §5.5 (toitoi, chiitoitsu, pages 134–137).</div>
+
+<div class="callout ask"><strong>Something unclear? Ask.</strong> Send a 13-tile starting hand you weren't sure about, with the dora and your seat.</div>
+
+<footer>
+Previous: <a href="0009-reading-discards.html">Lesson 9 · Reading discards</a> · Next: <a href="0011-bad-hands.html">Lesson 11 · Bad hands</a> · <a href="../reference/hand-plan.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-first"), [{ t: "First call: a rushed chii", tag: "avoid", p: "You are left with a bare 2000-point honitsu, and everyone sees you collecting man.", f: [ { hand: "1123556m 77z 11z 8p 9s", in: "4m", say: "Someone cuts 4m" }, { hand: "11235m 77z 11z 8p", meld: "456m", river: "9s", hot: "456m", say: "Suit revealed, no extra yaku yet" } ] },
+  { t: "First call: pon a dragon", tag: "do this", p: "An instant yaku, your suit stays hidden, and mangan is still in reach.", f: [ { hand: "1123556m 77z 11z 8p 9s", in: "7z", good: "7z", say: "Someone cuts Chun" }, { hand: "1123556m 11z 8p", meld: "777z", river: "9s", good: "7z", say: "Honitsu + Chun, with a pair of East left" } ] }]);
+
+MJ.cards(document.getElementById("k-chi"), [{ t: "1. A dead pair", tag: "most important", p: "The other two copies are already gone. This pair can never become a triplet.", f: [ { hand: "11m 22p 888s 55z 77z", river: "2p2p", hot: "2p", say: "The other two 2p are in the discards", l: { river: "Visible" } } ] },
+  { t: "2. No yakuhai pair", p: "Toitoi alone is only 2000–2600.", f: [ { hand: "11m 99p 888s 22s 44z", hot: "4z", say: "North is worthless for you" } ] },
+  { t: "3. Three or more pairs of 3–7", p: "Everybody needs those tiles; nobody will discard them for you to pon.", f: [ { hand: "999m 44p 55p 66s 33s", hot: "45p6s3s", say: "Four middle pairs: which one could you pon?" } ] },
+  { t: "None of the above", tag: "toitoi", p: "One yakuhai pair makes about 5200, two make mangan.", f: [ { hand: "11m 99p 888s 55z 77z", good: "5z7z8s", say: "Two dragon pairs, and 1/9 pairs that people discard" }, { hand: "11m 99p", meld: "888s 555z 777z", say: "Tenpai toitoi + 2 yakuhai: mangan" } ] }]);
+
+MJ.directions(document.getElementById("dirs"));
+MJ.scene(document.getElementById("fork"), {
+  title: "Five pairs, but don't go chiitoitsu",
+  steps: [
+    { t: "Count the pairs", p: "55m 99p 33s 44s 88s. Five pairs, a 1-shanten chiitoitsu.", hand: "55m 99p 33s 44s 88s 6m 67p 5s", good: "5m9p348s", g: { "Chiitoitsu": "1-shanten", "Accepts": 9 } },
+    { t: "Count the ryanmen", p: "Rearrange: 345s is done, and 56m, 67p, 34s are three ryanmen. This hand wants runs.", hand: "556m 67p 99p 345s 34s 88s", good: "56m67p34s", g: { "Standard hand": "2-shanten" } },
+    { t: "Which tile do you cut?", p: "99p and 88s could both be the pair. Only one of them kills tanyao.", hand: "556m 67p 99p 345s 34s 88s", ask: { tile: "9p", no: "Keep the ryanmen. Find the pair that doesn't fit tanyao." } },
+    { t: "Cut 9p: one step back, much more gained", p: "From 9 accepted tiles to 39, opening tanyao, pinfu and iipeikou, with a ryanmen at the end instead of a tanki.", hand: "556m 67p 9p 345s 34s 88s", river: "9p", g: { "Standard hand": "2-shanten", "Accepts": 39 } }
+  ]
+});
+MJ.scene(document.getElementById("hide"), {
+  title: "Collecting man without telling anyone", labels: { river: "Your discards" },
+  steps: [
+    { t: "8p, 3s, 4s must go", p: "A man hand plus honors. These three tiles will leave sooner or later.", hand: "1123556m 77z 11z 8p 34s", hot: "8p34s" },
+    { t: "The obvious way", p: "8p first, then 3s: pin and sou are both in the discards and only man is missing. Anyone can guess.", hand: "1123556m 77z 11z 4s", river: "8p3s", hot: "8p3s" },
+    { t: "The hidden way", p: "3s, 4s first, holding 8p. Both man and pin are missing: they have to guess between two suits, and you get a few more turns of chii on man.", hand: "1123556m 77z 11z 8p", river: "34s", good: "34s" }
+  ]
+});
+MJ.mcq(document.getElementById("review"), [
+  { q: "Four triplets, 2 of them called. Which yaku, how many han?", opts: ["Toitoi, 2 han", "Sanankou, 2 han"], answer: 0, why: "Sanankou needs three closed triplets (lesson 7)." },
+  { q: "An opponent throws four tsumogiri in a row, including 5p. What do you think?", opts: ["They may be tenpai", "They are still far away"], answer: 0, why: "They throw even middle tiles at once: the hand needs nothing more (lesson 9)." },
+  { q: "How much does suji help against toitoi?", opts: ["Almost not at all", "As much as usual"], answer: 0, why: "Suji only blocks ryanmen (lesson 8)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: 'The other two <span data-tile="2p"></span> are already out. You just drew a third 8s.<span data-hand="11m 22p 888s 55z 77z 4m 6p 9s" data-small></span>', opts: ["Chiitoitsu, cut 8s", "Toitoi, keep 888s"], answer: 0, why: "22p is a dead pair that can never become a triplet. RB1 calls this the most important condition: go for chiitoitsu." },
+  { q: 'Every pair is live. You just drew a third 8s.<span data-hand="11m 99p 888s 55z 77z 4m 6p 2s" data-small></span>', opts: ["Toitoi", "Chiitoitsu"], answer: 0, why: "No dead pair, two dragon pairs, and the other pairs are 1s and 9s that people discard. Toitoi + 2 yakuhai is mangan." },
+  { q: 'You just drew a third 9m, with no yakuhai.<span data-hand="999m 44p 55p 66s 33s 1m 8p 2z" data-small></span>', opts: ["Chiitoitsu", "Toitoi"], answer: 0, why: "Two conditions apply: no yakuhai pair, and all four pairs are in 3–7, which others hold on to." },
+  { q: 'Dora 3z.<span data-hand="1123446788m 34z 7p" data-small></span>', opts: ["Man honitsu", "Standard, cut the honors"], answer: 0, why: "Ten man tiles, enough blocks in a single suit. If you can stay closed, riichi + honitsu is already 4 han, mangan. 7p is the only odd one out." },
+  { q: 'You already have 5200 locked in (seat wind triplet, Hatsu triplet, a red five), 1-shanten with two ryanmen in two suits. Break one ryanmen for honitsu?', opts: ["No", "Yes"], answer: 0, why: "RB1 §5.4.1: if the hand is 5200 or more without honitsu, keep tile efficiency." },
+  { q: "You collect sou and must throw 5m, 6m and 9p. Which order hides it best?", opts: ["5m, 6m, then 9p", "9p, 5m, then 6m"], answer: 0, why: "Finish one suit first. With both pin and sou missing, they can't tell which you collect." },
+  { q: "1-shanten with a good wait. Stepping back to 2-shanten gives hope of sanshoku. Do it?", opts: ["No", "Yes, if it's still early"], answer: 0, why: "Sanshoku is only 2 han closed, 1 han open, and the last ryanmen often spoils it. RB1 §5.1: only switch if you stay 1-shanten." }
+]);
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "1144m7799p33s6s8p2z5m", accept: "5m6s8p", ctx: "Turn 6, no riichi.", explain: "<p>Five scattered pairs and no ryanmen: chiitoitsu. All four lone tiles leave the same 9 tiles, but keep the honor <span data-tile=\"2z\"></span>. A tanki on an honor comes out far more easily than a middle tile.</p>" },
+  { hand: "556m6799p3344588s", accept: "9p", ctx: "Turn 5, no riichi.", explain: "<p>This is the hand from Fork 1. The machine says chiitoitsu because it is 1 step closer, but it only accepts 9 tiles and ends in a tanki. Cutting <span data-tile=\"9p\"></span> steps back once to accept 39 tiles, heading for tanyao + pinfu.</p>" },
+  { hand: "123789p99p5566z3m8s", ctx: "East 1. A pair of Haku and a pair of Hatsu.", explain: "<p>Pin honitsu with two dragon pairs. 3m and 8s are both spare. Either may go first, since there is only one of each suit.</p>" },
+  { hand: "224678m23777p334s", ctx: "Review of lesson 1. Turn 7.", explain: "<p>Six small blocks. <span data-tile=\"4m\"></span> is the spare support tile: 22m is the pair, 678m and 777p are done, 23p and 334s are two ryanmen.</p>" }
+], { key: "0010" });
+</script>
+</body>
+</html>

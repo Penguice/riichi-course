@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reference · All yaku</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · Taught in: <a href="../lessons/0007-yaku-map.html">Lesson 7</a></div>
+<h1>All yaku: reference</h1>
+<p class="subtitle">Hololive Mahjong rules (same as Mahjong Soul). Han shown as "closed / open"; "—" means not allowed when open.</p>
+
+<h2>Group 1 · The backbone</h2>
+<table>
+<tr><th>Yaku</th><th>Han</th><th>Condition</th></tr>
+<tr><td>Riichi</td><td>1 / —</td><td>Closed tenpai, bet 1000, declare</td></tr>
+<tr><td>Menzen tsumo</td><td>1 / —</td><td>Closed hand draws its winning tile</td></tr>
+<tr><td>Tanyao</td><td>1 / 1</td><td>Only tiles 2–8<br><span data-hand="234m 567m 345p 678s 55s" data-small></span></td></tr>
+<tr><td>Pinfu</td><td>1 / —</td><td>4 runs, a valueless pair, a ryanmen win<br><span data-hand="123m 456p 789p 345s 99s" data-small></span></td></tr>
+<tr><td>Yakuhai</td><td>1 / 1 per triplet</td><td>Triplet of dragons, round wind, seat wind (both = 2)<br><span data-hand="777z" data-small></span></td></tr>
+</table>
+
+<h2>Group 2 · Follow when the hand suggests it</h2>
+<table>
+<tr><th>Yaku</th><th>Han</th><th>Condition</th><th>Example</th></tr>
+<tr><td>Iipeikou</td><td>1 / —</td><td>Two identical runs</td><td><span data-hand="223344m" data-small></span></td></tr>
+<tr><td>Sanshoku</td><td>2 / 1</td><td>One run in all 3 suits</td><td><span data-hand="345m 345p 345s" data-small></span></td></tr>
+<tr><td>Ittsu</td><td>2 / 1</td><td>123-456-789 in one suit</td><td><span data-hand="123456789p" data-small></span></td></tr>
+<tr><td>Chanta</td><td>2 / 1</td><td>Every set and the pair contain a 1, 9 or honor (at least 1 run)</td><td><span data-hand="123m 789p 111z 99m" data-small></span></td></tr>
+<tr><td>Honitsu</td><td>3 / 2</td><td>One suit + honors</td><td><span data-hand="123p 999p 666z" data-small></span></td></tr>
+<tr><td>Toitoi</td><td>2 / 2</td><td>Four triplets</td><td><span data-hand="222m 888p 444s" data-small></span></td></tr>
+<tr><td>Chiitoitsu</td><td>2 / —</td><td>Seven different pairs</td><td><span data-hand="11m 44m 77p" data-small></span>…</td></tr>
+</table>
+
+<h2>Group 3 · Take them if they come</h2>
+<table>
+<tr><th>Yaku</th><th>Han</th><th>Condition</th></tr>
+<tr><td>Ippatsu</td><td>1 / —</td><td>Win within 1 go-around after riichi, no calls</td></tr>
+<tr><td>Double riichi</td><td>2 / —</td><td>Riichi on the very first turn, before any call</td></tr>
+<tr><td>Haitei · Houtei</td><td>1 / 1</td><td>Tsumo on the last tile of the wall · ron on the last discard</td></tr>
+<tr><td>Rinshan kaihou</td><td>1 / 1</td><td>Win on the replacement tile after a kan</td></tr>
+<tr><td>Chankan</td><td>1 / 1</td><td>Ron a tile someone adds to their pon for a kan</td></tr>
+<tr><td>Sanankou</td><td>2 / 2</td><td>Three closed triplets (self-drawn)<br><span data-hand="222m 555p 888s" data-small></span></td></tr>
+<tr><td>Sanshoku doukou</td><td>2 / 2</td><td>The same triplet in 3 suits (e.g. 777m 777p 777s)<br><span data-hand="777m 777p 777s" data-small></span></td></tr>
+<tr><td>Sankantsu</td><td>2 / 2</td><td>Three kans<br><span data-hand="2222m 7777p 5555z" data-small></span></td></tr>
+<tr><td>Shousangen</td><td>2 / 2</td><td>Two dragon triplets + a pair of the third (really ≥ 4 han with yakuhai)<br><span data-hand="555z 666z 77z" data-small></span></td></tr>
+<tr><td>Honroutou</td><td>2 / 2</td><td>Only 1s, 9s and honors (always with toitoi or chiitoitsu)<br><span data-hand="111m 999p 111s 333z 99s" data-small></span></td></tr>
+<tr><td>Junchan</td><td>3 / 2</td><td>Like chanta but without honors<br><span data-hand="123m 789m 123p 999s 11s" data-small></span></td></tr>
+<tr><td>Ryanpeikou</td><td>3 / —</td><td>Two iipeikou (doesn't combine with chiitoitsu)<br><span data-hand="234m 234m 678p 678p 55s" data-small></span></td></tr>
+<tr><td>Chinitsu</td><td>6 / 5</td><td>A single suit, no honors<br><span data-hand="123s 456s 678s 888s 55s" data-small></span></td></tr>
+</table>
+
+<h2>Yakuman (32000 · dealer 48000)</h2>
+<table>
+<tr><th>Yakuman</th><th>Condition</th></tr>
+<tr><td>Kokushi musou</td><td>All 13 kinds of 1/9/honor + 1 pair among them<br><span data-hand="19m 19p 19s 1234567z 7z" data-small></span></td></tr>
+<tr><td>Suuankou</td><td>Four closed triplets (ron only on a single wait)<br><span data-hand="222m 555p 888s 444z 99m" data-small></span></td></tr>
+<tr><td>Daisangen</td><td>Three dragon triplets<br><span data-hand="555z 666z 777z" data-small></span></td></tr>
+<tr><td>Shousuushii · Daisuushii</td><td>Three wind triplets + a pair of the fourth · four wind triplets<br><span data-hand="111z 222z 333z 44z" data-small></span></td></tr>
+<tr><td>Tsuuiisou</td><td>All honors<br><span data-hand="111z 222z 555z 666z 33z" data-small></span></td></tr>
+<tr><td>Ryuuiisou</td><td>Only 2s 3s 4s 6s 8s and Hatsu<br><span data-hand="234s 234s 666s 888s 66z" data-small></span></td></tr>
+<tr><td>Chinroutou</td><td>Only 1s and 9s<br><span data-hand="111m 999m 111p 999s 11s" data-small></span></td></tr>
+<tr><td>Chuuren poutou</td><td>1112345678999 in one suit + 1 more of that suit, closed<br><span data-hand="1112345678999m 5m" data-small></span></td></tr>
+<tr><td>Suukantsu</td><td>Four kans<br><span data-hand="1111m 5555p 9999s 3333z 77z" data-small></span></td></tr>
+<tr><td>Tenhou · Chiihou</td><td>Dealer wins on the deal · non-dealer tsumo on the first turn (before any call)</td></tr>
+</table>
+
+<h2>What is different in Hololive Mahjong (ホロじゃん)?</h2>
+<p>Compared with the in-game 役一覧 (screenshots from 2026-11-26): <strong>every yaku, its han and its open reduction are the same as in Mahjong Soul</strong>, including open tanyao, red fives in 5m, 5p and 5s, 4 double yakuman and nagashi mangan. The differences:</p>
+<ul>
+<li><strong>切り上げ満貫 is on by default:</strong> 4 han 30 fu and 3 han 60 fu = mangan (see the <a href="hand-value.html">hand value reference</a>).</li>
+<li><strong>ローカル役 (local yaku)</strong> exist only in rooms that enable them: オープン立直 (riichi with an open hand, +1 han; a ron on a player without riichi is yakuman), 三色通貫 (123-456-789 across three suits, 2 / 1 han), 三連刻 (three consecutive triplets, 2 han). Ranked rooms don't use them.</li>
+</ul>
+
+<h2>Not yaku</h2>
+<p>Dora, ura-dora and red fives add han but <strong>don't</strong> make a hand eligible to win.</p>
+
+<footer>Source: <a href="https://riichi.wiki/List_of_yaku">riichi.wiki — List of yaku</a>; Daina Chiba, <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, ch.1 and ch.5.</footer>
+</main>
+</body>
+</html>

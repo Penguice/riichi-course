@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 8 · Defense 2</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/defense.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0007-yaku-map.html">Lesson 7</a> · <a href="../reference/defense.html">Reference: Defense</a></div>
+
+<h1>Lesson 8 · Defense 2: kabe, weaving, open hands</h1>
+<p class="subtitle">No genbutsu and no suji left: what do you cut? When can you push halfway? And how do you tell if an open hand is tenpai, or expensive?</p>
+<p class="meta">~35 minutes · Review lessons 4–7 → kabe &amp; one-chance → 6 safe-tile situations → weaving → open hands → 8 open-hand questions</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Why it matters</h2>
+<p>Lesson 4 gave you two tools: genbutsu and suji. In real games you often run out of both. This lesson adds a third tool (<strong>kabe</strong>, based on the tiles <em>you can see</em>), a way to <strong>push with limits</strong> instead of all-in or all-out, and how to read <strong>open hands</strong>.</p>
+<p>Open hands are common in Hololive Mahjong because ranked rooms allow open tanyao and use 3 red fives. Kiriage mangan also turns an open 4 han 30 fu hand into 8000 (Lesson 6). Someone with a dragon pon and a red five may be more expensive than you think.</p>
+
+<h2>Terms</h2>
+<div id="k-terms"></div>
+
+
+<h2>Part 1 · Kabe</h2>
+<h3>The idea</h3>
+<p>A ryanmen is two adjacent tiles, such as <span data-hand="23s" data-small></span> waiting on 1s–4s. If all 4 copies of <span data-tile="3s"></span> are visible, nobody can hold a 3s, so <strong>nobody has a 23s ryanmen</strong>, and nobody has 34s either. As a result:</p>
+<ul>
+<li><span data-tile="1s"></span> only loses to a 23s ryanmen, which no longer exists, so 1s is no-chance.</li>
+<li><span data-tile="2s"></span> only loses to a 34s ryanmen (2–5s), which doesn't exist either, so 2s is no-chance.</li>
+</ul>
+<p>Unlike suji, kabe <strong>doesn't depend on what that player has discarded</strong>. It holds against all three opponents at once.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+
+<div id="kabe1" class="stage-slot"></div>
+<h3>Which kabe makes which tiles safe?</h3>
+<table>
+<tr><th>All 4 visible</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+<tr><th>No-chance</th><td>—</td><td>1</td><td>1, 2</td><td>2, 3</td><td><strong>3, 7</strong></td><td>7, 8</td><td>8, 9</td><td>9</td><td>—</td></tr>
+</table>
+<p class="meta">The pattern: a kabe protects the tiles outside it (towards 1 or 9), never more than two steps away.</p>
+<p class="aside"><strong>The 5 trap:</strong> with all 4 copies of <span data-tile="5m"></span> visible, 3m and 7m are no-chance, but <span data-tile="4m"></span> and <span data-tile="6m"></span> are <em>not</em> safe. 4m still loses to a 23m ryanmen (1–4m), and 6m to a 78m ryanmen.<br> <strong>The 4 trap:</strong> with all four 4s visible, 1 is no safer, because a 23 ryanmen (1–4) is still possible.</p>
+
+
+<div id="kmap" class="stage-slot"></div>
+<h3>Combining kabe with suji</h3>
+<p>4/5/6 lose to two ryanmen, so both sides must be blocked. Either suji or kabe can block a side. Example: all 4 copies of <span data-tile="3m"></span> are visible (no 23m ryanmen, so no 1–4m wait) and the riichi player has discarded <span data-tile="7m"></span> (no 4–7m wait). Then <span data-tile="4m"></span> is no-chance.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+<h3>No-chance is not perfectly safe</h3>
+<p>Kabe only blocks <em>ryanmen</em>. Shanpon and tanki waits on a no-chance tile are still possible. Against <strong>toitoi</strong> or <strong>chiitoitsu</strong> (all shanpon/tanki waits), kabe is almost useless.<a class="cite" href="https://riichi.wiki/Kabe">[riichi.wiki]</a></p>
+<div id="k-nc"></div>
+
+
+<h3>One-chance</h3>
+<p>If you only see 3 copies, one is still out there, maybe in the riichi player's hand. How far to trust it depends on two things:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.3]</a></p>
+
+<div id="k-oc"></div>
+
+<div class="rule-box">
+<strong>Kabe order</strong> (RB1): no-chance &gt; double one-chance &gt; one-chance (early) &gt; one-chance (late) ≈ an ordinary non-suji tile.
+</div>
+
+<h3>The full safety table (RB1 table 8.5)</h3>
+<table>
+<tr><th>Rank</th><th>Tile type</th></tr>
+<tr><td>100%</td><td>Genbutsu</td></tr>
+<tr><td>AAA</td><td>Honor with ≥ 2 already discarded</td></tr>
+<tr><td>AA</td><td>Suji 1/9 · no-chance 1/9</td></tr>
+<tr><td>A+</td><td>Honor with 1 already discarded</td></tr>
+<tr class="isbest"><td>A</td><td>Suji 4/5/6 (both sides) · <strong>no-chance</strong></td></tr>
+<tr><td>BBB</td><td>Suji 2/8 · <strong>double one-chance</strong></td></tr>
+<tr class="isbest"><td>BB+</td><td>Suji 3/7 · <strong>one-chance (early/mid hand)</strong></td></tr>
+<tr><td>BB-</td><td>Honor nobody has discarded</td></tr>
+<tr><td>B</td><td>Non-suji 1/9</td></tr>
+<tr class="isbest"><td>CC</td><td><strong>One-chance (late)</strong></td></tr>
+<tr><td>C · DDD · DD</td><td>Non-suji 2/8 · 3/7 · 4/5/6</td></tr>
+</table>
+<p class="meta">Highlighted rows are new since Lesson 4.</p>
+
+<h2>Practice A · Kabe on the table</h2>
+<p>You have decided to fold. This time count <strong>every visible tile</strong>: the riichi player's discards, other players' discards, the dora indicator, called sets, and your own hand. Graded with the table above.</p>
+<div id="kabe" class="drill"></div>
+
+<h2>Part 2 · Weaving: pushing with limits</h2>
+<p>The 2-out-of-3 rule from Lesson 4 answers <em>do I want to push?</em>. The table below answers <em>how far?</em>. You keep building, but only discard within the limit. If the tile you need to cut is more dangerous than that, switch to a safe tile, even if it breaks the hand. That is mawashi-uchi.</p>
+<div class="rule-box">
+<h3>Limits against riichi <span class="meta">(RB1 §8.3)</span></h3>
+<table>
+<tr><th>Your hand</th><th>You may cut down to rank</th></tr>
+<tr><td>Tenpai</td><td>Anything, following the 2-out-of-3 rule. Rank D tiles only with a really good wait and a really high score.</td></tr>
+<tr><td>1-shanten</td><td>C or safer. Rank D only with a guaranteed mangan.</td></tr>
+<tr><td>2-shanten or worse</td><td>B or safer</td></tr>
+<tr><td>Can't meet these</td><td>Full betaori</td></tr>
+</table>
+</div>
+<p>Example: you are 1-shanten and the spare tile is a non-suji <span data-tile="8p"></span> (rank C): you may cut it and keep the hand. Next turn the spare is a non-suji <span data-tile="5s"></span> (rank DD) and the hand is only worth about 2000. That is over the limit, so hold the 5s and cut a safe tile.</p>
+
+<h3>The later it is, the more you defend</h3>
+<p>Early on, the riichi player's discards are short, so almost every suji is still "alive". RB1's example: after an early riichi, 16 of 18 suji are alive. If they have a ryanmen wait, the chance that your ordinary tile hits exactly that wait is only about 1/16. Late in the hand, with only 2 suji alive, it rises to 50%. Also, a 1-shanten hand on turn 15 will rarely reach tenpai. So fold earlier late in the hand.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.3.2]</a></p>
+<div id="k-live"></div>
+
+
+<h3>Stuck: no safe tiles left</h3>
+
+<div id="k-stuck"></div>
+<p class="meta">Source for the three tips:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.3.1]</a></p>
+
+<h3>Reaching tenpai after someone's riichi</h3>
+<p>If you weave and reach tenpai, apply the 2-out-of-3 rule again. If you can push with a closed hand, you usually riichi (<strong>oikake</strong>, a chasing riichi), following the riichi rule from Lesson 3. Riichi adds 1 han and ura-dora, and you weren't going to change the hand anyway.</p>
+
+<h2>Practice B · How far can you push?</h2>
+<div id="mawashi" class="quiz"></div>
+
+<h2>Part 3 · Defending against open hands</h2>
+<p>An open hand doesn't announce tenpai the way riichi does. In return, its called sets show part of the hand, so you can often estimate its value.</p>
+
+<div class="rule-box">
+<h3>Treat an open hand as tenpai when <span class="meta">(RB1 §8.4.1)</span></h3>
+<ol>
+<li>It has called <strong>3 or more sets</strong>.</li>
+<li>It is going for honitsu/chinitsu and starts <strong>discarding that very suit</strong>.</li>
+<li>It keeps <strong>discarding the tile it just drew</strong> (the hand isn't changing).</li>
+</ol>
+</div>
+
+<h3>Expensive or cheap?</h3>
+
+<div id="k-price"></div>
+
+
+<h3>Which tiles are dangerous against open hands?</h3>
+
+<div id="k-dang"></div>
+
+
+<h3>The discard right after a chii</h3>
+<p>Assume the opponent had a good 1-shanten hand before calling. The tile they cut <em>right after</em> their last call says a lot about the wait:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.4.4]</a></p>
+<table>
+<tr><th>They call</th><th>Then discard</th><th>Read</th></tr>
+<tr><td>Chii</td><td><strong>The same suit</strong> as the chii</td><td>Around that discard is <strong>fairly safe</strong></td></tr>
+<tr><td>Chii</td><td><strong>A different suit</strong></td><td>Around that discard is <strong>very dangerous</strong> (nearby suji and kanchan)</td></tr>
+<tr><td>Pon</td><td>Anything</td><td>Nothing to read</td></tr>
+</table>
+<p class="meta">Why? When someone chiis and cuts a different suit, that tile has usually just been split off a block. The rest of the block, right next to the discard, is their wait.</p>
+
+
+<div id="chii" class="stage-slot"></div>
+<h2>Practice C · Reading open hands</h2>
+<div id="open" class="quiz"></div>
+
+<h2>Tips for Hololive Mahjong's 5-second clock</h2>
+<p>You have only 5 seconds per turn plus a 20-second reserve, so against riichi check in exactly this order:</p>
+<ol>
+<li>Genbutsu?</li>
+<li>An honor with ≥ 2 out?</li>
+<li>Suji 1/9, or no-chance (are all 4 of some number visible)?</li>
+<li>An honor with 1 out, suji 4/5/6, suji 2/8?</li>
+<li>Nothing left: cut from a pair/triplet, 1s and 9s first.</li>
+</ol>
+<p>Counting kabe takes the longest, so do it before your turn: whenever someone calls pon or kan, note how many copies of that number are visible.</p>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chapter 8</em>: §8.2.3 kabe (pages 198–201), §8.2.4 table 8.5, §8.3 defense against riichi (pages 204–207), §8.4 defense against open hands (pages 208–214). <br><span class="meta">Further reading: <a href="https://riichi.wiki/Kabe">riichi.wiki — Kabe</a> (kabe table and double one-chance), <a href="https://riichi.wiki/Defense">riichi.wiki — Defense</a> (deal-in rates by tile type; mawashi-uchi).</span>
+</div>
+
+<div class="callout ask">
+<strong>From this lesson on: bring real games.</strong> Next time you face a riichi in Hololive Mahjong, take a screenshot showing all discards and your hand, and send it. We will count kabe and choose the tile together. Two more things help me set the pace: your scores so far, and a picture of the game's rank list (段位).
+</div>
+
+<footer>
+Previous: <a href="0007-yaku-map.html">Lesson 7 · Yaku map</a> · Next: <a href="0009-reading-discards.html">Lesson 9 · Reading discards</a> · <a href="../reference/defense.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-dang"), [{ t: "Against honitsu", p: "Avoid that suit and live honors. Other suits are much safer.", l: { meld: "They called", hand: "Your hand" }, f: [ { meld: "777z 123s", hand: "5m 8p 4s 6s 5z", hot: "46s5z", good: "5m8p", say: "Gold outline: fine to cut. Red outline: don't" } ] },
+  { t: "Against toitoi", p: "Suji and kabe are <strong>useless</strong>. Live tiles (none visible yet) are the most dangerous, especially yakuhai. Tiles with 2–3 copies visible are safer.", l: { meld: "They called", hand: "Your hand", river: "Visible on the table" }, f: [ { meld: "222m 999s", hand: "5p 7z 6m", river: "5p5p", good: "5p", hot: "7z6m", say: "Two 5p are out. No Chun or 6m seen yet" } ] },
+  { t: "A rushed hand hiding dora", p: "Someone who chiis a ryanmen early usually has a reason, such as holding a dora pair.", l: { meld: "Chii on turn 3", in: "Dora indicator", hand: "What they might be holding" }, f: [ { meld: "456p", in: "8m", hand: "99m", hot: "9m", say: "Dora 9m: watch out" } ] }]);
+
+MJ.cards(document.getElementById("k-price"), [{ t: "Pon on dora, or a red five", tag: "expensive", p: "A dora pon is already 3 han, so with a yaku it is at least 4.", f: [ { hand: "", meld: "666z 888p", good: "8p", in: "7p", say: "Dora 8p: Hatsu + 3 dora = mangan", l: { in: "Dora indicator" } } ] },
+  { t: "Honitsu, chinitsu", tag: "expensive", p: "Open honitsu + yakuhai is already 3 han; one dora makes mangan thanks to kiriage.", f: [ { meld: "777z 123s", river: "5m8p3m6p2m", say: "Not a single sou in the discards", l: { river: "Their discards" } } ] },
+  { t: "The dealer pons East", tag: "expensive", p: "In the East round, East is 2 han for the dealer. With a red five that is 3 han = 5800.", f: [ { meld: "111z 406p", good: "1z0p", say: "At least 5800" } ] },
+  { t: "Tanyao with every dora accounted for", tag: "cheap", p: "1000–2000. No need to fold, just avoid the most dangerous tiles.", f: [ { meld: "234m 456p", hand: "0p0s8s8s", good: "0p0s8s", say: "Two red fives and a pair of dora 8s are in your hand: what do they have left?", l: { hand: "Your hand", meld: "They called" } } ] }]);
+
+MJ.cards(document.getElementById("k-stuck"), [{ t: "Cut from a pair or triplet", p: "If the first one passes, the second becomes genbutsu: one or two more safe turns.", f: [ { hand: "88m 456p 57s 34s 6m", hot: "8m", say: "Nothing is certain. Try one 8m" }, { hand: "8m 456p 57s 34s 6m", river: "8m", good: "8m", say: "Nobody rons: a safe tile is ready for next turn" } ] },
+  { t: "Prefer 1s and 9s", p: "A 1 or 9 never loses to tanyao. Avoid dora and the tiles next to it.", l: { in: "Dora indicator" }, f: [ { hand: "9m 456p 57s 34s 6m", in: "4s", good: "9m", hot: "5s4s", say: "Dora 5s: 9m first, 4s and 5s last" } ] },
+  { t: "Sotogawa", tag: "the outside", p: "If they cut 3s very early, 1s and 2s are less dangerous: with 12s or 23s they wouldn't have cut 3s. A hint, not a guarantee.", l: { river: "Riichi player's discards" }, f: [ { river: "1z3s9m6p8m", hand: "1s 2s 7p", good: "12s", hot: "", say: "3s on turn 2: 1s, 2s are fairly safe" } ] }]);
+
+MJ.cards(document.getElementById("k-live"), [{ t: "Counting live suji", p: "There are 18 suji in total (6 per suit). Each riichi-player discard kills one or two. The longer the discards, the more their wait is squeezed into the few left.", l: { river: "Riichi player's discards" }, f: [ { river: "1z9m4p", say: "Turn 3: 15 / 18 suji alive" }, { river: "1z9m4p5s6p3s2m7m5p4s4m9s1m2p", say: "Turn 14: only 2 / 18 left" } ] }]);
+
+MJ.cards(document.getElementById("k-oc"), [{ t: "Which turn?", p: "Early and mid hand it is fairly reliable. Late, when everyone has folded and the fourth copy still hasn't appeared, it is probably in the riichi player's hand.", l: { hand: "Visible", in: "The tile you want to cut" }, f: [ { hand: "666p", in: "7p", good: "7p", say: "Turn 6: cutting 7p is fine (BB+)" }, { hand: "666p", in: "7p", hot: "7p", say: "Turn 15, the last 6p still unseen: drops to CC" } ] },
+  { t: "Who knows?", p: "Three copies <em>in your own hand</em> are known only to you, so trust them more. If all three are in the discards, the riichi player sees them too, and is more likely to riichi because the wait looks safe.", f: [ { hand: "666p 78p 99s", good: "6p", say: "Your own secret: trust it" }, { hand: "78p 99s", river: "666p", hot: "6p", say: "Everyone can see it: trust it less", l: { river: "In the discards" } } ] },
+  { t: "Double one-chance", p: "Two neighboring numbers each have 3 copies visible. The opponent needs the last copy of <em>both</em>, so it is safer than plain one-chance.", l: { hand: "Visible", in: "The tile you want to cut" }, f: [ { hand: "222p 333p", in: "1p", good: "1p", say: "To win on 1p they need the last 2p and the last 3p" } ] }]);
+
+MJ.cards(document.getElementById("k-nc"), [{ t: "All four 3s are visible, yet 2s still hits", p: "Shanpon and tanki don't need a 3s.", l: { hand: "Opponent's hand", in: "You cut", river: "Visible" }, f: [ { hand: "234m 567m 345p 22s 99s", river: "3333s", say: "Shanpon wait on 2s and 9s" }, { hand: "234m 567m 345p 22s 99s", river: "3333s", in: "2s", hot: "2s", say: "Ron, even though 2s is no-chance" } ] }]);
+
+MJ.cards(document.getElementById("k-terms"), [{ t: "Visible tiles", p: "Every tile whose location you know: all discards, your hand, the dora indicator, and called sets.", f: [ { river: "3s", meld: "234s", hand: "3s 678p", in: "3s", good: "3s", say: "One in the discards, one in a called set, one in your hand, one as the indicator: all four 3s", l: { river: "Discards", hand: "Your hand", in: "Dora indicator", meld: "Opponent's chii" } } ] },
+  { t: "Kabe", tag: "壁, the wall", p: "All 4 copies of a number are among the visible tiles.", f: [ { hand: "3333s", good: "3s", say: "Nobody has a 3s left to use" } ] },
+  { t: "No-chance, one-chance", p: "No-chance: all 4 copies seen, so no ryanmen can win on the neighboring tiles. One-chance: only 3 seen, an opponent may still hold the fourth.", f: [ { in: "12s", hand: "3333s", good: "12s", say: "1s and 2s are no-chance", l: { in: "Safer", hand: "Visible" } }, { in: "12s", hand: "333s", dim: "", say: "1s and 2s are only one-chance", l: { in: "A little safer", hand: "Visible" } } ] },
+  { t: "Mawashi-uchi", tag: "回し打ち, weaving", p: "Still trying for tenpai, but only cutting tiles that are safe enough.", f: [ { hand: "234m 678m 45p 99p 57s 3s 5m", hot: "5m", say: "5m is spare, but very dangerous" }, { hand: "234m 678m 45p 99p 57s 5m", river: "3s", good: "3s", say: "Cut 3s (suji) instead. Slower, but still alive" } ] }]);
+
+MJ.scene(document.getElementById("kabe1"), {
+  title: "How the wall goes up", labels: { pool: "Blocks an opponent could have", river: "On the table" },
+  steps: [
+    { t: "Two scary blocks", p: "1s only fears a 23s ryanmen. 2s only fears a 34s ryanmen. Both need a 3s.", pool: "23s 34s" },
+    { t: "All four 3s are visible", p: "Two on the table, two in your hand. Opponents have no 3s to use, so both blocks fall apart.", pool: "2s 4s", hand: "33s", river: "33s", good: "3s" },
+    { t: "1s and 2s become no-chance", p: "It doesn't matter who discarded what. This wall holds against all three opponents.", pool: "1s 2s", hand: "33s", river: "33s", good: "12s" },
+    { t: "Try the 5 wall", p: "All four 5m are visible. Which tile in your hand is no-chance?", hand: "4m 55m 6m 7m", river: "55m", ask: { tile: "7m", no: "4m still loses to 23m, 6m still loses to 78m. 5m loses to 34m and 67m." } },
+    { t: "Correct: 7m", p: "7m only fears a 56m ryanmen, and there are no 5m left. The 5 wall saves 3 and 7, not 4 and 6.", hand: "4m 55m 6m 7m", river: "55m", good: "7m" }
+  ]
+});
+MJ.safetyMap(document.getElementById("kmap"), {
+  kabe: true, intro: "Gold dots show how many copies are visible. Click a tile to reveal one more.",
+  presets: [["3s wall", "", "3333s", "All four 3s are visible: 1s and 2s turn green."], ["5m wall", "", "5555m", "The 5m wall saves 3m and 7m. 4m and 6m stay red."],
+    ["3m wall + 7m suji", "7m", "3333m", "4m is blocked on both sides: the 3m wall below, genbutsu 7m above."], ["One-chance 6p", "", "666p", "Only 3 visible. Click Late hand to see 7p and 8p lose value."], ["Double one-chance", "", "222333p", "2p and 3p each have 3 visible: 1p is safer than plain one-chance."]]
+});
+MJ.scene(document.getElementById("chii"), {
+  title: "Peeking at an opponent's hand when they chii", intro: "In a real game you only see the called set and the discard. Here the whole hand is face up, so you can see why this reading works.", labels: { pool: "Tiles they need", river: "Tile they just cut" },
+  steps: [
+    { t: "A good 1-shanten", p: "They called Chun, hold 35p missing 4p, and a 677s cluster.", hand: "55m 35p 677s 234s", meld: "777z", g: { "Shanten": 1 } },
+    { t: "Someone cuts 4p", p: "Exactly what they need.", hand: "55m 35p 677s 234s", meld: "777z", pool: "4p", good: "4p", g: { "Shanten": 1 } },
+    { t: "Chii, then cut 7s", p: "7s is a different suit from the chii. It has just left the 677s cluster.", hand: "55m 67s 234s", meld: "777z 345p", river: "7s", hot: "7s", g: { "Shanten": "Tenpai" } },
+    { t: "The wait is right next to 7s", p: "The remaining 67s waits on 5s and 8s. When a chii is followed by a different suit, avoid the area around that tile.", hand: "55m 67s 234s", meld: "777z 345p", river: "7s", pool: "5s 8s", good: "58s", g: { "Shanten": "Tenpai" } },
+    { t: "The opposite case", p: "This time the support tile is in the pin cluster: 355p.", hand: "55m 355p 67s 234s", meld: "777z", pool: "4p", g: { "Shanten": 1 } },
+    { t: "Chii, then cut 5p", p: "Same suit as the chii: the pin block is finished, so around 5p is fairly safe. The real wait is elsewhere.", hand: "55m 67s 234s", meld: "777z 345p", river: "5p", good: "5p", g: { "Shanten": "Tenpai" } }
+  ]
+});
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Hololive Mahjong, non-dealer ron with 4 han 30 fu. How many points?",
+    opts: ["8000 (kiriage mangan)", "7700"], answer: 0,
+    why: "Holojan uses kiriage: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6)." },
+  { q: 'Open hand (chii on 234m), 2 dora, a 99p pair. Can you ron?<span data-hand="234m 567p 678s 345s 99p" data-small></span>',
+    opts: ["No: there is no yaku", "Yes: 2 dora makes 2 han"], answer: 0,
+    why: "9p rules out tanyao; an open hand has no riichi or pinfu. Dora is not a yaku (lesson 7)." },
+  { q: 'The riichi player has discarded <span data-tile="1p"></span>. Is <span data-tile="4p"></span> suji?',
+    opts: ["Only half: 4–7p is still open", "Yes, as safe as suji 1/9"], answer: 0,
+    why: "4/5/6 need both ends (1p and 7p) as genbutsu. Without 7p it is still rank DD (lesson 4)." }
+]);
+
+MJ.safetyDrill(document.getElementById("kabe"), [
+  { river: "1z9p2m8s7p4p", others: "3s3s5z", dora: "4z", hand: "33s2s567m35p679s7z8m9m", kabe: true,
+    ctx: "Turn 6. You hold a pair of 3s; others have discarded two 3s.",
+    explain: '<p>All 4 copies of <span data-tile="3s"></span>: 2 in your hand, 2 in the discards. Nobody has a 34s ryanmen, so <span data-tile="2s"></span> is no-chance (rank A), safer than a Chun nobody has discarded (BB-). Note that 3s itself is <em>not</em> safe: a 45s ryanmen still wins on it (3–6s).</p>' },
+  { river: "9s1z8p2s9m6s", others: "5m5m", dora: "1z", hand: "55m4m7m234p567p34s6z7z", kabe: true,
+    ctx: "Turn 6. You hold a pair of 5m; others have discarded two 5m.",
+    explain: '<p>All 4 copies of <span data-tile="5m"></span>: 2 in your hand, 2 in the discards. A 5 kabe only protects <strong>3 and 7</strong>, so <span data-tile="7m"></span> is no-chance. <span data-tile="4m"></span> is the trap: a 23m ryanmen (1–4m) is still possible.</p>' },
+  { river: "2z9m1s8m3p7z", others: "6p6p", dora: "6p", hand: "78p345m2367s99s5z4z2m", kabe: true,
+    ctx: "Turn 6. The dora indicator is 6p.",
+    explain: '<p>3 copies of <span data-tile="6p"></span> are visible (2 discards, 1 indicator): one-chance. The riichi player may still hold the fourth, but early on <span data-tile="7p"></span>/<span data-tile="8p"></span> (BB+) are still safer than an honor nobody has discarded (BB-).</p>' },
+  { river: "2z9m1s8m3p7z5s1p9s4m2s6m", others: "6p6p", dora: "6p", hand: "78p45z2p4p55p5m3s67s4s9p", kabe: true, late: true,
+    ctx: "Turn 15, late in the hand. The other three have all folded, and the fourth 6p still hasn't appeared.",
+    explain: '<p>Still 6p one-chance as before, but now it is late. Everyone has folded and the last 6p hasn\'t shown up, so it is probably in the riichi player\'s hand. One-chance drops to CC. An honor nobody has discarded (BB-) and even the non-suji 9p (B) are now safer than 7p/8p.</p>' },
+  { river: "1z9p7m2s8p3z", others: "3m3m", dora: "1s", hand: "33m4m8s567p345s6p2z1p7s", kabe: true,
+    ctx: "Turn 6.",
+    explain: '<p><span data-tile="4m"></span> loses to two ryanmen: 23m (1–4m) and 56m (4–7m). All four 3m block the lower side, and 7m is genbutsu and blocks the upper side. With both sides blocked, 4m is no-chance (rank A). Neither suji nor kabe alone would be enough.</p>' },
+  { river: "2z1m8p9m3p5z", others: "8s6z", called: "888s", dora: "3z", hand: "9s6z345m24567p57s1p3z", kabe: true,
+    ctx: "Turn 7. The player opposite has called pon on 8s.",
+    explain: '<p>Called sets are visible tiles too: the 888s pon plus one discarded 8s makes 4. Nobody has a 78s ryanmen, so <span data-tile="9s"></span> is a no-chance 1/9 (AA), safer even than Hatsu with 1 out (A+).</p>' }
+], { key: "0008" });
+
+MJ.mcq(document.getElementById("mawashi"), [
+  { q: 'Riichi on turn 8. You are 1-shanten, about 2000 points, and the spare tile is a non-suji <span data-tile="5s"></span>. What do you do?',
+    opts: ["Hold 5s, cut a safe tile", "Cut 5s to keep the hand"], answer: 0,
+    why: "A non-suji 5s is rank DD. At 1-shanten you may only go down to rank C; rank D needs a guaranteed mangan." },
+  { q: 'Riichi on turn 7. You are 1-shanten with a guaranteed mangan, and the spare tile is a non-suji <span data-tile="4m"></span>.',
+    opts: ["Cut 4m", "Fold"], answer: 0,
+    why: "The exception in RB1 §8.3: a 1-shanten hand with a guaranteed mangan may cut even rank D tiles." },
+  { q: 'You are 1-shanten with good shapes, and the spare is a non-suji <span data-tile="8p"></span> (rank C).',
+    opts: ["Cut 8p and keep building", "Break up, cut a safe tile"], answer: 0,
+    why: "1-shanten may go down to rank C. This is weaving: still attacking, with a limit." },
+  { q: 'You are 2-shanten and the spare is a non-suji <span data-tile="2s"></span> (rank C).',
+    opts: ["Don't, choose a safer tile", "Cut it, it's still early"], answer: 0,
+    why: "2-shanten may only go down to rank B (non-suji 1/9). A non-suji 2s is rank C, over the limit." },
+  { q: "The same non-suji 4m, the same 1-shanten hand. When is it more dangerous?",
+    opts: ["Riichi on turn 14", "Riichi on turn 3"], answer: 0,
+    why: "Late in the hand the riichi player's discards are long, few suji are alive, and their wait is squeezed into the tiles that remain. You also have little time to reach tenpai." },
+  { q: 'No genbutsu, suji or kabe left. You hold a pair of <span data-hand="99m" data-small></span> and otherwise only non-suji 3–7.',
+    opts: ["Cut one of the 9m", "Cut any one of the 5s"], answer: 0,
+    why: "9m is a terminal (rank B, never loses to tanyao). If the first passes, the second 9m is genbutsu for next turn." }
+]);
+
+MJ.mcq(document.getElementById("open"), [
+  { q: 'The player on your left has called 3 sets, mid-hand.<span data-hand="234m 777p 567s" data-small></span>',
+    opts: ["Treat them as tenpai", "Not certain, play freely"], answer: 0,
+    why: "Sign 1: three or more called sets. They have only 4 tiles in hand, so they are very often tenpai." },
+  { q: 'An opponent has pon <span data-tile="6z"></span> and chii 123s, with only man and pin in the discards. This turn they cut <span data-tile="8s"></span>.',
+    opts: ["A sign of sou honitsu tenpai", "They gave up on honitsu"], answer: 0,
+    why: "Sign 2: a honitsu hand that starts discarding its own suit is full and is choosing its wait." },
+  { q: 'East 1: the dealer has called pon on East and has a red five in a called set.<span data-hand="111z 406p" data-small></span> If you deal in, what is the minimum?',
+    opts: ["5800", "2000"], answer: 0,
+    why: "East is both the round wind and the dealer's seat wind (double, 2 han), and the red five makes 3 han. Dealer 3 han 30 fu = 5800." },
+  { q: 'An opponent has chii 234m and 456p, and the dora and all 3 red fives are visible on the table. You have a decent 1-shanten.',
+    opts: ["Keep attacking, avoid only the worst tiles", "Fold immediately"], answer: 0,
+    why: "Tanyao with no dora is almost certainly just 1000. If you fold every time someone calls, you will never win (RB1 §8.4.2)." },
+  { q: 'An opponent has called pon three times.<span data-hand="222m 999p 444s" data-small></span> Which tile is safer?',
+    opts: ['<span data-tile="6z"></span> (2 already out)', '<span data-tile="3m"></span> (suji, they discarded 6m)'], answer: 0,
+    why: "Toitoi only waits on shanpon or tanki, so suji is useless. With 2 Hatsu out, a Hatsu shanpon is impossible; only tanki remains." },
+  { q: 'An opponent chiis <span data-tile="4p"></span> to make 345p, then cuts <span data-tile="7s"></span>.',
+    opts: ["Around 7s is very dangerous (5s, 6s, 8s, 9s)", "Around 7s is safe"], answer: 0,
+    why: "Chii then a different suit: 7s was just split off a block, and the rest of the block next to 7s is the wait (RB1 §8.4.4, case 2)." },
+  { q: 'An opponent chiis <span data-tile="4p"></span> to make 345p, then cuts <span data-tile="6p"></span>.',
+    opts: ["Around 6p is fairly safe", "Around 6p is very dangerous"], answer: 0,
+    why: "Chii then the same suit: their wait is usually not in that area (RB1 §8.4.4, case 1)." },
+  { q: 'Hololive Mahjong. A non-dealer has called pon on Hatsu, is going for sou honitsu, and has 1 dora. What is a win worth?',
+    opts: ["8000", "3900"], answer: 0,
+    why: "Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700, but Holojan uses kiriage, so 8000." }
+]);
+</script>
+</body>
+</html>

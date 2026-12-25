@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 11 · Bad hands</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/calls.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0010-hand-direction.html">Lesson 10</a> · <a href="../reference/hand-plan.html">Reference: Hand direction and bad hands</a></div>
+
+<h1>Lesson 11 · Bad hands</h1>
+<p class="subtitle">You won't win with this hand. But you still decide how much it costs you.</p>
+<p class="meta">~30 minutes · Review lessons 8–10 → is there time? → three plans → 6 hands to plan → 4 call situations → drag a bad hand</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>How bad is bad?</h2>
+<p>I had the machine deal 61,716 random hands and measure their starting shanten:</p>
+<div class="bars">
+<div><span>≤ 2</span><i style="width:17%"></i><b>10%</b></div>
+<div><span>3</span><i style="width:61%"></i><b>36%</b></div>
+<div><span>4</span><i style="width:68%"></i><b>40%</b></div>
+<div><span>≥ 5</span><i style="width:24%"></i><b>14%</b></div>
+</div>
+<p>So 3–4 shanten is normal; don't be discouraged. Only 1 hand in 7 is truly bad. But <strong>time</strong> matters as much as steps: a 3-shanten hand on turn 3 is normal, on turn 10 it is bad.</p>
+<div id="clock" class="stage-slot"></div>
+<p class="aside">These numbers come from the course's own simulation: self-draws only, always the widest discard, no calls or riichi from anyone. In real games others win first, so the true numbers are lower. The 50% and 20% lines are this course's suggestion, not a rule from a book.</p>
+
+<h2>Three plans</h2>
+<p>Bad hands without a plan usually end the same way: turn 12, 2-shanten, all middle tiles, and someone riichis. Choose one of three from the first turn:</p>
+
+<div id="k-plan"></div>
+
+<div class="rule-box"><strong>Forbidden:</strong> opening a hand that is <em>both cheap and slow</em>. RB1 lists it among the two "biggest sins" (Lesson 5). A bad hand kept closed still has 13 tiles for defense. Once opened, it doesn't.</div>
+
+<h2>Playing backwards: the Defend plan</h2>
+<p>Normal hands throw honors first and middle tiles later. A hand that plans to defend does <strong>the opposite</strong>. A 5m on turn 4 hits almost nobody; on turn 11 it may cost 8000. Throwing a dangerous tile early while it is still safe is called <em>sakigiri</em>.<a class="cite" href="https://riichi.wiki/Defense">[riichi.wiki]</a></p>
+<div id="rev" class="stage-slot"></div>
+<p>There is a fun side effect: discards full of middle tiles look just like honitsu or chanta (Lesson 9). Opponents who read discards will be wary of you.</p>
+
+<h2>End of the hand: 3000 points from noten players</h2>
+<p>On a draw (wall empty, no winner), players who aren't tenpai pay a total of 3000 to those who are. Alone in tenpai you get 3000; alone in noten you lose 3000: a swing of up to 4000 against one opponent.</p>
+<ul>
+<li>Hololive Mahjong accepts <strong>keishiki tenpai</strong>: tenpai without a yaku still counts. So in the last 3–4 turns you can chii/pon <em>without a yaku</em>, as long as it makes tenpai.</li>
+<li>Only do it when the tile you must cut is <strong>safe</strong>. Risking 8000 for 1500 is a losing trade.</li>
+<li>A dealer in tenpai keeps the deal (tenpai renchan), so it is worth even more.</li>
+</ul>
+<div id="k-kei"></div>
+
+
+<h2>Practice A · Choose a plan</h2>
+<p>East 2, you are a non-dealer, even scores, turn 1. Each hand shows the computed shanten.</p>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · Call or hold back?</h2>
+<div id="calls" class="drill"></div>
+
+<h2>Try dragging a bad hand</h2>
+<p>This hand is 6-shanten. Turn off X-ray and play all 18 turns. Most of the time you won't reach tenpai, and that is the feeling to learn.</p>
+<div id="lab" class="stage-slot"></div>
+
+<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §9.1–9.2 (to call or not) and §8.3 (defending from far away). <br><span class="meta">The three plans are this course's way of grouping those principles so they are easy to remember. Sakigiri: <a href="https://riichi.wiki/Defense">riichi.wiki — Defense</a>.</span></div>
+
+<div class="callout ask"><strong>Bring a real game.</strong> Screenshot your three worst starting hands this week, and note which plan you chose and what happened.</div>
+
+<footer>
+Previous: <a href="0010-hand-direction.html">Lesson 10 · Choosing a direction</a> · Next: <a href="0012-placement.html">Lesson 12 · Placement strategy</a> · <a href="../reference/hand-plan.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-kei"), [{ t: "Keishiki tenpai", p: "Turn 17. No yaku, but tenpai still gets paid.", f: [ { hand: "24m 123m 55p 67p 789s 1z", in: "3m", good: "3m", say: "The player on your left cuts 3m" }, { hand: "123m 55p 67p 789s", meld: "234m", river: "1z", good: "1z", say: "Chii, cut the dead East: tenpai, and safe" } ] }]);
+
+MJ.cards(document.getElementById("k-plan"), [{ t: "Run", tag: "cheap but fast", p: "When you have a yakuhai pair, or are close to tanyao with good waits. Especially when you are leading, or want to end the dealer's turn. Pon the first yakuhai at once and accept 1000–2000.", f: [ { hand: "2468m 15p 379s 66z 13z", in: "6z", good: "6z", say: "A messy hand, but with a pair of Hatsu" }, { hand: "2468m 15p 379s 3z", meld: "666z", river: "1z", say: "Pon: a yaku, and one step forward" } ] },
+  { t: "Value", tag: "slow but worth it", p: "8 tiles of one suit plus honors, 4–5 pairs, or lots of dora. Go for honitsu, toitoi or chiitoitsu, as long as it pays 8000 at the end.", f: [ { hand: "1246899p 1155z 3m 7s", good: "1246899p1155z", hot: "3m7s", say: "11 pin and honor tiles" }, { hand: "123p 99p 6p8p", meld: "111z 555z", say: "Honitsu + East + Haku" } ] },
+  { t: "Defend", tag: "don't deal in", p: "None of the above. Throw dangerous middle tiles <em>first</em>, and hold honors and 1s and 9s.", f: [ { hand: "147m 258p 39s 12346z", hot: "4m5p", good: "12346z", say: "Cut 5p, 4m first. Five honors are your armor" } ] }]);
+
+MJ.badClock(document.getElementById("clock"));
+MJ.scene(document.getElementById("rev"), {
+  title: "One bad hand, two discard orders", labels: { river: "Your discards" },
+  steps: [
+    { t: "A 5-shanten hand", p: "No dragon pair, no suit, no dora. A hand for the Defend plan.", hand: "159m 258p 369s 1344z", g: { "Shanten": 5 } },
+    { t: "Playing on habit", p: "Honors first. Three turns later (draws are left out here), almost everything left in hand is dangerous.", hand: "159m 258p 369s 4z", river: "134z", hot: "5m5p6s" },
+    { t: "Someone riichis", p: "Every tile is scary. This is when most deal-ins happen.", hand: "159m 258p 369s 4z", river: "134z", hot: "5m258p36s" },
+    { t: "Playing backwards", p: "Throw 5m, 5p, 6s in the first three turns, before anyone is tenpai.", hand: "19m 28p 39s 1344z", river: "5m5p6s", good: "5m5p6s" },
+    { t: "Someone riichis", p: "You still have a pair of North, two single honors, and 1s and 9s. Safe for many turns.", hand: "19m 28p 39s 1344z", river: "5m5p6s", good: "1344z19m9s" }
+  ]
+});
+MJ.lab(document.getElementById("lab"), { hand: "1479m258p368s1246z", title: "Drag a 6-shanten hand", intro: "Press New hand to try another.", blind: true });
+MJ.mcq(document.getElementById("review"), [
+  { q: "Five scattered pairs and no ryanmen. Which direction?", opts: ["Chiitoitsu", "Standard hand"], answer: 0, why: "With few ryanmen, follow the pairs (lesson 10)." },
+  { q: "Someone's discards are all 4, 5, 6 of three suits from the start. What do you think?", opts: ["Chanta, orphans, or defending", "A fast tanyao hand"], answer: 0, why: "Throwing the easiest tiles to use has a reason (lesson 9)." },
+  { q: "2-shanten, facing riichi. How far down may you cut?", opts: ["B", "C"], answer: 0, why: "2-shanten or worse only goes down to rank B: non-suji 1/9 (lesson 8)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: '4-shanten.<span data-hand="2468m 15p 379s 66z 13z" data-small></span>', opts: ["Run: pon Hatsu", "Defend", "Value"], answer: 0, why: "The Hatsu pair is the only ticket, but a good one: one pon gives a yaku and a step forward. If nobody discards Hatsu, switch to defending." },
+  { q: '6-shanten.<span data-hand="147m 258p 39s 12346z" data-small></span>', opts: ["Defend", "Run", "Value"], answer: 0, why: "No pairs, no dominant suit. Throw 5p and 4m early and keep the honors." },
+  { q: '3-shanten, but slow.<span data-hand="1246899p 1155z 3m 7s" data-small></span>', opts: ["Value: pin honitsu", "Defend", "Run: tanyao"], answer: 0, why: "Seven pin tiles, a pair of Haku, a pair of East (round wind). It easily pays mangan at the end. Worth being slow." },
+  { q: '2-shanten, dora <span data-tile="6p"></span>.<span data-hand="3457m 2466p 358s 4z 9m" data-small></span>', opts: ["Standard hand, play normally", "Defend", "Value: honitsu"], answer: 0, why: "A trap: this isn't a bad hand. 2-shanten, two dora, close to tanyao. Build it as in lesson 1." },
+  { q: '4-shanten as a standard hand.<span data-hand="1199m 33p 77s 2z 5p 8m 4s 6z" data-small></span>', opts: ["Value: follow the pairs", "Run", "Defend"], answer: 0, why: "Four pairs: as chiitoitsu it is only 2-shanten. The two lone honors are safe and also good tanki waits." },
+  { q: "A 4-shanten hand on turn 11, and the dealer riichis.", opts: ["Fold completely", "Keep trying, 7 turns left"], answer: 0, why: "Check the tool above: 4-shanten with 7 draws left reaches tenpai only about 7% of the time. And the dealer collects 1.5 times." }
+]);
+MJ.callDrill(document.getElementById("calls"), [
+  { hand: "2468m15p379s66z13z", tile: "6z", from: "opposite", ctx: "Turn 3. A 4-shanten hand with a pair of Hatsu.", answer: "pon", explain: "The hand is slow, but Hatsu gives a yaku at once and you may not see another one. This is the Run plan." },
+  { hand: "1357m46p2389s14z5p", tile: "4m", from: "left", ctx: "Turn 4. No yaku within reach.", answer: "pass", explain: "Cheap, slow, and no idea where the yaku is. Exactly the call RB1 forbids." },
+  { hand: "234m678p45s99s", melds: "777z", tile: "9s", from: "right", ctx: "Tenpai on 3–6s, with Chun already called.", answer: "pass", explain: "You are already tenpai on a ryanmen. Pon on 9s forces you to break a good block and worsens the wait." },
+  { hand: "123m55p67p789s24m1z", tile: "3m", from: "left", ctx: "Turn 17, one draw left. No riichi, and 3 of the 1z are out.", answer: ["chii:24", "chii:12"], explain: "No yaku, but at the end of the hand keishiki tenpai is enough. Chii 3m and cut the dead East: safe, and you get tenpai money." }
+], { key: "0011" });
+</script>
+</body>
+</html>

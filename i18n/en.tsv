@@ -1,0 +1,2609 @@
+704c9663	Riichi: climb the ranks
+458f8c68	One tile per turn.<br>Cut the right one, climb the ranks.
+e1419e85	A personal riichi course for Hololive Mahjong (ホロじゃん). The tiles are already dealt, so go ahead and play.
+87101d5d	Lessons
+e247c7b2	Copy results to send to your teacher
+f79d552f	What order should I study in?
+efca7489	Go from 1 to 14; each lesson opens with a few review questions. One or two lessons a week fits a 3–5 hour schedule, mixed with real games. Already playing ranked? Read ‹1›Lesson 12‹/1› first: it changes results fastest.
+8a49e28c	When you finish, use ‹1›Lesson 14‹/1› as a weekly tool: the hand analyzer and mistake journal live there.
+35ef335e	Reference sheets
+c30c5927	‹1›Five blocks &amp; mpsz notation‹/1›
+fc791f88	‹1›Complex shapes‹/1›
+3f0033cd	‹1›Riichi or damaten‹/1›
+7a70292d	‹1›Defense‹/1›
+c6b02b88	‹1›Calling‹/1›
+b460ff80	‹1›Hand value‹/1›
+ab77c74e	‹1›All yaku‹/1›
+bc9807e4	‹1›Reading discards‹/1›
+3566ef42	‹1›Hand direction and bad hands‹/1›
+3acaced8	‹1›Placement and the last hand‹/1›
+eaaa4e97	‹1›Types of 1-shanten‹/1›
+c39f0e5b	‹1›Reviewing a game‹/1›
+d7d51d2d	Practice table
+f24a67c1	Correct:
+b5cf8cb9	answered
+abaf9913	No exercises done yet
+f8a789e5	Lesson
+97f450a6	Exercises done in
+87a5c09e	lessons.
+8623dbaa	Finish some exercises and your results will appear here.
+cc9f0bba	Riichi course results⏎
+23f9976d	Copied
+bbfa033d	Copy this text:
+661a03c4	Lesson 1 · The five-block method
+d86ad50a	‹1›← Course‹/1› · ‹2›Reference: Five blocks‹/2›
+0e5a7641	Pick the right discard in a few seconds: the foundation for everything else.
+13e95611	~20 minutes · Theory → 7 hands graded automatically
+e5221f6b	Why learn this first
+7353e8b2	You want to reach a high rank in <strong>Hololive Mahjong</strong>. Every advanced topic you asked about (when to call pon/chii, how to play bad hands, when to fold) assumes you <em>automatically</em> know which tile in your hand is spare. If every turn still starts with "what do I cut?", there is no room left for reading opponents or counting points.
+adc518f3	Riichi Book 1 by Daina Chiba describes this as a way to prioritize among competing principles and find the most efficient discard quickly, based on a book by the Japanese expert Fukuchi Makoto.‹1›[RB1 ch.4]‹/1› One popular study path says this book's content is enough to take a player to the Jade room in Mahjong Soul.‹2›[Path of Houou]‹/2›
+d021bf4f	Theory: what is a block?
+d64a08ec	A standard winning hand is <strong>4 sets + 1 pair = 5 blocks</strong> (except Seven Pairs and Thirteen Orphans).‹1›[RB1 §3.2.2]‹/1› In an unfinished hand, each block is a complete set or a <em>candidate</em> for a set or pair. Block types, strongest to weakest:
+09dbf2ec	Block
+55b0930f	Example
+e1905d59	Wait
+20b853ba	Tiles accepted
+c3150ad9	Complete set (run / triplet)
+d9a86905	done
+d247993f	Ryanmen (two-sided wait)
+953e3bdc	Kanchan (middle wait)
+8f051109	Penchan (edge wait)
+b561db2f	Pair (as a triplet candidate)
+a455ba72	Lone tile (floater)
+85a9c2a8	not a block yet
+6aa0992f	Tiles accepted (ukeire) = how many remaining tiles bring your hand closer to tenpai. Penchan is worse than kanchan even though both take 4 tiles, because a kanchan can still "upgrade" to a ryanmen (‹1/›‹2/› + ‹3/› → ‹4/›‹5/›), which is harder for a penchan.‹6›[five-block guide]‹/6›
+240b9e24	Shanten (向聴): how far you are from tenpai
+aac8c660	<strong>Shanten</strong> is the minimum number of <em>useful</em> tiles you still need to reach <strong>tenpai</strong> (one tile from winning).‹1›[RB1 §3.2.3]‹/1›
+4c7eec09	<strong>Tenpai = 0-shanten</strong>, waiting on ‹1/›‹2/›:
+1d73acff	<strong>1-shanten</strong>: one more useful tile (e.g. ‹1/›, ‹2/›, ‹3/›…) makes tenpai:
+c0066085	<strong>2-shanten</strong>: two more useful tiles needed:
+100e8352	Best discard = keep shanten as low as possible, then among those keep the highest ukeire (tiles that lower shanten). From 3-shanten up, the differences matter much less.
+4772f8c0	The method
+82fd3ac0	Every turn, <strong>split your hand into blocks and count</strong>:
+0482e4c2	Two rules of five blocks ‹1›(Riichi Book 1, §4.1)‹/1›
+e28f65d6	<strong>Don't leave any block too weak.</strong> "Weak" = worse than a ryanmen. Don't cut a tile that turns a good block into a lone tile or a bad wait.
+02ad1bc5	<strong>At most 3 tiles per block.</strong> A 4-tile block usually holds a spare tile, so trim it.
+4c381053	Also: two pairs in a hand is ideal; three pairs make every pair weak.
+3a8f0849	Worked example
+0c8b149d	Split into blocks:
+80b8882b	You already have 5 blocks, so no new block is needed. The sou block ‹1/›‹2/›‹3/›‹4/› has <strong>4 tiles</strong>, which breaks rule 2. Inside it, ‹5/›‹6/› is a ryanmen, so leave it alone (rule 1). Cut ‹7/› or ‹8/›: both keep the ryanmen plus one support tile, and the hand accepts 19 tiles. Cutting ‹9/› or ‹10/› leaves only 15.
+6791bd0f	Free practice table
+7140c3cc	Play a few turns before the exercises. Turn off <strong>X-ray</strong> to test yourself, and turn on <strong>Split blocks</strong> when you are stuck.
+812e66d9	Quick check
+c71c57e8	Answer from memory, no scrolling up.
+8002a6c3	Practice: 7 hands
+39d8ced1	Click the tile you want to discard. Answers are graded by a <strong>real shanten/ukeire calculator</strong> (‹1›shanten.js‹/1›): the right tile keeps you closest to tenpai with the most useful tiles; if several tie, any of them is correct. Before you click, <em>split the blocks in your head</em>. That is the skill you are training.
+8f2bdbf2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1› (free PDF). Read <em>Chapters 3.2–3.3</em> (blocks, complex shapes) and <em>4.1–4.2</em> (five blocks, 7 exercises with answers). Skip chapters 1–2 (about Tenhou). <br>‹2›More practice: ‹3›Mahjong Efficiency Trainer‹/3›, 10 minutes a day. Remember that tile efficiency is only one part of strategy.‹/2›
+357bbbbe	<strong>Something unclear? Ask.</strong> Go back to the chat and ask anything, for example "why does hand 5 tie?", or paste a hand from your own Hololive Mahjong game. When you are done, share your score so the next lesson fits your level.
+9408f916	Next: ‹1›Lesson 2 · Complex shapes‹/1› · Reference: ‹2›Five blocks‹/2› · ‹3›Course index‹/3›
+2429b8f9	Exactly 5 blocks
+2c08b6d8	cut a lone tile
+093bdff5	Nothing to add or drop. Cut a lone tile, or trim a spare from a block that is too thick.
+96876ada	5 blocks and a spare North
+d48b254d	Cut North: tenpai on 4m, 7m
+b1629819	More than 5 blocks
+04fffbb2	drop the weakest block
+4b84bf87	Sooner or later one block has to go: a penchan first, or the third pair. If you still hold useless lone tiles, cut those first and keep 6 blocks to see which one develops.
+8e0daf2d	6 blocks. Which one is weakest?
+e70a12b1	12p is a penchan, it only takes 3p
+f6d2af31	Drop both tiles: exactly 5 good blocks left
+d4ffff85	Fewer than 5 blocks
+65bbabc3	grow a new block
+324b4bbd	Keep the lone tiles that connect most easily (3–7) and cut the hardest ones first: lone honors, then 1s and 9s.
+4e681898	4 blocks and four lone tiles
+07249037	5m connects with 3, 4, 6, 7. Honors connect with nothing
+f277f8b9	Draw 6m: there is your fifth block
+a81458cd	One hand, from 14 loose tiles to Tsumo
+3a639ac9	Press Next, or use the arrow keys.
+e853207a	14 tiles: how do you look at them?
+1ca20563	Tile by tile, you have 14 things to think about. Strong players don't look at it that way.
+7bb21a9c	Split into blocks
+f8eb5757	Take the hand apart: two runs, a ryanmen, a pair, and a sou cluster. That is already <strong>5 blocks</strong>, so nothing new is needed.
+af2b5328	Find the block that is too thick
+225553be	At most 3 tiles per block. The sou block has 4, so the spare tile is in there.
+b70bbdcd	Which tile do you cut?
+cbd1fb52	56s is a ryanmen taking 4s and 7s. Don't break it.
+042efe0b	That tile is holding a good block together. Look in the sou cluster, and leave 56s alone.
+71772409	Cut 8s, keep 19 tiles
+9f9b86ec	Cutting 3s also gives 19. Cutting 5s or 6s leaves only 15.
+106891d2	Draw 7m: tenpai
+266916f5	56m becomes the run 567m. Now exactly one tile is spare. Which one?
+1f6cd78c	Cutting that narrows the wait or breaks tenpai. Keep 56s.
+961d0010	Waiting on 4s and 7s
+d3c81bcb	Ryanmen: 8 winning tiles. Time to put down the riichi stick.
+511dc204	4 sets and 1 pair. The whole hand took just two correct decisions, and both came from counting blocks.
+b29a5edf	Win
+e6ca27dc	How many blocks does a standard winning hand need in total?
+5628c5da	Four blocks
+f5bf0543	Five blocks
+747f581e	Six blocks
+7b67d8ca	Seven blocks
+cc57c891	4 sets + 1 pair = 5 blocks.
+75e57fa5	Which of these blocks accepts the most tiles?
+2cbff6bc	A pair of 77p
+183385f1	A ryanmen takes two kinds (3m, 6m) = 8 tiles; kanchan and penchan only 4; a pair only 2.
+47adf164	You have 5 blocks, but one has 4 tiles (e.g. 2466p). What should you do?
+47080e25	Trim that block to three tiles
+e2212562	Keep all four of the tiles
+296de7ec	Throw away the whole block
+527e67e1	Break a different, strong block
+c715a684	Rule 2: at most 3 tiles per block. The fourth is almost always spare.
+74063bab	You have only 4 blocks, plus lone tiles 9m, 5p and South (not yakuhai). Which do you keep?
+ca790130	Keep the 9 of man
+28e18442	Keep the 5 of pin
+b72b13e8	Keep the lone South
+d473abd7	Keep all three tiles
+3b6caf28	You need one more block, so keep the tile that connects most easily. 5p works with 3p–7p; a lone South only becomes a block if you draw another South.
+c61e33fa	<p>Split into blocks:</p>‹1/›<p>You already have 5 blocks plus two lone tiles, ‹2/› and ‹3/›. Which one is better? ‹4/› can start a new block (drawing 1p–4p) to <em>replace</em> the weakest one, the penchan ‹5/›‹6/›. A lone Hatsu only helps if you draw another Hatsu. Cut ‹7/›.</p>
+71f87cbe	<p>Split into blocks:</p>‹1/›<p><strong>6 blocks</strong> → drop the weakest: the penchan ‹2/›‹3/›. But cut ‹4/›, not ‹5/›: keeping 2p turns ‹6/›‹7/›‹8/› into a <em>ryankan</em> (two overlapping kanchan) that takes both 3p and 5p = 8 tiles (RB1 §3.3.1).</p>
+a0fd5e2e	<p>Split into blocks:</p>‹1/›<p>6 blocks and <strong>three pairs</strong>. Three pairs weaken each other: a pair used as a set candidate takes only 2 tiles, while the ryanmen ‹2/›‹3/› takes 8. Break one pair; 2m, 3p and 5s all give the same ukeire. Don't break the ryanmen.</p>
+9fd64147	East round, you are North → South (2z) is not yakuhai.
+35356a8a	<p>Split into blocks:</p>‹1/›<p>Only <strong>4 blocks</strong> → you need one more, so keep the lone tiles that can connect. The lone South (not yakuhai) is the worst: it only becomes a block if you draw another South. ‹2/› is the most valuable lone tile (it connects with 3p–7p). Cut ‹3/›.</p>
+69be8f70	<p>Split into blocks:</p>‹1/›<p>5 blocks, but the pin block ‹2/›‹3/›‹4/›‹5/› has <strong>4 tiles</strong> → trim it to 3. Cutting 2p (leaving 466p: kanchan + pair, two pairs in total) or 6p (leaving 246p: ryankan) is a tie. Cutting from ‹6/›‹7/› would kill a block (breaks rule 1).</p>
+b6979817	South round, you are West → East (1z) is not yakuhai.
+fab892e6	<p>Split into blocks:</p>‹1/›<p>6 blocks + 1 lone tile. The hand is far from tenpai (2-shanten), so there is no need to choose which kanchan to drop yet. Cut the useless lone East first and keep 6 blocks to see which develops (ukeire 24 versus 20).</p>
+e90687dc	East round, you are South → North (4z) is not yakuhai.
+f895f3a4	<p>Split into blocks:</p>‹1/›<p>5 blocks and two lone tiles, and <strong>neither contributes anything</strong> (equal ukeire). Either discard is correct for efficiency. The tiebreak: Riichi Book 1 (exercise 4, chapter 4) keeps the honor as a <em>safe tile</em> for later defense and cuts the useless number tile first. Defense comes in later lessons.</p>
+63507b31	Lesson 2 · Complex shapes
+995dd08c	‹1›← Course‹/1› · ‹2›Lesson 1‹/2› · ‹3›Reference: Complex shapes‹/3›
+51009dba	When counting tiles in front of you isn't enough: spotting 3–4 tile shapes worth keeping.
+2b81e357	~25 minutes · Review lesson 1 → theory → 8 hands
+5cb7ae00	Review of lesson 1
+9891678c	Answer from memory before reading on.
+aef8dd37	Why this lesson matters
+5a873b80	In ‹1›lesson 1‹/1›, the answer was always the tile with the highest ukeire. But ukeire only looks at <em>one</em> draw. Some shapes don't take many tiles right now, yet later they produce <strong>ryanmen waits</strong>. Strong players keep them. Riichi Book 1 calls breaking them for a slightly bigger count "<em>too myopic</em>".‹2›[RB1 §3.3.2]‹/2›
+61f14a80	This matters for climbing because the quality of your wait decides how many hands you win after riichi.
+49d2823b	Four shapes to recognize
+881ca95d	A taatsu plus a duplicate tile, such as ‹1/›‹2/›‹3/› (ryanmen + 1) or ‹4/›‹5/›‹6/› (kanchan + 1). It can become a run or a triplet, so it accepts more tiles.
+51947e91	Shape
+acdfa371	3 kinds · 10 tiles
+d2654dda	2 kinds · 6 tiles
+4202bd78	<strong>Must you break one of two +1 shapes?</strong> Break the one with the <em>strong</em> taatsu (a ryanmen stands well on its own) by cutting its "+1" tile. Keep the support tile for the <em>weak</em> taatsu.‹1›[RB1 §3.3.1]‹/1›
+f62ee8fd	2. Nobetan: four tiles in a row
+ed313a21	This shape is a candidate for <strong>two runs</strong>: draw ‹1/› and you get 345 + 46… The two middle shapes, 3456 and 4567, accept up to <strong>8 kinds · 28 tiles</strong>, the most of any 4-tile shape. 2345 and 5678 take 7 kinds · 24 tiles; 1234 and 6789 take 6 kinds · 20 tiles.‹2›[RB1 table 3.3]‹/2›
+3d30b691	<strong>Keep 3456 / 4567 until your hand is 1-shanten.</strong> Don't break it just for slightly higher ukeire now.
+98d0150b	3. Nakabukure: a run with a bulge in the middle
+517a9058	A 345 run with an extra 4 in the middle. Every shape from 2334 to 6778 has <strong>4 kinds of tiles</strong> that turn it into a complete run + a ryanmen. For 3445: draw 2, 3, 5 or 6.‹1›[RB1 §3.3.2]‹/1›
+1372bc54	<strong>Keep the nakabukure until your hand is 1-shanten.</strong> If it is still there at tenpai, the wait is terrible (waiting on a 4 when you hold two of them), so at 1-shanten you may break it.
+f450def0	4. Skip shape: a tile two steps from a run
+c35aca82	The ‹1/› here is worth more than a lone 7p, because it can combine with the run to make another taatsu or a three-sided wait. Between a skip tile and a true lone tile, cut the lone tile.‹2›[RB1 table 3.4]‹/2›
+2e6fabe7	Practice: 8 hands
+ea3e2edf	Two hands review lesson 1, mixed with new ones. In some hands the calculator ties two tiles but the course accepts only one: the tile that keeps the good shape. That is the point of this lesson. Name the shape in your head before you click.
+d24c0a78	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>§3.3 Complex shapes</em> (pages 65–75) and <em>§3.4 Waits</em> (pages 76–81). Tables 3.3 and 3.4 list the tiles accepted by every nobetan and skip shape. <br>‹2›More practice: ‹3›Mahjong Efficiency Trainer‹/3›. The trainer grades by ukeire, so it will sometimes "punish" you for keeping a nobetan. That is when you are right.‹/2›
+8e7896f8	<strong>Something unclear? Ask.</strong> For example "why does 3456 count as two runs?" or "what about this hand from my game?". When you finish, share both scores (review + hands) so I know whether to reinforce or move on to <em>riichi judgement</em>.
+b1a986a3	Previous: ‹1›Lesson 1 · Five blocks‹/1› · Next: ‹2›Lesson 3 · Riichi or damaten‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+32e9fd8d	Two +1 shapes, one tile must go
+53a5d14f	344m and 557p both have a support tile. 34m stands on its own because it is a ryanmen, so cut its support.
+41688f1c	Two +1 shapes
+3973065c	Cut 4m: 34m still waits on 2m and 5m
+e3b44bb5	557p keeps both 6p and 5p
+80c41cac	How many blocks does a standard hand have, and what is rule 2 of five blocks?
+59a693c5	5 blocks; at most three tiles per block
+0aa1d142	5 blocks; at least three tiles per block
+d7136cf7	6 blocks; at most three tiles per block
+0a025023	4 blocks; at most four tiles per block
+dae0effd	4 sets + 1 pair = 5 blocks. A 4-tile block usually holds a spare tile.
+fd9e25be	What does 1-shanten mean?
+cb9cff68	One useful tile away from tenpai
+6e03030f	One useful tile away from winning
+a0bbd8f1	Exactly one block is unfinished
+565b2edf	You already have a full triplet
+fea6f1f3	Tenpai = 0-shanten (one tile from winning). 1-shanten needs one more useful tile to reach tenpai.
+fff352bc	How long should you keep a 3456 nobetan?
+011b6050	Until the hand is 1-shanten
+20c38f07	Until the hand is 3-shanten
+92a9fd99	Until somebody calls riichi
+447f2787	Until the wall has run out
+44968a50	RB1: keep 3456/4567 until 1-shanten or tenpai, because they produce two runs and ryanmen waits.
+150bef53	You hold 344m and 557p and must break one. What do you cut?
+4e204c36	Cut 4m, keep 34m
+e4638e5d	Cut 5p, keep 57p
+8db24849	Cut 7p, keep 55p
+5fd72151	Cut 3m, keep 44m
+ea24717b	The ryanmen 34m is strong enough without support; the kanchan 57p is weak, so keep the extra 5p for a possible triplet.
+ed4f7d08	In 3457p, how does the 7p compare with a lone 7p?
+d7ca35ef	Worth more than a lone tile
+4d980713	Worth less than a lone tile
+6492c6b9	Worth the same as a lone tile
+d867c335	The two can't be compared
+9766221a	A skip tile combines with the run next to it, so it accepts more kinds than a lone tile.
+023653fa	<p>Split into blocks:</p>‹1/›<p>Two +1 shapes and three pairs (44m, 55p, 99m), so one must break. Cutting 4m or 5p both accept 16 tiles. But the ryanmen ‹2/›‹3/› is strong alone while the kanchan ‹4/›‹5/› is weak. Cut ‹6/› and keep the support for 557p.</p>
+a420dfcf	<p><em>Review of lesson 1.</em> Split into blocks:</p>‹1/›<p>5 blocks (357p is a ryankan, counted as one 3-tile block), plus the lone ‹2/›. Cut 9m.</p>
+aca8be35	<p>Split into blocks:</p>‹1/›<p>Too many blocks: the 3456p nobetan counts as two, plus 4 taatsu and a pair. Cutting 9m, 3p or 6p all accept 16 tiles. But 3p/6p breaks the nobetan for a single run and leaves only kanchan/penchan. Cutting ‹2/› drops the penchan, and 8m still joins 46m as the ryankan 468m.</p>
+35e1bff3	<p>Split into blocks:</p>‹1/›<p>5 blocks and two "lone" tiles: ‹2/› and ‹3/›. But 7p is the skip tile of 3457p, so it is worth more. Cut ‹4/› (46 tiles accepted versus 39).</p>
+24e2c8fd	<p>Split into blocks:</p>‹1/›<p>2-shanten, all kanchan. Cutting 4m (leaving the run 345m) and cutting 2s both accept 16 tiles. But 4m is the bulge of the 3445m nakabukure. Keep it, and 2m/3m/5m/6m gives a run + ryanmen, exactly what this hand lacks. Cut the lone ‹2/›. (9s makes a ryankan with 57s, so keep it.)</p>
+d29c5f8c	<p><em>Review of lesson 1.</em> Split into blocks:</p>‹1/›<p>Only 4 blocks, so you need the lone tile that connects best. Cut the lone South ‹2/›. Do you remember this hand from lesson 1?</p>
+5f35a475	<p>Split into blocks:</p>‹1/›<p>The pin block has 4 tiles. Cut ‹2/› to leave ‹3/›‹4/›‹5/›: ryanmen + 1, taking 3p, 6p and 4p, while the hand keeps exactly 2 pairs. Cutting 4p or 5p leaves only 12 tiles.</p>
+1ed7632e	<p>Split into blocks:</p>‹1/›<p>The hand is already <strong>1-shanten</strong>, exactly when RB1 allows breaking the nakabukure. Keeping 3445m until tenpai gives a terrible wait. Cut ‹2/›: a clean 345m run remains, 12 tiles accepted. Compare hand 5: same 3445m shape, but at 2-shanten you keep it and at 1-shanten you break it.</p>
+654c9e53	Lesson 3 · Riichi or damaten
+b31155d2	‹1›← Course‹/1› · ‹2›Lesson 2‹/2› · ‹3›Reference: Riichi‹/3›
+bf030b06	You are tenpai. Which wait do you choose, and do you call riichi?
+6aa269cc	~25 minutes · Review lessons 1–2 → theory → 8 wait choices → 6 riichi decisions
+32de8c45	Review
+5fcccfeb	Why it matters
+1f7f039d	Riichi Book 1 calls riichi a <strong>"low-risk, high-return"</strong> attack, and counts pointless damaten as one of the two biggest sins in riichi mahjong.‹1›[RB1 §7.1, §7.3]‹/1› When you riichi, opponents must slow down or fold. They reach tenpai less often, so you get more draws and deal in less. At low ranks online, beginners often make both mistakes: riichi with worthless hands on terrible waits, and dama with hands that deserve riichi.
+16ecfd51	Terms
+81ffb615	Step 1: good wait or bad wait?
+b122fc1a	A wait is <strong>good</strong> when it has at least 2 kinds and more than 4 winning tiles.‹1›[RB1 table 7.1]‹/1›
+0d850e59	Wins on
+92cf013e	Tiles
+5ddeceda	Three-sided
+50697a86	up to 11
+b2b88124	good
+80478888	Shanpon (2 pairs)
+813f8fa4	bad
+90f1f95a	Tanki (single wait)
+55041202	Those are theoretical counts. In play, subtract tiles you can see (in the discards and in called sets). A 6–9s ryanmen with all four 9s gone is really just a penchan.‹1›[RB1 §7.3.1]‹/1›
+8a4322a6	Examples of "subtract what you can see":
+bf17a1de	Step 2: riichi or not?
+d95eae3f	The riichi rule ‹1›(RB1 §7.1)‹/1›
+bc7848cd	Call riichi if <strong>at least one</strong> of these three is true:
+df516c67	Your hand has at least <strong>1 han besides riichi</strong> (dora and red fives count).
+3eb60a43	Your hand has a <strong>good wait</strong>.
+90811c79	You are the <strong>dealer</strong>.
+36bb71fa	The only case for no riichi: <em>non-dealer + riichi only (0 other han) + bad wait</em>. Then stay dama and look for improvement. If you do riichi, <strong>riichi immediately</strong>.
+3b7481e7	Step 3: good wait or higher value?
+563d12ea	Sometimes you can choose between a good wait on a cheap hand and a bad wait on a more expensive one.
+1ca3fbde	<strong>Minimum</strong> hand value (on ron) <strong>under 5200</strong> → prefer <strong>value</strong>.<br><strong>5200 or more</strong> → prefer the <strong>good wait</strong>.
+5180238a	Why: under 5200, one more han nearly doubles your points, while a bad wait rarely cuts your winning chance by more than half.‹1›[RB1 §7.2.2]‹/1›
+f8ca3878	Good reasons to dama ‹1›(more in a later lesson)‹/1›
+603892da	RB1 §7.3 lists five cases. The two most common: (a) the hand is <strong>already expensive, 7700 or more</strong> without riichi (with red fives, as in Hololive Mahjong) and has a yaku to ron with; (b) you are <strong>far ahead in the last hand</strong> and riichi would give others a chance to pass you.
+9903d5d4	Practice A: choosing a wait at tenpai
+9b738b14	Every hand can reach tenpai in several ways. Click the discard that leaves the most winning tiles. Graded by the calculator; "ukeire" here means winning tiles. Two hands review lessons 1–2.
+e526a1c8	Practice B: riichi or damaten?
+eca46ade	All situations are turns 6–8 of East 1 unless stated otherwise.
+de214037	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 7: Riichi judgement</em> (pages 163–188). Especially §7.1 (three-condition rule), §7.2.2 (good wait or high value) and §7.3 (five reasons to dama). It also has special rules for chiitoitsu not covered here.
+fb95e057	<strong>Something unclear? Ask.</strong> For example "does my hand have pinfu?", "how do I know what this hand is worth?", or paste a tenpai situation from your game. Please share your scores: they decide whether to move on to <em>defense</em> or review tile efficiency.
+b0da78ac	Previous: ‹1›Lesson 2 · Complex shapes‹/1› · Next: ‹2›Lesson 4 · Push or fold‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+93688f57	Already expensive, has a yaku
+b0163216	Tanyao + pinfu + 1 red five + 2 dora = 5 han, already mangan. Riichi adds 1 han but it is still 8000, and it only scares people off the tiles you need.
+8111fac9	Dora 5s. Waiting on 5s, 8s
+03d70cfc	Dora indicator
+797be357	Expensive but no yaku
+5533c0dc	must riichi
+22b604f8	Lots of dora here too, but 1m and 9p rule out tanyao and the kanchan wait rules out pinfu. In dama you can't ron.
+debc8c95	No yaku
+132b7ed0	Ryanmen in name only
+fd528b19	78s waits on 6s and 9s, 8 tiles in theory. With all four 9s gone only the four 6s remain, just like a penchan.
+7cfa338a	8 winning tiles
+528b4d8d	4 winning tiles left: bad wait
+16778fe1	Visible on the table
+f85c2bd5	A kanchan that hits
+aea37a74	The reverse: a narrow wait on a tile nobody needs is better than it looks.
+0dfdb5a7	Many 7s and 9s are gone: few people still keep 8s
+d436b326	Tenpai with a closed hand, without calling riichi. You can only ron if the hand already has a yaku.
+abba9545	Tenpai on 6s, 9s. Say nothing.
+97e025b3	Immediate riichi (insta-riichi)
+ae2ac4ed	Call riichi on the very turn you reach tenpai, without waiting for a "nice" moment.
+6950f528	Draw 7m, just reached tenpai
+4f13d880	Turn East sideways and put down 1000 this very turn
+73809e02	Han, dora, red fives
+3c32011f	Han is the unit of hand value. Each dora and each red five adds 1 han. Four-player rooms have 3 red fives, one per suit.
+682118cf	Indicator 7s means the dora is 8s
+0ec1d8f2	2 red fives + 1 dora = 3 extra han
+1996aa2d	You have 7 blocks, including the penchan 89m and the kanchan 46m. Which goes first?
+0fc71220	Drop the penchan 89m first
+2067180f	Drop the kanchan 46m first
+14576ba5	Keep both and drop a pair
+bcae9060	Don't drop any of the blocks
+ea49fb55	Penchan is the weakest block. Cut 9m and the 8m still joins 46m (lesson 2, hand 3).
+fac11989	3445m nakabukure: keep it until when?
+70170d4c	Until the hand is tenpai
+55dae6ce	Break it straight away
+2e6a972b	Keep it to the very end
+b0b2c39a	Keep it at 2-shanten or more; break it at 1-shanten, because if it survives to tenpai the wait is terrible.
+869b7218	<p>Cut ‹1/› to keep the ryanmen ‹2/›‹3/› (3m, 6m = 8 tiles). Cutting 4m leaves the kanchan 57m, only 4 tiles.</p>
+acb01c6e	<p>Cut ‹1/›: the ryanmen 56m stays (4m, 7m = 8 tiles) with 99p as the pair. Cutting 6m gives a 55m + 99p shanpon, only 4 tiles.</p>
+649f3fc2	<p><em>Review of lesson 1.</em> 5 blocks. The lone 2p can replace the penchan 12m; the lone Hatsu can't. Cut ‹1/›.</p>
+a3dc149b	<p>Cut ‹1/›: the nobetan ‹2/›‹3/›‹4/›‹5/› waits on 3m and 6m (6 tiles). Keeping 1z is a single wait on 1z (3 tiles).</p>
+bfcfcaec	<p>Cut ‹1/›: ‹2/›…‹3/› is a <strong>three-sided</strong> wait: 2m, 5m, 8m (11 tiles).</p>
+3dc61876	<p><em>Review of lesson 2.</em> Cut 2p, leaving 445p (ryanmen + 1). The hand keeps exactly 2 pairs.</p>
+cb80ebca	<p>Cut ‹1/›. The shape ‹2/›‹3/›‹4/›‹5/› waits on <strong>2 kinds</strong>: 2m (11m pair + run 123m) and 3m (triplet 111m + 33m pair). 7 tiles in total, versus 3 for a single wait on Haku. Easy to miss!</p>
+eddb33f3	<p>Cut ‹1/›. ‹2/›‹3/›‹4/›‹5/› waits on 3m and 6m: either 45m + the 66m pair, or 456m + a single 6m. 6 tiles in total.</p>
+32877e48	You are a non-dealer with no dora. You just reached tenpai: ‹1/›Waiting on 2s–5s, the hand has pinfu.
+1f4f40bb	Riichi this very turn
+421f8866	Damaten, no riichi
+4896b648	Pinfu (1 han) and a ryanmen wait: conditions 1 and 2 both hold. Riichi now; don't wait to upgrade to tanyao.
+a9c2a96d	You are a non-dealer with no dora. You just reached tenpai: ‹1/›Kanchan wait on 5s, no yaku.
+3a770eba	This is the one case where RB1 says no riichi: non-dealer + riichi only + bad wait. Stay dama and hope for 3s or 7s to switch to a ryanmen.
+f4f640c2	The same hand, but now <strong>you are the dealer</strong>: ‹1/›
+f2dd4888	Condition 3: the dealer scores 1.5 times as much and keeps the deal after a win. Riichi.
+307e80f9	You are a non-dealer. Same hand, but the 5p is a <strong>red five</strong>: ‹1/›
+65dbbc17	Red five = 1 han besides riichi (condition 1). If you riichi, riichi now, even on a kanchan.
+5dde721f	Non-dealer, no dora. Either discard gives tenpai: ‹1/›Cut 5s → ryanmen 3s–6s (8 tiles), riichi only. Cut 4s → shanpon 5s + Haku (4 tiles); winning on Haku adds yakuhai.
+c01c401a	Riichi, cut 5s, wait on 3s–6s
+13b9159f	Riichi, cut 4s, shanpon wait
+b37453ff	The minimum hand (riichi, 1 han ≈ 1300) is far below 5200, so prefer value: winning on Haku doubles your points. This is the kind of example in RB1 §7.2.2. You riichi either way.
+f458e29b	South 4 (last hand), you are the dealer and leading: <strong>You 39000</strong>, South 22900, West 13000, North 25100. You are tenpai with a good ryanmen wait and a yaku.
+ad2b28d9	Dama is already safe enough: nobody can pass you with a single mangan. Riichi costs 1000 points and your ability to defend, letting North pass you with a mangan tsumo. This is the example in RB1 §7.3.2.
+c50307f4	Lesson 4 · Push or fold
+64119777	‹1›← Course‹/1› · ‹2›Lesson 3‹/2› · ‹3›Reference: Defense‹/3›
+ac88513a	Somebody calls riichi. Do you keep going or run, and if you run, which tile do you cut?
+44559250	~25 minutes · Review lessons 2–3 → theory → 6 push/fold situations → 6 safe-tile situations
+98d7a2d7	In Hololive Mahjong, 4th place loses 15 placement points (uma) on top of the points lost, and the game ends at once when someone drops below zero. Online riichi games usually punish 4th hardest at high ranks. There, the fastest way to lose points is dealing into somebody's expensive hand. Defense is also required before learning <strong>calling</strong> and <strong>playing bad hands</strong>: open hands and bad hands are both weak against riichi, so you must know when and how to run.
+84e21981	Genbutsu is 100% safe against the riichi player because of the furiten rule.‹1›[RB1 §8.2.1]‹/1›
+175b4410	Step 1: push or fold?
+d4724737	The 2-out-of-3 rule ‹1›(RB1 §8.1)‹/1›
+55dc1a97	When an opponent is tenpai (usually after riichi):
+810f9d0e	<strong>Push</strong> if your hand meets ≥ 2 of: <strong>tenpai</strong> · <strong>expensive</strong> (at least 7700) · <strong>good wait</strong>.<br> <strong>Fold</strong> if your hand has ≥ 2 of: <strong>not tenpai</strong> · <strong>cheap</strong> · <strong>bad wait</strong>.
+079cae54	For a hand that isn't tenpai, "good wait" means: even if you reach tenpai in the worst way, you still get a good wait. Chiitoitsu always ends in a bad wait (tanki), so a chiitoitsu that isn't tenpai almost always folds to riichi, even with 2 dora.
+e3c34209	Step 2: you fold. Which tile?
+6e2817df	About <strong>two thirds</strong> of riichi hands wait on a ryanmen or better.‹1›[RB1 §8.2.2]‹/1› A ryanmen always waits on two tiles three apart: 1–4, 2–5, 3–6, 4–7, 5–8, 6–9. Such a pair is a <strong>suji</strong>. If the riichi player has discarded ‹2/›, they can't ron on a 1–4m ryanmen (furiten), so ‹3/› is safer.
+68f00289	Tile
+4d1c31e2	Is suji (safer) when the riichi player has discarded
+67c70e12	4 · 5 · 6 (one is enough)
+8e96730a	<strong>both</strong> sides: 4 needs 1 <em>and</em> 7; 5 needs 2 <em>and</em> 8; 6 needs 3 <em>and</em> 9
+082fa75e	A common trap: the riichi player has discarded ‹1/›, so you think ‹2/› is safe. In fact 4p can still be the winning tile of a 5-6p ryanmen (waiting 4–7p). Also, suji only blocks <em>ryanmen</em> waits. Kanchan, penchan, shanpon and tanki can still win on a suji tile. And the suji of the riichi tile itself is as dangerous as any normal tile.‹3›[RB1 §8.2.2]‹/3›
+b4a92914	Safety ranking (condensed from RB1 table 8.5)
+1d8fb062	Rank
+84076bda	Tile type
+25805d95	Honor with ≥ 2 already discarded
+f8cdd5e3	Honor with 1 already discarded
+fa738889	Suji 4/5/6 (both sides)
+f9739304	Honor nobody has discarded
+7ec7882a	Non-suji 1/9
+59baa0b2	Non-suji 2/8 · non-suji 3/7
+ff3809b6	Non-suji 4/5/6: the most dangerous
+74b0a068	Why are non-suji 4/5/6 the most dangerous? Two ryanmen can win on them (4 is hit by both 1–4 and 4–7). 3/7 is worse than 2/8 because a penchan can hit it too. This table leaves out <em>kabe</em> (tiles blocked because all 4 copies are visible), which comes in a later lesson.
+c73ebd0c	Safety map
+f7721f91	This is the ranking above applied to all 34 tiles. Try the "4m out" button, then add 1m and 7m and watch 4m change color.
+957a840f	Practice A: push or fold?
+c74b2238	In every situation: one opponent just called riichi, it is mid-hand, and you are not leading.
+2241b020	Practice B: choose the safest tile
+36398e53	You have decided to fold. Read the riichi player's discards and click the safest tile in your hand. Graded automatically using the ranking above (‹1›defense.js‹/1›).
+c90e85d1	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 8: Defense judgement</em>, §8.1–8.3 (pages 189–207). Read table 8.5 closely, and §8.3 "Defense against riichi" (which ranks you may cut at 1-shanten and 2-shanten). <br>‹2›With data: ‹3›Path of Houou — Tile Deal-in Rates by Live Suji‹/3› (about 1.2 million games from Tenhou's Houou room). The author finds the second honor slightly safer than suji 1/9, the opposite of RB1, but the gap is tiny.‹/2›
+f12efc73	<strong>Something unclear? Ask.</strong> For example "why is the suji of the riichi tile dangerous?", or send a screenshot of a riichi situation from your Hololive Mahjong game. And please share your scores for lessons 1–4. Lesson 5 is <strong>calling (pon/chii)</strong>, the topic you wanted from the start.
+58390612	Previous: ‹1›Lesson 3 · Riichi or damaten‹/1› · Next: ‹2›Lesson 5 · Calling‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+1c18bdc2	Dealing in
+6df39e47	Discarding exactly the tile an opponent needs. You alone pay all the points.
+0894d803	Opponent's hand, waiting on 2p and 5p
+0c130a0e	Opponent
+4f1a1b64	You cut 5p. Ron.
+d9a214cb	You cut
+d028e273	Tiles the riichi player discarded themselves, plus every tile others discarded after the riichi that they didn't ron.
+146d926f	They have discarded 4m
+a05a241b	Riichi player's discards
+c1b44819	Your hand
+bf1fd212	The 4m in your hand is 100% safe
+ce6df260	Push
+bef913f9	Keep attacking and accept dangerous discards. This hand deserves it: tenpai with a good wait.
+34e24025	You draw a dangerous 5p
+aadb2595	Cut it anyway and keep the 5s, 8s wait
+33af80cf	Fold
+ca6bd85e	Stop building and cut only safe tiles, even if it wrecks the hand. This hand should fold: not tenpai, cheap, all bad waits.
+b578d1f4	All kanchan
+b55058ea	Cut the genbutsu 4m first, no regrets
+ecab6479	Why is suji safer?
+5e9c36e9	Blocks in the opponent's hand
+4f85e6ab	A ryanmen waits on both ends
+e178c14a	The opponent holds 23m. They win on 1m <em>or</em> 4m.
+d3834dca	But they discarded 4m
+856246dd	4m is sitting in their own discards.
+0fe2050e	Furiten locks both ends
+50aa69ea	Once a winning tile is in their own discards, they can't ron on anything, not even 1m. So 1m is safe against this ryanmen.
+85d6776d	Trap: 4, 5 and 6 have two sides
+b768a324	They discarded 1p, so 23p is locked. But 56p still wins on 4p. For 4p to be suji you need to see both 1p and 7p.
+b2565bcd	Pick the suji tile
+d587a778	The riichi player discarded 4s. Which tile in your hand is suji?
+2238ae4a	Suji tiles are exactly 3 apart and in the same suit.
+20728ff5	Correct: 1s
+0a676ec0	4 and 1 share a suji. It can't block kanchan, penchan, shanpon or tanki, so this is "safer", not perfectly safe.
+884f0923	Non-dealer, tenpai on a kanchan, no yaku and no dora. What do you do?
+ec5b7c09	Damaten, wait for a better wait
+491f74c1	The one case where RB1 says no riichi: non-dealer + riichi only + bad wait (lesson 3).
+2588b736	Minimum hand value under 5200. What do you prioritize when choosing a wait?
+63b7198e	Prioritize the hand's value
+8841b4c7	Prioritize the wider wait
+2c37de51	Under 5200, one more han nearly doubles the points (lesson 3, RB1 §7.2.2).
+ff091abd	A 3456p shape while the hand is still 2-shanten: keep or break?
+725d4e2d	Keep, it can become two runs
+9bf68873	Break, take higher ukeire
+c6d9a00b	Keep a 3456/4567 nobetan until 1-shanten (lesson 2).
+37828ec9	Push, keep attacking
+a6ce2d91	Fold, only safe tiles
+3e215dbc	You are tenpai on a ryanmen with a cheap hand (riichi + pinfu, about 2000).
+5e3d705e	Tenpai + good wait = 2 push conditions. A cheap hand alone is not enough reason to fold.
+873e31cd	You are 1-shanten, cheap, and every shape is a kanchan or penchan.
+9873ae94	Not tenpai + cheap + bad wait: all 3 fold conditions.
+224b3cf5	You are 1-shanten with a guaranteed mangan (8000), and any way you reach tenpai gives a ryanmen.
+2f699a9d	Expensive + good wait = 2 push conditions, even though you aren't tenpai. RB1's example of a full push (zentsu).
+f3c34ef7	You are tenpai on a kanchan with a cheap hand (about 1000–2000).
+4be29b9d	Only 1 push condition (tenpai) versus 2 fold conditions (cheap, bad wait).
+16cd2710	You are tenpai on a kanchan with a dama mangan (tanyao + 3 dora).
+882493e2	Tenpai + expensive = 2 push conditions. The bad wait doesn't change the answer.
+c94fa5e2	You have a 1-shanten chiitoitsu (5 pairs) with 2 dora.
+b329f784	Chiitoitsu always ends in a tanki (bad), and you aren't tenpai: 2 fold conditions. RB1 says to fold even with 2 dora.
+60db6a60	<p>‹1/› is in the riichi player's discards, so it is genbutsu: perfectly safe. Always look for genbutsu first.</p>
+3ac7734f	<p>No genbutsu. The riichi player discarded ‹1/›, so ‹2/› is suji 3/7 (BB+), slightly safer than an East nobody has discarded (BB-). The two ranks are very close.</p>
+08067aad	<p>Two Hatsu are already out, so your ‹1/› can only lose to Thirteen Orphans: rank AAA.</p>
+721676aa	<p>The trap is ‹1/›: 1p was discarded, but 4p can still lose to a 5-6p ryanmen (4–7p), because 7p isn't out. This is <strong>half suji</strong> and still ranks DD. The safest tiles are suji 2/8: 5s is out, so ‹2/› and ‹3/› are both suji.</p>
+62d3403f	<p>4s is in the discards, so ‹1/› is suji 1/9 (AA): it only loses to tanki or shanpon. East (1 already out) comes right after.</p>
+cf05b1a5	<p>1m and 7m are both out, so ‹1/› is suji <em>on both sides</em> (A). But one West is already out, so your second ‹2/› (A+) is even safer.</p>
+f58565a6	Lesson 5 · Calling: take it or leave it
+e901d257	‹1›← Course‹/1› · ‹2›Lesson 4‹/2› · ‹3›Reference: Calling‹/3›
+24422f2c	Someone discards exactly the tile you need. Press pon/chii, or let it go?
+d22be0e4	~25 minutes · Review lessons 3–4 → theory → 5 concept questions → 10 call/pass situations
+265f29b3	What does opening your hand cost?
+1a4dfd75	Calling speeds you up (you don't have to draw that tile yourself), but at a price:
+972c64a2	Closed
+9d8ca3ad	Open
+67112f19	1 each
+d49fdf77	<strong>Lost</strong>
+1d08e73d	Unchanged
+8c0cc372	Losing riichi hurts most: no ura-dora, no ippatsu, and one guaranteed han gone. There are also two hidden costs:
+aea307a3	Turning han into points (why 4 han is so different from 2) is covered in Lesson 6 · Raising hand value.
+99e51487	Two rules for not calling
+57082c47	Don't call when ‹1›(RB1 §9.1)‹/1›
+0a4c045e	<strong>1. The hand is both cheap and slow.</strong> "Slow" means that after the call you are still <strong>2-shanten or worse with bad waits</strong> (kanchan, penchan).<br> <strong>2. The call destroys value.</strong> Specifically, from <strong>7700 or more</strong> down to <strong>2000 or less</strong>.
+25094602	The flip side: an <strong>expensive</strong> hand may call even if slow; a <strong>fast</strong> hand (all good waits after the call, or tenpai) may call even if cheap. A hand already worth 7700 may also call for tenpai: extra han add less at that level.
+afc61256	Why is cheap and slow the worst? You win little, and you win rarely. Meanwhile 3 tiles are exposed and you are left with middle tiles (3–7) to cut against riichi. RB1 calls this one of the two "biggest sins" of riichi mahjong. The other is pointless damaten (lesson 3).
+70595c9b	When you should call
+748a75df	<strong>5. Special situations:</strong> leading in South 4 (any win will do); 2 or more riichi sticks on the table (any win is worth ≥ 3300); you are a dealer who is behind and needs to keep the deal.
+dc2697c2	Habits of strong players
+53c6e680	<strong>Decide before the tile appears.</strong> Hololive Mahjong gives you only 5 seconds per turn plus a 20-second reserve per hand (refilled each hand). Before each turn, ask: which tiles will I call, and what do I cut afterwards? If you can't name the discard, you usually shouldn't call. Set the auto-call button accordingly.
+a3abd5b7	<strong>Mind the seating.</strong> Calling pon on the player opposite skips the player on your left. Every time you pon, the player on your right gets an extra draw. So call less when the player on your right is the dealer or the leader.
+623cc67d	Practice A: concepts
+f091b2c8	Practice B: call or pass?
+1dc30585	Default: East 1, you are South (non-dealer), turn 6, even scores, unless stated otherwise. Choose an option. The feedback table shows shanten and ukeire for each choice, computed by ‹1›calls.js‹/1›, but the machine only measures <em>speed</em>. The answer also weighs value and yaku using the two rules above.
+6337f9b6	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 9: Melding judgement</em>, §9.1, §9.2 and §9.4 (pages 216–234). Skip §9.3 (kan) the first time. <br>‹2›The Practice B situations were written for this course from chapter 9's principles. All shanten and ukeire numbers are computed, not estimated.‹/2›
+8ab83bb2	<strong>Something unclear? Ask.</strong> For example "is it always right to pon the first dragon?" or "should this hand go for honitsu?". A screenshot of a moment when you hesitated to call in Hololive Mahjong is the best material. Share your Practice B score (e.g. "B: 7/10").
+554af4b4	Previous: ‹1›Lesson 4 · Push or fold‹/1› · Next: ‹2›Lesson 6 · Raising hand value‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+8bec412f	1. Remove a bad wait and reach tenpai
+908a2c26	call
+b6a58db2	If completing a kanchan/penchan gives tenpai at once, call, even with a cheap hand. A quick cheap win also cuts off someone else's expensive hand.
+ce751ebb	46p is stuck waiting for 5p
+63ea100c	Tenpai on a 2m, 5m ryanmen
+52ef7367	2. Improve the wait
+9de34723	An open hand already tenpai on a bad wait calls again to switch to a good one.
+5515df38	Waiting on a 6m kanchan. Someone cuts 5m
+55ee4b7f	Pon, cut 7m: now a 2m, 5m ryanmen
+73552d48	3. Lock in a yaku
+506e08ca	Call to secure ittsu or honitsu, even if you are only completing a ryanmen.
+572d0558	4p gives ittsu, 7p doesn't
+4c0380b5	Ittsu is locked in: you have a yaku, tenpai on 1m, 4m
+87b2d5ab	4. You hold a closed yakuhai triplet
+1b95b57d	calling is fine
+f5e5fc41	Those three tiles are both a yaku and three safe tiles against riichi. Even a cheap, slow hand may call, as long as the call moves it forward.
+08c780e6	The closed Hatsu triplet is your safety net
+b6133fca	If someone riichis, you still have three Hatsu to cut
+976d7595	You need a yaku
+f913e88c	the most common mistake
+425b76f0	An open hand without a yaku <em>can't ron and can't tsumo</em>. Common yaku for open hands: yakuhai, tanyao (Hololive Mahjong allows open tanyao), toitoi, honitsu.
+4626e4a9	Pon 5p, then tenpai on 3s, 6s
+3aefb523	Someone cuts 6s. You can't ron!
+2e0dfa8d	The tile you need
+f8fd636b	If the called triplet were Chun, you could ron
+538f421a	You lose safe tiles
+0bb00801	One call puts 3 tiles on the table and leaves 10 in hand. After three calls you have only 4 tiles to choose from against riichi (lesson 4).
+2c22f4a8	Closed: 13 tiles to find a way out
+bd4778a2	Two calls: 7 tiles
+c061d149	Three calls: 4 tiles, all dangerous
+62ab39e7	Take a tile from anyone and combine it with a pair in your hand to make a triplet.
+08a79efb	Someone cuts 5p and you have a pair of 5p
+8dabc7df	The discarded tile
+d2b3f8a9	Pon! The triplet lies face up on the table
+ef0238a4	Only from the <strong>player on your left</strong> (kamicha), to make a run.
+701cf3c6	The player on your left cuts 5m
+04bbc69b	Chii! The run 456m lies face up
+871619f5	Four of a kind. You draw a replacement tile and a new dora is revealed. Taking it from someone (minkan) opens your hand; drawing all four yourself (ankan) keeps it closed.
+46ea4062	You have three Chun and someone cuts the fourth
+f09736a8	Kan, then draw a replacement tile
+3aaf5b75	Replacement tile
+bf0d706f	Open hand and closed hand
+e0b780c0	A single pon, chii or minkan makes the hand open (鳴き). No calls means closed, and only a closed hand can riichi.
+6206c48b	Closed: you can riichi
+42fa169e	The same 13 tiles, but 234m was called: no riichi, no pinfu
+224daaa4	Some yaku lose 1 han when the hand is open: honitsu, sanshoku, ittsu, chanta.
+50e4603f	Closed honitsu: 3 han
+d053b802	Open honitsu: 2 han
+b6e23434	An opponent riichis. You are 1-shanten, cheap, all kanchan. What do you do?
+bbccede9	Fold and cut safe tiles
+1af0313c	Push on towards tenpai
+6cbbeb4a	Not tenpai + cheap + bad wait: all 3 fold conditions (lesson 4).
+c27c2e11	The riichi player has discarded 1p. Is 4p safe suji?
+e049a1d6	No, 7p hasn't been discarded
+a3b70408	Yes, 1p is in the discards
+23c7483a	4/5/6 need both sides: 4p needs 1p <em>and</em> 7p. Only 1p is half suji (lesson 4).
+e8cde4fa	Non-dealer, tenpai with ‹1/›, no dora. What do you do?
+0a59fbb2	Riichi right away
+49202388	Damaten and wait to improve
+9ce2ac45	Cheap hand, good ryanmen wait: riichi (lesson 3). Only expensive hands consider damaten.
+70ca8909	You pon South while seated North in the East round. Do you have a yaku?
+16bb6ecb	No, South isn't yakuhai here
+71068602	Yes, any wind is a yaku
+1d5287de	A wind is yakuhai only if it is the round wind (East in the East round) or your seat wind (North). Dragons are always yakuhai.
+3bf132ec	Closed honitsu is 3 han. How many when open?
+b06922b5	2 han (minus 1)
+4caf8d0b	3 han (unchanged)
+c567fc67	Honitsu, sanshoku, ittsu and chanta all have kuisagari: they lose 1 han when open.
+508f5c46	Whose tile can you chii?
+5df42f80	Only the player on the left
+7057fcd6	Any player at the table
+689c08b8	Chii only takes tiles from kamicha (the player right before you). Pon can take from anyone.
+357ecb1e	A riichi + tanyao + pinfu + iipeikou hand can chii for immediate tenpai, but drops to 1000 points. Turn 6.
+887319bb	Don't call, stay closed
+97b97b39	Call, tenpai comes first
+03509a8a	No-call rule 2: from 7700+ down to 1000. RB1 suggests staying closed until about turn 13.
+31d5fd3d	There are 2 unclaimed riichi sticks on the table. Your hand is cheap and calling speeds it up.
+9ca9758c	Calling is fine, the sticks pay
+d0b1765e	Don't call, it's too cheap
+c9a35ae7	Any win gives at least 1000 + 2000 (sticks) + 300 ≈ 3300, close to a 3900 hand. The exception in RB1 §9.2.5.
+3da85987	No dora in hand.
+d82fafb2	<p>After the call you are still 3-shanten, all kanchan, with only a 1000-point tanyao in sight: <strong>cheap and slow</strong>, no-call rule 1. Stay closed, and keep ‹1/› as a safe tile.</p>
+c4f25f1a	Dora: ‹1/› (you have 2).
+ac7f0a3f	<p>Still 2-shanten after the call, so the hand is slow. But it is heading for Haku + sanshoku 234 + dora: 3–4 han, <strong>up to 7700 even when open</strong> if you keep both 4s. An expensive hand may call even if slow.</p>
+7bd98930	No dora.
+d809f633	<p>A cheap hand (Hatsu, 1000), but after the call every remaining block is a ryanmen: <strong>fast</strong>. Cheap but fast may call. Cut ‹1/›, then trim one ryanmen later to get to five blocks.</p>
+0180d285	<p>Chii gives tenpai at once, but only a <strong>1000</strong> tanyao. Closed, the hand has riichi + tanyao + pinfu + iipeikou, about <strong>7700</strong>, and its 1-shanten ukeire is still wide (20 tiles). No-call rule 2. Only consider calling from about turn 13.</p>
+e70fde09	Turn 10. Dora: ‹1/›. You have 2 red fives.
+0aa21cb4	<p>After chii you are tenpai on a 2-5s ryanmen with tanyao + 2 reds + 1 dora = 4 han, <strong>7700</strong>. Closed could be worth more, but extra han add little at 7700 and it is already turn 10. Fast and expensive: call.</p>
+56680789	<p>Chii removes the 12p penchan and gives tenpai on a 6-9s ryanmen. It is only 1000 (Hatsu), but staying closed is 1-shanten with 12 tiles, likely ends in the 3p penchan wait, and is only riichi + Hatsu (about 2600). <strong>Removes a bad wait and reaches tenpai: call.</strong> Both ways to chii give the same wait.</p>
+167f4fcd	You have called pon on Hatsu. You are tenpai on a 3m kanchan.
+49839ad2	<p>Chii 5m with 4-6m, then cut ‹1/›: the wait goes from a 3m kanchan (4 tiles) to a <strong>6-9m</strong> ryanmen (8 tiles). An open tenpai hand should still call when it <strong>improves the wait</strong>. Note that chii with 6-7m changes nothing.</p>
+93edd90c	<p>Cheap and slow, so normally no call. But you hold a <strong>closed Chun triplet</strong>: 3 safe tiles against riichi. A call that moves the hand forward (2-shanten → 1-shanten) is fine.</p>
+fb424f60	The same hand, but now someone cuts 5s.
+4e4f9d5e	<p>Pon on 55s <strong>doesn't move the hand forward</strong>: still 2-shanten, and you lose your pair. The closed-yakuhai exception only applies when the call lowers shanten or improves the wait.</p>
+e11626f5	You are South in the East round: ‹1/› North isn't yakuhai.
+3fe2d66a	<p>The calculator says pon doubles your ukeire. But the open hand has <strong>no yaku</strong>: 1s and 9s make tanyao hard, and there is no yakuhai. Even at tenpai you couldn't ron. Stay closed so riichi can be your yaku.</p>
+273a2591	Lesson 6 · Raising hand value
+deb5ee48	‹1›← Course‹/1› · ‹2›Lesson 5‹/2› · ‹3›Reference: Hand value‹/3›
+2f843118	When to slow down a little for a bigger hand, and when not to.
+b341e7f0	~35 minutes · Review lessons 4–5 → score table (5 steps + calculator) → adding han → 5 score questions → 3 honitsu questions → 6 hands
+37a28ccb	The score table you need
+fc992be8	You don't have to calculate scores; the game does it. But you need a <em>feel</em> for what a hand is worth, to decide between slowing down and speeding up. We go step by step.
+7b3c45b1	Step 1 · Reading the table
+5191acac	Each row is a hand with that many <strong>han</strong> (yaku + dora). The two middle columns show what you <strong>receive on ron</strong> (winning on someone's discard; the discarder pays everything):
+f8d9a188	<strong>Non-dealer</strong>: you are not the dealer (3 hands out of 4).
+03d7ff8b	<strong>Dealer</strong>: you are the dealer (East seat). You receive <strong>1.5 times</strong> as much; in return, you pay double when someone else wins by tsumo.
+e3922250	Example: you are a non-dealer with riichi + pinfu + 1 dora = 3 han and ron the player opposite → they pay you <strong>3900</strong>.
+10b168ed	Non-dealer
+346e0739	Dealer
+39509b98	Gain from 1 more han
+8cb9ded9	+4000 (needs a full 6 han)
+f062a08f	+4000 (needs a full 8 han)
+2911035a	The last column is the <strong>difference from the row above</strong>: what exactly one more han gives you. It is the most important column for decisions.
+fd5db607	Step 2 · Why each han doubles, then stops
+cb535d85	Scores come from a number called <strong>base points</strong>:
+38611599	<strong>base points = fu × 2<sup>(han + 2)</sup></strong>, capped at <strong>2000</strong> (that cap is mangan)<br> Non-dealer ron = base × 4 · Dealer ron = × 6 · rounded up to the next hundred
+0c152458	Han is in the exponent of 2, so <strong>each extra han doubles the base points</strong>. But they are capped at 2000, so once you hit the cap extra han do nothing. With 30 fu:
+3fdd03ae	Rounded
+9c4e5950	30 × 128 = 3840 → <strong>capped at 2000</strong>
+39d45c97	As a picture (non-dealer, 30 fu):
+de82684b	Bar chart of points by han
+f53538c1	<strong>In Hololive Mahjong (your game):</strong> ranked rooms use <em>切り上げ満貫</em> (kiriage mangan): 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. Non-dealers get 8000 instead of 7700, dealers 12000 instead of 11600. So going from 3 to 4 han adds +4100, and from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding, as in Mahjong Soul) to show the doubling clearly; in Holojan, read 7700 as 8000 and 11600 as 12000.
+d700722c	The bar doubles with each han from 1 to 4, then barely moves from 4 to 5. After mangan, scores climb in fixed steps (haneman, baiman…) instead of doubling.
+e3f98046	Step 3 · What is fu, and where does 5200 come from?
+7bd65216	<strong>Fu</strong> are small points for the shape of the hand and how you won. Three common levels are enough:
+674f7422	The 40 fu row: 1300 · 2600 · <strong>5200</strong> · mangan. That is where the "5200 rule" of lesson 3 comes from.
+52e63b99	Note: 4 han 40 fu = 40 × 64 = 2560, over 2000, so it is already mangan. Hands with more fu hit the cap sooner.
+fbe91b9b	Step 4 · What about tsumo?
+ddc59d15	On tsumo the other three share the payment, for a total close to ron:
+3edd85f2	<strong>Non-dealer tsumo:</strong> the dealer pays base × 2, each non-dealer × 1. For 2 han 30 fu: dealer 1000, two non-dealers 500 each → 2000 in total.
+0b03a20c	<strong>Dealer tsumo:</strong> everyone pays base × 2. For 2 han 30 fu: 1000 each → 3000 in total.
+e9aacbc7	The winner also collects the riichi sticks on the table (1000 each) and 300 per honba (repeat counter).
+f3fd79a2	Step 5 · Using the table to decide
+397a6f2d	<strong>1–3 han:</strong> +1 han ≈ ×2 points. Worth losing a few ukeire tiles for (keep reds, aim for tanyao, riichi instead of dama).
+a26fc8fb	<strong>4 han (7700):</strong> +1 han is only +300. Go for speed, don't slow down for han; calling for tenpai is fine too (lesson 5).
+b71d56fd	<strong>5 han (mangan):</strong> you need a 6th han for +4000. Only worth it if it costs almost no speed.
+6c1359e5	Try it: score calculator
+52924584	Change the rule, han, fu, seat and win type to see the score and how it is computed. Try 4 han 30 fu under both rules.
+a651ead2	Rule
+d624b285	No rounding (Mahjong Soul)
+3ec439dd	You are
+3088706a	non-dealer
+243e3512	dealer
+c4652682	Where do extra han come from?
+1bc1ae3b	RB1 says it plainly: with red fives, chasing difficult yaku is no longer worth what it was. Riichi + dora + 1 red five already equals ryanpeikou (3 han) and is far easier.‹1›[RB1 ch.5]‹/1› From easiest to hardest:
+7d6162b0	Which block to drop ‹1›(RB1 §4.3)‹/1›
+dbc9b41d	With 6 blocks and one to drop, weigh 3 criteria together: <strong>efficiency</strong> (ukeire), <strong>value</strong> (han), <strong>safety</strong> (how dangerous the discards are).
+e6295662	If ukeire is equal, value decides. If it differs by a few tiles, choose value while the hand is cheap. If it differs a lot, choose speed.
+d8b3fa8a	Honitsu: when to go for it
+3845af9c	Honitsu is valuable because it is still 2 han when open and combines with yakuhai, toitoi and chanta. RB1 sets 2 conditions:‹1›[RB1 §5.4.1]‹/1›
+88811ed2	Conversely, if the hand is <em>already</em> ≥ 5200 without honitsu, keep efficiency and don't change direction.
+daf8681a	Practice A: points
+6f5070ea	Practice B: go for honitsu?
+ed48d529	East 1, you are South, turn 6.
+bd665cd8	Practice C: which tile do you cut?
+393a85ac	East 1, you are South, turn 5, nobody has riichi'd. The first five hands are about value: the ukeire calculator may rate tiles equal, or lean slightly to another, but the course answer counts han too. The last hand reviews lesson 1 and is graded purely on ukeire.
+14341350	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›: §4.3 <em>Selecting tile blocks</em> (pages 97–104) and chapter 5 <em>Pursuing yaku</em>, especially §5.3 (pinfu) and §5.4.1 (conditions for honitsu). Full score tables: chapter 6, §6.4. <br>‹2›To practice reading scores quickly: ‹3›Scoring Trainer‹/3›.‹/2›
+015e8a5c	<strong>Something unclear? Ask.</strong> For example "why does 4 to 5 han add almost nothing?" or "when can I cut a red five?". Please share your score, even one line like "A 4/5, B 3/3, C 4/6". Lesson 7 is the <strong>Yaku map</strong>, then Lesson 8 is <strong>Defense 2</strong>.
+6d355603	Previous: ‹1›Lesson 5 · Calling‹/1› · Next: ‹2›Lesson 7 · Yaku map‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+2ce3087f	k-hon
+7a271038	Both conditions met
+5ed4502b	go
+907706ec	<strong>1. Five blocks</strong> in one suit plus honors (or nearly). <strong>2. Another yaku alongside</strong>, usually a yakuhai pair.
+b8fd63dd	23p, 678p, 99p, Haku, Hatsu: five blocks
+39ee77f6	Honitsu + two yakuhai: reaches mangan
+43423af6	Honitsu alone
+88f4a6ec	don't go
+83831ec0	About 2000–2600, not worth the lost efficiency. Stay closed and riichi.
+c2a13c44	West and North are worthless for you
+9bcecde1	Equal ukeire: look at value and safety
+3595f889	Six blocks, one of two kanchan is spare. 57p keeps tanyao, 13p doesn't. And 1p is safer to discard later.
+79be9562	Two kanchan, 4 tiles each
+69b9ada8	Drop 13p: tanyao stays, and a 1 passes more easily
+c612bc45	+1, maybe more
+e0443605	A guaranteed han, plus chances for ippatsu, tsumo and ura-dora. That is why reaching tenpai usually matters more than chasing yaku.
+b9db39a0	A plain hand waiting on 6s, 9s
+5ef6e7c6	Riichi + pinfu + tsumo = 3 han out of nothing
+3bcc1148	2. Dora and red fives
+f0d1fc65	+1 per tile
+b35ee621	Keep them when ukeire is equal or only slightly worse.
+a9be9da6	Two 5p, one of them red. Which do you cut?
+8f974364	Always cut the plain one and keep the red
+7f2e190c	3. Tanyao and pinfu
+75708376	almost free
+c981894b	Between equal blocks, drop the one with a 1 or 9. When choosing a pair, avoid yakuhai: pinfu needs a valueless pair.
+eb109f26	Three ryanmen, one too many: 67m, 23s or 78s?
+e44935e2	23s waits on 1s, 4s; drawing 1s kills tanyao. Drop this one
+14df1e9a	+1 per triplet
+c4f8a6bd	A pair of dragons or a valued wind is a ticket to open your hand (lesson 5).
+adc9495c	Someone cuts Hatsu
+57338172	You have a yaku, the hand can run
+0e092c97	only when nearly there
+d88bd195	Go for them when about 2/3 of the shape is there. Don't dream too far.
+8b603001	Exactly 3s away from sanshoku 234: worth waiting
+5d02ab14	Only one run so far: don't chase
+8f2f6325	most common
+e903f6c7	Most open hands, and closed all-run hands with a ryanmen wait.
+d39c8ad4	Runs and a ryanmen: nothing adds fu
+4e2dacfa	closed ron
+e4ab2fa5	A closed ron with a bad wait (kanchan, penchan, tanki) or with a closed triplet.
+2cdf2506	Kanchan wait
+a7e1b381	Or one closed triplet
+f673acad	always
+524e5b70	Chiitoitsu, however you win.
+d31e218b	Seven pairs
+dad53f4f	You called pon on 5p; the hand isn't all 2–8 and has no yakuhai. At tenpai, can you ron?
+16cf31ea	No, an open hand with no yaku
+06180d3e	Yes, tenpai means you can ron
+e5f68761	A hand without yaku can't win. Dora is not a yaku (lesson 5).
+a6eef123	Whose tiles can you chii?
+af119444	Only the player on your left
+69949146	Whoever discarded the tile
+e71192b7	Chii only takes from kamicha. Pon can take from anyone (lesson 5).
+19d77fad	An opponent riichis. You are tenpai on a ryanmen with a 1000-point hand. Push or fold?
+cc809c81	Push: tenpai with a good wait
+b33f85f3	Fold: too cheap for the risk
+3c8aa894	2-out-of-3: tenpai + good wait is enough to push (lesson 4).
+2d955dcd	Non-dealer ron with 2 han 30 fu. How much?
+fa52ab01	2 han 30 fu = 2000. 2600 is the 40 fu value.
+4863800b	Riichi + pinfu + 1 red five (3 han). You draw one more dora. What is it worth now?
+ce41146f	8000, more than double
+48a1d020	5200, about 30% more
+70ca8b55	3 han 3900 → 4 han 30 fu: 7700 under standard rules, rounded up to an 8000 mangan in Hololive Mahjong. One han at this level more than doubles the score.
+b7cc6482	In Hololive Mahjong your hand is 4 han 30 fu. What does one more han do?
+45062e3b	Still 8000, nothing added
+2581c938	It becomes 16000, doubled
+5306d451	4 han 30 fu is already rounded up to mangan, and 5 han is mangan too. The extra han is useless, so go for speed.
+4ab1dbc6	Dealer ron with 3 han 30 fu. How much?
+d8e68f22	The dealer gets about 1.5 times the non-dealer score: 3900 × 1.5 ≈ 5800.
+08ace81c	A 1-han hand (riichi only). Give up 2 ukeire tiles to keep a chance at tanyao. Worth it?
+296e7da8	Yes: 1000 becomes 2000
+ed8b6f77	No: speed is everything
+4d696d5e	At 1–2 han, one more han doubles the points, while 2 ukeire tiles slow you down very little.
+a81e7b5b	West and North have no value for you. Go for honitsu with this hand?‹1/›
+95b1077a	No: it ends as plain honitsu
+cf1cf684	Yes: five pinzu blocks already
+dccd0760	Enough blocks but no other yaku: it easily ends as plain honitsu, about 2000–2600. Stay closed and riichi (RB1 §5.4.1, example Honitsu 2).
+6e88bf2f	Go for honitsu with this hand?‹1/›
+2edde449	Yes: blocks and two dragon pairs
+2e506393	No: there are man and sou tiles
+4d6a50be	Two dragon pairs are two valuable blocks, and with 234p, 67p, 99p that makes five. Honitsu + yakuhai easily reaches mangan. Drop 2m, 7s, 1s over time.
+7d6d66c9	You already have seat wind + Hatsu + 1 red five (about 5200), 1-shanten with two ryanmen. Break the off-suit ryanmen for honitsu?
+b23d141c	No: it is expensive enough
+5758a8d5	Yes: honitsu adds 2–3 han
+f2b1e93b	At ≥ 5200, keep efficiency. RB1 §5.4.1, example Honitsu 3.
+0f71f499	No dora in hand.
+7339cc3c	<p>Six blocks: drop 12m or 46p, and both have equal ukeire (12 tiles). Drop 12m: the hand becomes <strong>tanyao</strong> (+1 han), and the 46p kanchan can still become a ryanmen with 3p or 7p, which the 12m penchan can't.</p>
+aef50ff3	You have 1 red five, 5p.
+bac87b6e	<p>Three kanchan, and all five discards have equal ukeire. Keep 57p for the <strong>red five</strong>. Between 13m and 24s, drop 13m because of the 1m, keeping <strong>tanyao</strong>. Same ukeire, 2 more han.</p>
+27ae0d5e	<p>The calculator prefers cutting ‹1/› (29 tiles) because ‹2/› connects with 789p. But cutting 9p loses only 2 tiles (27) and keeps <strong>a guaranteed han</strong>, and a 5 is a good lone tile for building a block. For a cheap hand, 2 tiles for 1 han is worth it.</p>
+6bb31b78	You are South in the East round: ‹1/› North has no value, ‹2/› Haku does.
+bfed35a5	<p>The two honors have equal ukeire. All ryanmen, clearly a <strong>pinfu</strong> hand, but with no pair yet. A pair of North works for pinfu; a pair of Haku doesn't (a yakuhai pair kills pinfu). Cut Haku (RB1 §5.3, example Pinfu 4).</p>
+3d91874c	<p>Cutting ‹1/› or ‹2/› both leave 8 tiles. Keep 56s for <strong>sanshoku 567</strong> (you have 567m, and 57p waiting on 6p). Sanshoku adds 2 han to a closed hand.</p>
+04f7347d	Review of lesson 1.
+126c2402	<p>Five blocks: 234m, 56m, 345p, 77p, and 3568s, the fifth block with one spare. Cut 3s or 8s and keep the 56s ryanmen. There is no value choice here, so just maximize ukeire.</p>
+9652526c	‹1›Chiitoitsu is already 2 han. Choose 2 han or more.‹/1›
+0ec7594b	Reaches <strong>
+92d05c88	</strong>: fixed base points
+d1eec2b0	, above the 2000 cap.)
+dae2413e	, and 切り上げ満貫 rounds it up to mangan.)
+cc34f9c5	Base points =
+b241c482	Ron: the discarder pays <strong>
+4bc23e40	, rounded up to the hundred).
+5021a7d1	Tsumo: everyone pays
+e3dab9a8	→ total <strong>
+cbc2a838	Tsumo: the dealer pays
+1ab0b0e6	, each non-dealer pays
+6ae74133	Lesson 7 · Yaku map
+3e25f97d	‹1›← Course‹/1› · ‹2›Lesson 6‹/2› · ‹3›Reference: All yaku‹/3›
+bc6a1663	There are over 40 yaku, but only about 10 decide most winning hands. Learn them in the right order.
+b9f9c27a	~30 minutes · Review lessons 5–6 → 3 groups of yaku → name the yaku in 9 hands → choose a direction for 3 hands
+e2b2307b	Recap: what is a yaku?
+dfbf78b5	A <strong>yaku</strong> is what allows you to win. A hand needs <em>at least one yaku</em> to ron or tsumo. Dora and red fives make a hand more expensive, but they are <strong>not yaku</strong>: a hand with 5 dora and no yaku still can't win.
+5b2d7066	A closed hand always has a "backup yaku": calling <strong>riichi</strong>. An open hand doesn't, so before any pon/chii you must know where your yaku comes from (lesson 5).
+19d9da81	Group 1 · The backbone: learn these now
+46d2ad56	Riichi, tanyao, pinfu and yakuhai appear in most winning hands. For open hands, data from Tenhou's Houou room shows about <strong>64%</strong> have yakuhai and about <strong>28%</strong> have tanyao: these two are almost the only "tickets" for opening a hand.‹1›[Path of Houou]‹/1›
+7fc1390a	Condition
+76d0d177	1 · closed only
+9ff0ced4	Closed tenpai, bet 1000 and declare
+d71adb02	Closed hand that draws its own winning tile
+b0c895f8	1 · closed/open
+4a3ed4d8	Only tiles 2–8, no 1s, 9s or honors
+5f4edf89	4 runs + a valueless pair + a ryanmen win
+0da36696	1 per triplet
+5a053844	A triplet of dragons, the round wind, or your seat wind
+bdb5f3d7	Round wind: East in the East round, South in the South round. Seat wind: East if you are the dealer; the next player is South, then West, North. For the dealer in the East round, East is <em>double</em> (2 han).
+96ff84b8	Group 2 · Follow when the hand suggests it
+a71a965e	Don't chase these from the start. Follow them when about 2/3 of the shape is already there (lesson 6).
+0800cfbe	Closed / open
+b54dc279	Two identical runs
+aa85eff3	The same run in all three suits
+da65258c	123-456-789 in one suit
+8e3058c7	One suit + honors
+f03fd332	Four triplets
+07a0b7ec	Seven different pairs
+51817fa0	Every set and the pair contain a 1, 9 or honor
+0fb9d4b1	Signs that you should follow
+f6b8d70b	Group 3 · Take them if they come
+e7d97b54	Don't build towards these yaku. Just know they exist so you don't miss them.
+339cc62d	Luck or timing
+c843c11c	Rare
+b3fe9a2c	32000 points, 48000 for the dealer. Don't chase them unless you start with 2 dragon triplets or 9 kinds of 1/9/honor tiles.
+aad81f44	The full group 3 table (with han and example hands) is in the ‹1›yaku reference‹/1›.
+a813ff63	Practice A: which yaku does this hand have?
+8457963a	Default: East 1, you are South (seat wind South). Hands are split into sets for easy reading. Called sets (pon/chii) always come last and are mentioned in the question.
+cf0262cc	Practice B: which direction?
+d7f900d4	<strong>Main source</strong> ‹1›riichi.wiki — List of yaku‹/1›: the full list with examples. Read groups 1 and 2 carefully, skim group 3. <br>‹2›Yaku strategy: ‹3›Riichi Book 1‹/3›, chapter 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Yaku rates in open hands: ‹4›Path of Houou — Yaku rates by hand type‹/4›.‹/2›
+76c24c23	<strong>Something unclear? Ask.</strong> For example "why does pinfu need a ryanmen wait?" or "does this hand have chanta?". Tip: hover over (or tap) any yaku name in the course to see its definition. Lesson 8 is <strong>Defense 2</strong>.
+a350fb34	Previous: ‹1›Lesson 6 · Raising hand value‹/1› · Next: ‹2›Lesson 8 · Defense 2‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+f2007997	One of every 1, 9 and honor, plus one duplicate.
+13b5ab67	Four closed triplets.
+8bf25d10	Three dragon triplets.
+9651706f	All honors.
+6bb882e6	All green tiles: 2, 3, 4, 6, 8 of sou and Hatsu.
+fc97a08f	All 1s and 9s.
+b35a196d	1112345678999 in one suit, plus any tile of that suit.
+d2a6bca0	Three wind triplets and a pair of the fourth, or all four wind triplets.
+06f74a0c	Four kans.
+07a98161	The dealer is dealt a winning hand (tenhou), or a non-dealer wins on their very first draw before any call (chiihou).
+f259bd59	Any shape works, as long as you win on the first turn
+8e3b5b96	Three closed triplets, all self-drawn. The remaining set can be anything.
+414e371f	Two dragon triplets and a pair of the third.
+2a78f175	The same triplet in all three suits.
+0c569efd	Only 1s, 9s and honors. Always comes with toitoi or chiitoitsu.
+f3d9aa7f	Three kans.
+c71678fe	3 han, 2 open
+c685196e	Every block has a 1 or 9, and no honors.
+c0c213dd	3 han, closed only
+64316a93	Iipeikou twice.
+e94e8a20	6 han, 5 open
+9ebe2079	A single suit, no honors.
+67803057	Win within one go-around after riichi, with no calls in between.
+f2f38f81	Turn 7: riichi, waiting on 6s, 9s
+d63e4c57	Within that go-around someone cuts 6s. Ippatsu!
+77823546	Riichi on your very first turn, before any call. Replaces the normal 1-han riichi.
+85d713f4	Just dealt, and already tenpai
+4fec0901	Cut East on turn 1 and riichi
+87ca9b73	Draw the winning tile as the <strong>very last tile</strong> of the wall.
+c3ad3a14	Last tile of the wall
+fd72e4f3	One tile left in the wall, and it's your turn
+ed3e269e	Tsumo on the last tile
+2e3ee857	Ron on the <strong>very last discard</strong> of the hand. That is why the final discard must be as safe as possible.
+128331ee	Last discard of the hand
+c93e0da3	The wall is empty. The last player must discard
+05b9eafc	Ron on that tile
+ab3e6d8a	Declare a kan and win on the replacement tile.
+194938b0	Tenpai, holding all four 5p
+dc465817	Declare kan and draw a replacement
+0e3bf25d	The replacement is the winning tile
+210cdf4d	An opponent has called pon and now adds the fourth tile for a kan. If that is your winning tile, you can ron it, even though it isn't a discard.
+2812f738	Opponent's pon
+f07aed59	They try to add
+5be2ab33	You wait on 6s, but they hold three
+21ac6e2c	They draw the fourth and call kan. Ron!
+ed823bba	When 2 of the 3 runs are there and the third has started.
+a425ebc2	Two 345 runs done, 4s missing
+d5a7d469	One suit plus honors make up about 9–10 tiles, and you have a yakuhai pair.
+715a0b17	10 sou and honor tiles
+846ae7e3	A few turns later: honitsu + Haku
+48a88c92	When you have 5 or more pairs and the rest is scattered.
+c508bdb5	Five pairs, three lone tiles
+1fb24551	When you have many pairs and have already called pon once or twice.
+995ae319	Two pairs left: either one wins
+88bf1325	East round, you are South
+1dc624ad	The round wind is East (for everyone), your seat wind is South (just you). West and North are worthless for you.
+151ffcf2	1 han per triplet
+dea3138d	East round, you are the dealer
+b6d349ae	East is both the round wind and your seat wind.
+1bd9156f	One triplet, 2 han (double)
+01ed5f35	can't ron
+9f339843	Closed but no riichi, with 1m and 9p and a kanchan wait. When someone cuts 7s you can only watch.
+0550c612	Dora 5s: three han, no yaku at all
+e7599f77	Can't ron
+dc0bc3b7	Someone cuts
+e54a93ac	can ron
+4239437d	The cheapest hand can still win, as long as it has a yaku.
+5686f505	Hatsu already called
+83dbd68b	Ron, 1000 points
+34b5bc68	Your hand has 3 han. What does 1 more han do to the score (non-dealer)?
+d8953816	From 3900 to 8000
+bdf74aa9	From 3900 to 5200
+86962364	1–4 han: each han nearly doubles the score. Hololive Mahjong also rounds 4 han 30 fu up to 8000 (lesson 6).
+1814f3d6	A cheap hand, still 2-shanten with kanchan after the call. Should you pon?
+96e38185	No: cheap and slow
+17b947cc	Yes: calling is faster
+9ff9366e	No-call rule 1 (lesson 5).
+5f57c61e	Two lone honors with equal ukeire: Haku and North (you are South, East round). A pinfu hand with no pair yet. Which do you cut?
+b3aeeeed	Haku, it can't be a pinfu pair
+2e75d43a	North, because it has no value
+f60b47a2	A pinfu pair can't be a valued one (lesson 6, RB1 §5.3).
+73fce0a7	Closed hand, riichi declared, ron on ‹1/› (waiting with 34m).‹2/›
+5b4a3af6	Pinfu holds: 4 runs, a valueless 99p pair, a ryanmen win. No tanyao because the pair is 9p.
+7e174474	Haku called, ron.‹1/›
+35fcf8f7	Only yakuhai (Haku)
+b762440d	With a Haku triplet there can't be tanyao. 1 han.
+c4236501	Chii on 345m, ron.‹1/›
+641ba40e	Tanyao (open), 1 han
+725cebcb	No yaku at all
+ab23ef93	Every tile is 2–8: tanyao. Hololive Mahjong allows open tanyao (喰いタン あり).
+851717fb	Closed hand, no riichi, draws ‹1/› (single wait on 2p).‹2/›
+89f22eb8	Only ittsu, 2 han
+f85f9df0	Closed ittsu 2 han + menzen tsumo 1 han. No pinfu because of the single wait (tanki).
+0afffcee	Chii on 234p, ron. How many han?‹1/›
+f49be98b	1 han (open sanshoku)
+73ff464f	Sanshoku loses 1 han when open. The pair of East is the round wind, but only a yakuhai <em>triplet</em> gives han, not a pair.
+c5e702a8	Hatsu called, ron.‹1/›
+1bfadb78	Honitsu + Hatsu, 3 han
+854c00aa	Chinitsu + Hatsu, 6 han
+e972933c	One suit (pinzu) + honors (Hatsu) is honitsu, 2 han when open, plus 1 han for Hatsu. Chinitsu can't contain honors.
+0f541658	Closed hand, riichi declared, ron.‹1/›
+5d451c41	Riichi with no other yaku
+5b5126cd	Seven different pairs: chiitoitsu, 2 han. The one regular exception to 4 sets + 1 pair.
+6173f7b5	Closed hand, damaten (no riichi), 3 dora. Someone cuts ‹1/›.‹2/›
+83ba13f2	You can't ron: there is no yaku
+a827af3a	You can ron: 3 dora is 3 han
+2b577887	Dora is not a yaku. Closed without riichi, no tanyao (1m, 9p), no pinfu (kanchan wait): no yaku. Tsumo would work (menzen tsumo).
+80c4e7d8	Pon on 2m and 8p, ron on ‹1/› (3s/4s shanpon wait).‹2/›
+dc71b395	Toitoi + Chun, 3 han
+b4b3f22a	Only Chun, 1 han
+0628977f	Four triplets: toitoi, 2 han even when open. The closed Chun triplet is yakuhai, +1 han.
+dbc402ab	Early in the hand, which direction?‹1/›
+061b044d	Stay closed: riichi + tanyao/pinfu
+70b2874e	Open early for a fast tenpai
+5c1ba106	All 2–8 ryanmen: a natural riichi + tanyao + pinfu hand. Opening loses pinfu and riichi and leaves a 1-han tanyao.
+c51b3b18	Which direction for this hand?‹1/›
+1b0a8a9b	Pon dragons, pinzu honitsu
+51e6e9ab	Stay closed, wait to riichi
+979e8f53	Two dragon pairs are two yakuhai tickets. Pinzu already has 234p, 57p, 9p: honitsu + yakuhai easily reaches mangan. Drop 2m, 8m, 1s, 4z over time.
+d262ba41	Standard hand, keep 6s 8m
+23c458cd	You have 5 pairs and the rest is scattered: chiitoitsu is only 1-shanten. When choosing a single wait, honors are usually good because opponents tend to discard them.
+57ba4615	Lesson 8 · Defense 2
+fcac60f5	‹1›← Course‹/1› · ‹2›Lesson 7‹/2› · ‹3›Reference: Defense‹/3›
+769999c2	Lesson 8 · Defense 2: kabe, weaving, open hands
+1aa91978	No genbutsu and no suji left: what do you cut? When can you push halfway? And how do you tell if an open hand is tenpai, or expensive?
+1a7beb22	~35 minutes · Review lessons 4–7 → kabe &amp; one-chance → 6 safe-tile situations → weaving → open hands → 8 open-hand questions
+a291b707	Lesson 4 gave you two tools: genbutsu and suji. In real games you often run out of both. This lesson adds a third tool (<strong>kabe</strong>, based on the tiles <em>you can see</em>), a way to <strong>push with limits</strong> instead of all-in or all-out, and how to read <strong>open hands</strong>.
+00a9ec25	Open hands are common in Hololive Mahjong because ranked rooms allow open tanyao and use 3 red fives. Kiriage mangan also turns an open 4 han 30 fu hand into 8000 (Lesson 6). Someone with a dragon pon and a red five may be more expensive than you think.
+86d91e8f	Part 1 · Kabe
+af71f66d	The idea
+e63c55e9	A ryanmen is two adjacent tiles, such as ‹1/› waiting on 1s–4s. If all 4 copies of ‹2/› are visible, nobody can hold a 3s, so <strong>nobody has a 23s ryanmen</strong>, and nobody has 34s either. As a result:
+05e7d456	‹1/› only loses to a 23s ryanmen, which no longer exists, so 1s is no-chance.
+65a56de5	‹1/› only loses to a 34s ryanmen (2–5s), which doesn't exist either, so 2s is no-chance.
+55b34f0e	Unlike suji, kabe <strong>doesn't depend on what that player has discarded</strong>. It holds against all three opponents at once.‹1›[RB1 §8.2.3]‹/1›
+3a527dfb	Which kabe makes which tiles safe?
+cc1e43ff	All 4 visible
+7b72f3ce	The pattern: a kabe protects the tiles outside it (towards 1 or 9), never more than two steps away.
+a8d61157	<strong>The 5 trap:</strong> with all 4 copies of ‹1/› visible, 3m and 7m are no-chance, but ‹2/› and ‹3/› are <em>not</em> safe. 4m still loses to a 23m ryanmen (1–4m), and 6m to a 78m ryanmen.<br> <strong>The 4 trap:</strong> with all four 4s visible, 1 is no safer, because a 23 ryanmen (1–4) is still possible.
+1e3e8ae1	Combining kabe with suji
+6bf002ae	4/5/6 lose to two ryanmen, so both sides must be blocked. Either suji or kabe can block a side. Example: all 4 copies of ‹1/› are visible (no 23m ryanmen, so no 1–4m wait) and the riichi player has discarded ‹2/› (no 4–7m wait). Then ‹3/› is no-chance.‹4›[RB1 §8.2.3]‹/4›
+bd3d7414	No-chance is not perfectly safe
+54f3b3f2	Kabe only blocks <em>ryanmen</em>. Shanpon and tanki waits on a no-chance tile are still possible. Against <strong>toitoi</strong> or <strong>chiitoitsu</strong> (all shanpon/tanki waits), kabe is almost useless.‹1›[riichi.wiki]‹/1›
+be99bcc5	If you only see 3 copies, one is still out there, maybe in the riichi player's hand. How far to trust it depends on two things:‹1›[RB1 §8.2.3]‹/1›
+622c55f6	<strong>Kabe order</strong> (RB1): no-chance &gt; double one-chance &gt; one-chance (early) &gt; one-chance (late) ≈ an ordinary non-suji tile.
+50608759	The full safety table (RB1 table 8.5)
+4bccf0b9	Suji 4/5/6 (both sides) · <strong>no-chance</strong>
+325d2a6b	Suji 3/7 · <strong>one-chance (early/mid hand)</strong>
+24426dfa	<strong>One-chance (late)</strong>
+808161a9	Non-suji 2/8 · 3/7 · 4/5/6
+7b9377a7	Highlighted rows are new since Lesson 4.
+73a40ee3	Practice A · Kabe on the table
+49f98555	You have decided to fold. This time count <strong>every visible tile</strong>: the riichi player's discards, other players' discards, the dora indicator, called sets, and your own hand. Graded with the table above.
+9c24b82c	Part 2 · Weaving: pushing with limits
+412c9973	The 2-out-of-3 rule from Lesson 4 answers <em>do I want to push?</em>. The table below answers <em>how far?</em>. You keep building, but only discard within the limit. If the tile you need to cut is more dangerous than that, switch to a safe tile, even if it breaks the hand. That is mawashi-uchi.
+33ac2b47	Limits against riichi ‹1›(RB1 §8.3)‹/1›
+e1a4c0ff	You may cut down to rank
+21f443e7	Anything, following the 2-out-of-3 rule. Rank D tiles only with a really good wait and a really high score.
+033de91c	C or safer. Rank D only with a guaranteed mangan.
+53344881	2-shanten or worse
+7b79370a	B or safer
+6bbd5a6c	Can't meet these
+7acafa9b	Full betaori
+78fb2b70	Example: you are 1-shanten and the spare tile is a non-suji ‹1/› (rank C): you may cut it and keep the hand. Next turn the spare is a non-suji ‹2/› (rank DD) and the hand is only worth about 2000. That is over the limit, so hold the 5s and cut a safe tile.
+afd0cbc6	The later it is, the more you defend
+651a5c78	Early on, the riichi player's discards are short, so almost every suji is still "alive". RB1's example: after an early riichi, 16 of 18 suji are alive. If they have a ryanmen wait, the chance that your ordinary tile hits exactly that wait is only about 1/16. Late in the hand, with only 2 suji alive, it rises to 50%. Also, a 1-shanten hand on turn 15 will rarely reach tenpai. So fold earlier late in the hand.‹1›[RB1 §8.3.2]‹/1›
+10c12d3a	Stuck: no safe tiles left
+f1adfb1e	Source for the three tips:‹1›[RB1 §8.3.1]‹/1›
+524b7e51	Reaching tenpai after someone's riichi
+214428d5	If you weave and reach tenpai, apply the 2-out-of-3 rule again. If you can push with a closed hand, you usually riichi (<strong>oikake</strong>, a chasing riichi), following the riichi rule from Lesson 3. Riichi adds 1 han and ura-dora, and you weren't going to change the hand anyway.
+530c5d54	Practice B · How far can you push?
+1f0076c7	Part 3 · Defending against open hands
+7ccd0cff	An open hand doesn't announce tenpai the way riichi does. In return, its called sets show part of the hand, so you can often estimate its value.
+f10f7fad	Treat an open hand as tenpai when ‹1›(RB1 §8.4.1)‹/1›
+049fd7e8	It has called <strong>3 or more sets</strong>.
+97dd9b9c	It is going for honitsu/chinitsu and starts <strong>discarding that very suit</strong>.
+40016fb7	It keeps <strong>discarding the tile it just drew</strong> (the hand isn't changing).
+2311401c	Expensive or cheap?
+93f2195a	Which tiles are dangerous against open hands?
+794d968d	The discard right after a chii
+45f19358	Assume the opponent had a good 1-shanten hand before calling. The tile they cut <em>right after</em> their last call says a lot about the wait:‹1›[RB1 §8.4.4]‹/1›
+f0511379	They call
+c7fc7458	Then discard
+4d2aa7e6	Read
+4612eef0	<strong>The same suit</strong> as the chii
+b18aff19	Around that discard is <strong>fairly safe</strong>
+f320c291	<strong>A different suit</strong>
+2b8de0a9	Around that discard is <strong>very dangerous</strong> (nearby suji and kanchan)
+2520d8c4	Anything
+8aec48eb	Nothing to read
+cad24db0	Why? When someone chiis and cuts a different suit, that tile has usually just been split off a block. The rest of the block, right next to the discard, is their wait.
+25d10e01	Practice C · Reading open hands
+ae63bc8f	Tips for Hololive Mahjong's 5-second clock
+20678264	You have only 5 seconds per turn plus a 20-second reserve, so against riichi check in exactly this order:
+fcc51912	An honor with ≥ 2 out?
+006b64ea	Suji 1/9, or no-chance (are all 4 of some number visible)?
+7871f6a6	An honor with 1 out, suji 4/5/6, suji 2/8?
+6e7868f4	Nothing left: cut from a pair/triplet, 1s and 9s first.
+67ce7ed4	Counting kabe takes the longest, so do it before your turn: whenever someone calls pon or kan, note how many copies of that number are visible.
+adfa42db	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, <em>Chapter 8</em>: §8.2.3 kabe (pages 198–201), §8.2.4 table 8.5, §8.3 defense against riichi (pages 204–207), §8.4 defense against open hands (pages 208–214). <br>‹2›Further reading: ‹3›riichi.wiki — Kabe‹/3› (kabe table and double one-chance), ‹4›riichi.wiki — Defense‹/4› (deal-in rates by tile type; mawashi-uchi).‹/2›
+fd698855	<strong>From this lesson on: bring real games.</strong> Next time you face a riichi in Hololive Mahjong, take a screenshot showing all discards and your hand, and send it. We will count kabe and choose the tile together. Two more things help me set the pace: your scores so far, and a picture of the game's rank list (段位).
+5976bd6a	Previous: ‹1›Lesson 7 · Yaku map‹/1› · Next: ‹2›Lesson 9 · Reading discards‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+1cf73c55	Against honitsu
+d86d0d4a	Avoid that suit and live honors. Other suits are much safer.
+6009d15c	They called
+d1d29d5f	Gold outline: fine to cut. Red outline: don't
+c091cda8	Against toitoi
+914cb8e8	Suji and kabe are <strong>useless</strong>. Live tiles (none visible yet) are the most dangerous, especially yakuhai. Tiles with 2–3 copies visible are safer.
+8dd3b054	Two 5p are out. No Chun or 6m seen yet
+3cc777b4	A rushed hand hiding dora
+968e14da	Someone who chiis a ryanmen early usually has a reason, such as holding a dora pair.
+3a4fc082	Chii on turn 3
+022bb8db	What they might be holding
+76b34d1e	Dora 9m: watch out
+d543f027	Pon on dora, or a red five
+a200274a	expensive
+80cc6df4	A dora pon is already 3 han, so with a yaku it is at least 4.
+07bd3a77	Dora 8p: Hatsu + 3 dora = mangan
+4542375c	Open honitsu + yakuhai is already 3 han; one dora makes mangan thanks to kiriage.
+70f5310d	Not a single sou in the discards
+07514def	Their discards
+6ed20658	The dealer pons East
+f3068b71	In the East round, East is 2 han for the dealer. With a red five that is 3 han = 5800.
+90c27608	At least 5800
+86e01613	Tanyao with every dora accounted for
+aa4f77b7	cheap
+c0441a97	1000–2000. No need to fold, just avoid the most dangerous tiles.
+7acc13e1	Two red fives and a pair of dora 8s are in your hand: what do they have left?
+636a40af	Cut from a pair or triplet
+5afffc5e	If the first one passes, the second becomes genbutsu: one or two more safe turns.
+312a909b	Nothing is certain. Try one 8m
+36615ba4	Nobody rons: a safe tile is ready for next turn
+80686f2f	Prefer 1s and 9s
+16a9ab5d	A 1 or 9 never loses to tanyao. Avoid dora and the tiles next to it.
+6cde76c0	Dora 5s: 9m first, 4s and 5s last
+c3da8930	the outside
+8364369b	If they cut 3s very early, 1s and 2s are less dangerous: with 12s or 23s they wouldn't have cut 3s. A hint, not a guarantee.
+acd2d231	3s on turn 2: 1s, 2s are fairly safe
+f7125437	Counting live suji
+f6f04c74	There are 18 suji in total (6 per suit). Each riichi-player discard kills one or two. The longer the discards, the more their wait is squeezed into the few left.
+a9e7d1b5	Turn 3: 15 / 18 suji alive
+f82c40ff	Turn 14: only 2 / 18 left
+577db991	Which turn?
+38cc3aa4	Early and mid hand it is fairly reliable. Late, when everyone has folded and the fourth copy still hasn't appeared, it is probably in the riichi player's hand.
+98973edf	Visible
+a1b5a46f	The tile you want to cut
+40eecad4	Turn 6: cutting 7p is fine (BB+)
+d986f0f6	Turn 15, the last 6p still unseen: drops to CC
+fa8845b2	Who knows?
+778379fe	Three copies <em>in your own hand</em> are known only to you, so trust them more. If all three are in the discards, the riichi player sees them too, and is more likely to riichi because the wait looks safe.
+7412b168	Your own secret: trust it
+05ce9542	Everyone can see it: trust it less
+e6f94bc5	In the discards
+ab467f7d	Two neighboring numbers each have 3 copies visible. The opponent needs the last copy of <em>both</em>, so it is safer than plain one-chance.
+16274d11	To win on 1p they need the last 2p and the last 3p
+1bdadd65	All four 3s are visible, yet 2s still hits
+d9d4e4c8	Shanpon and tanki don't need a 3s.
+09c5a9f3	Opponent's hand
+128c929b	Shanpon wait on 2s and 9s
+fac6dc86	Ron, even though 2s is no-chance
+3a156699	Visible tiles
+a52a8faa	Every tile whose location you know: all discards, your hand, the dora indicator, and called sets.
+04f535a7	One in the discards, one in a called set, one in your hand, one as the indicator: all four 3s
+de0548ca	Discards
+82b5fb79	Opponent's chii
+2d8bed46	壁, the wall
+a1a7825b	All 4 copies of a number are among the visible tiles.
+4f1d8503	Nobody has a 3s left to use
+e50b8665	No-chance: all 4 copies seen, so no ryanmen can win on the neighboring tiles. One-chance: only 3 seen, an opponent may still hold the fourth.
+40efd396	1s and 2s are no-chance
+80f611d7	Safer
+9617bce1	1s and 2s are only one-chance
+6eccc589	A little safer
+a934e0ab	回し打ち, weaving
+019e13e8	Still trying for tenpai, but only cutting tiles that are safe enough.
+c5cb4bf2	5m is spare, but very dangerous
+7e65d2cf	Cut 3s (suji) instead. Slower, but still alive
+2deafbad	How the wall goes up
+7896ccc3	Blocks an opponent could have
+72bcd975	On the table
+09f144eb	Two scary blocks
+30ffde6b	1s only fears a 23s ryanmen. 2s only fears a 34s ryanmen. Both need a 3s.
+eeae8758	All four 3s are visible
+2b0c2a68	Two on the table, two in your hand. Opponents have no 3s to use, so both blocks fall apart.
+848b6a20	1s and 2s become no-chance
+4932a241	It doesn't matter who discarded what. This wall holds against all three opponents.
+77c610e8	Try the 5 wall
+1d42e382	All four 5m are visible. Which tile in your hand is no-chance?
+39704f18	4m still loses to 23m, 6m still loses to 78m. 5m loses to 34m and 67m.
+be4659e9	Correct: 7m
+8018de7c	7m only fears a 56m ryanmen, and there are no 5m left. The 5 wall saves 3 and 7, not 4 and 6.
+2f718afa	Gold dots show how many copies are visible. Click a tile to reveal one more.
+b091e479	3s wall
+cab3c291	All four 3s are visible: 1s and 2s turn green.
+b2d45127	5m wall
+79780c1a	The 5m wall saves 3m and 7m. 4m and 6m stay red.
+8e7aaf6e	3m wall + 7m suji
+ceb19c5d	4m is blocked on both sides: the 3m wall below, genbutsu 7m above.
+82a7b1ff	Only 3 visible. Click Late hand to see 7p and 8p lose value.
+81f53435	2p and 3p each have 3 visible: 1p is safer than plain one-chance.
+b2ef468f	Peeking at an opponent's hand when they chii
+22a12065	In a real game you only see the called set and the discard. Here the whole hand is face up, so you can see why this reading works.
+a30969bc	Tiles they need
+59783e2b	Tile they just cut
+87687f00	A good 1-shanten
+9859aa68	They called Chun, hold 35p missing 4p, and a 677s cluster.
+f4594c81	Someone cuts 4p
+ec5b4d10	Exactly what they need.
+7fa935f0	Chii, then cut 7s
+77300a1f	7s is a different suit from the chii. It has just left the 677s cluster.
+4b3881e5	The wait is right next to 7s
+c9ce433b	The remaining 67s waits on 5s and 8s. When a chii is followed by a different suit, avoid the area around that tile.
+59929f4b	The opposite case
+6e79fb45	This time the support tile is in the pin cluster: 355p.
+cefaf046	Chii, then cut 5p
+601a7d7a	Same suit as the chii: the pin block is finished, so around 5p is fairly safe. The real wait is elsewhere.
+94f3f850	Hololive Mahjong, non-dealer ron with 4 han 30 fu. How many points?
+bdfe65a6	Holojan uses kiriage: 4 han 30 fu and 3 han 60 fu are rounded up to mangan (lesson 6).
+1181779d	Open hand (chii on 234m), 2 dora, a 99p pair. Can you ron?‹1/›
+128a39db	No: there is no yaku
+fc03b0f0	Yes: 2 dora makes 2 han
+48dd9ccf	9p rules out tanyao; an open hand has no riichi or pinfu. Dora is not a yaku (lesson 7).
+4d80d658	The riichi player has discarded ‹1/›. Is ‹2/› suji?
+f4258ad3	Only half: 4–7p is still open
+644c16a1	Yes, as safe as suji 1/9
+b7dbf4f4	4/5/6 need both ends (1p and 7p) as genbutsu. Without 7p it is still rank DD (lesson 4).
+012a84a6	Turn 6. You hold a pair of 3s; others have discarded two 3s.
+25e0a723	<p>All 4 copies of ‹1/›: 2 in your hand, 2 in the discards. Nobody has a 34s ryanmen, so ‹2/› is no-chance (rank A), safer than a Chun nobody has discarded (BB-). Note that 3s itself is <em>not</em> safe: a 45s ryanmen still wins on it (3–6s).</p>
+ef7c8c31	Turn 6. You hold a pair of 5m; others have discarded two 5m.
+479e87e4	<p>All 4 copies of ‹1/›: 2 in your hand, 2 in the discards. A 5 kabe only protects <strong>3 and 7</strong>, so ‹2/› is no-chance. ‹3/› is the trap: a 23m ryanmen (1–4m) is still possible.</p>
+efbeff52	Turn 6. The dora indicator is 6p.
+ff779828	<p>3 copies of ‹1/› are visible (2 discards, 1 indicator): one-chance. The riichi player may still hold the fourth, but early on ‹2/›/‹3/› (BB+) are still safer than an honor nobody has discarded (BB-).</p>
+a456810b	Turn 15, late in the hand. The other three have all folded, and the fourth 6p still hasn't appeared.
+f91d1e34	<p>Still 6p one-chance as before, but now it is late. Everyone has folded and the last 6p hasn't shown up, so it is probably in the riichi player's hand. One-chance drops to CC. An honor nobody has discarded (BB-) and even the non-suji 9p (B) are now safer than 7p/8p.</p>
+8219c721	Turn 6.
+aab15676	<p>‹1/› loses to two ryanmen: 23m (1–4m) and 56m (4–7m). All four 3m block the lower side, and 7m is genbutsu and blocks the upper side. With both sides blocked, 4m is no-chance (rank A). Neither suji nor kabe alone would be enough.</p>
+1d10530a	Turn 7. The player opposite has called pon on 8s.
+7c291616	<p>Called sets are visible tiles too: the 888s pon plus one discarded 8s makes 4. Nobody has a 78s ryanmen, so ‹1/› is a no-chance 1/9 (AA), safer even than Hatsu with 1 out (A+).</p>
+af6f4451	Riichi on turn 8. You are 1-shanten, about 2000 points, and the spare tile is a non-suji ‹1/›. What do you do?
+7dd7fd6d	Hold 5s, cut a safe tile
+655ac83a	Cut 5s to keep the hand
+e7820b9c	A non-suji 5s is rank DD. At 1-shanten you may only go down to rank C; rank D needs a guaranteed mangan.
+860a9a8a	Riichi on turn 7. You are 1-shanten with a guaranteed mangan, and the spare tile is a non-suji ‹1/›.
+8495861b	Cut 4m
+a7acfcf5	The exception in RB1 §8.3: a 1-shanten hand with a guaranteed mangan may cut even rank D tiles.
+7ab0a169	You are 1-shanten with good shapes, and the spare is a non-suji ‹1/› (rank C).
+7078de25	Cut 8p and keep building
+902fb0c0	Break up, cut a safe tile
+ecd12c8b	1-shanten may go down to rank C. This is weaving: still attacking, with a limit.
+09b6a8fc	You are 2-shanten and the spare is a non-suji ‹1/› (rank C).
+8705ef8c	Don't, choose a safer tile
+3a15c8ba	Cut it, it's still early
+08985489	2-shanten may only go down to rank B (non-suji 1/9). A non-suji 2s is rank C, over the limit.
+73ea6ec0	The same non-suji 4m, the same 1-shanten hand. When is it more dangerous?
+8d0713d4	Riichi on turn 14
+65dda9e2	Riichi on turn 3
+e10f070c	Late in the hand the riichi player's discards are long, few suji are alive, and their wait is squeezed into the tiles that remain. You also have little time to reach tenpai.
+1395a9b7	No genbutsu, suji or kabe left. You hold a pair of ‹1/› and otherwise only non-suji 3–7.
+7da49ae6	Cut one of the 9m
+29eaf87e	Cut any one of the 5s
+02460f8b	9m is a terminal (rank B, never loses to tanyao). If the first passes, the second 9m is genbutsu for next turn.
+35a3303d	The player on your left has called 3 sets, mid-hand.‹1/›
+4d149f0e	Treat them as tenpai
+4b988042	Not certain, play freely
+0b19e0a4	Sign 1: three or more called sets. They have only 4 tiles in hand, so they are very often tenpai.
+614b96fa	An opponent has pon ‹1/› and chii 123s, with only man and pin in the discards. This turn they cut ‹2/›.
+fc9faa15	A sign of sou honitsu tenpai
+624af90a	They gave up on honitsu
+af0275e9	Sign 2: a honitsu hand that starts discarding its own suit is full and is choosing its wait.
+fd888771	East 1: the dealer has called pon on East and has a red five in a called set.‹1/› If you deal in, what is the minimum?
+02c0aa3d	East is both the round wind and the dealer's seat wind (double, 2 han), and the red five makes 3 han. Dealer 3 han 30 fu = 5800.
+6d49e032	An opponent has chii 234m and 456p, and the dora and all 3 red fives are visible on the table. You have a decent 1-shanten.
+d809c90b	Keep attacking, avoid only the worst tiles
+7c9232c6	Fold immediately
+e0870afe	Tanyao with no dora is almost certainly just 1000. If you fold every time someone calls, you will never win (RB1 §8.4.2).
+4691a671	An opponent has called pon three times.‹1/› Which tile is safer?
+2c68e690	‹1/› (2 already out)
+486e1bd3	‹1/› (suji, they discarded 6m)
+74b50d64	Toitoi only waits on shanpon or tanki, so suji is useless. With 2 Hatsu out, a Hatsu shanpon is impossible; only tanki remains.
+f2317fa2	An opponent chiis ‹1/› to make 345p, then cuts ‹2/›.
+3c45a5ab	Around 7s is very dangerous (5s, 6s, 8s, 9s)
+fbd7f4d9	Around 7s is safe
+bf3643a8	Chii then a different suit: 7s was just split off a block, and the rest of the block next to 7s is the wait (RB1 §8.4.4, case 2).
+38b21458	Around 6p is fairly safe
+72558676	Around 6p is very dangerous
+dff34d90	Chii then the same suit: their wait is usually not in that area (RB1 §8.4.4, case 1).
+9653d646	Hololive Mahjong. A non-dealer has called pon on Hatsu, is going for sou honitsu, and has 1 dora. What is a win worth?
+37fa4de0	Open honitsu 2 + Hatsu 1 + dora 1 = 4 han 30 fu. Normally 7700, but Holojan uses kiriage, so 8000.
+e20078fd	Lesson 9 · Reading discards
+16b713b2	‹1›← Course‹/1› · ‹2›Lesson 8‹/2› · ‹3›Reference: Reading discards‹/3›
+37180029	Your opponent's hand is face down, but every tile they don't need is face up on the table.
+b43c14d3	~30 minutes · Review lessons 6–8 → guess 6 hands → tedashi, tsumogiri → 9 questions
+b088e386	The first question: what is missing?
+0a779eb3	Beginners look at discards for safe tiles. Strong players also ask: "What should I have seen by now, but haven't?" Most hands throw honors and 1s and 9s first, then middle tiles. A hand that breaks this order has a plan.
+060b4184	You see
+e7ed4532	Think of
+257373fa	Avoid
+4840c9f9	One suit missing entirely, even middle tiles thrown from the other two<br>‹1/›
+bc742a23	The missing suit, live honors
+c8640f38	Many pons, good ryanmen thrown away<br>‹1/›‹2/›
+c39c704e	Tiles nobody has seen, especially yakuhai
+7c79d55c	Open, no dragon/wind sets, every exposed tile is 2–8<br>‹1/›
+a374ca99	Tiles 2–8. 1s, 9s and honors are safe
+626c221f	4, 5, 6 thrown right away, no 1s, 9s or honors<br>‹1/›
+9109005d	Chanta, junchan, or Thirteen Orphans if nothing was called
+7617e11b	Edge tiles and honors
+35b3ef87	Honors, 1s and 9s, then middle tiles. Nothing missing<br>‹1/›
+e801f24a	Standard hand
+9fa95568	Use genbutsu, suji and kabe as usual
+6ce0b656	Reading discards gives you <em>probabilities</em>, not truth. One sign is a hint; only two signs pointing the same way are worth changing your discard. Don't skip a genbutsu to follow a hunch.
+d54de068	Tedashi and tsumogiri
+75509f40	<strong>Tedashi</strong> (手出し): discarding a tile from inside the hand. The drawn tile was kept, so <strong>the hand just changed</strong>.
+91f3f6b3	<strong>Tsumogiri</strong> (ツモ切り): discarding the tile just drawn. The hand stays the same.
+5642adb5	That gives three readings:
+6a0461a6	<strong>A long run of tsumogiri, including middle tiles:</strong> the hand needs nothing but its winning tile, or it is stuck. RB1 counts this as one of three signs that an open hand is tenpai.‹1›[RB1 §8.4.1]‹/1›
+c8261671	<strong>A middle-tile tedashi after several quiet turns:</strong> the hand just moved forward. Data from Tenhou's Houou room also shows middle-tile tedashi with the highest tenpai chance of all tedashi.‹1›[Path of Houou]‹/1›
+4a5aae6a	<strong>A late honor tedashi:</strong> usually a safe tile held for a long time. This player is being careful, or no longer needs it.
+666b4ca5	Tenhou dims tsumogiri tiles. I haven't confirmed whether Hololive Mahjong marks them. If not, watch where the tile leaves the hand: the one set apart at the right edge is the tile just drawn.
+572c0a93	What does breaking a taatsu say?
+91c6c94a	Two nearby tiles of one suit thrown back to back are an abandoned block. The better the abandoned block, the better what remains:
+44aed894	Data on the order:‹1›[Path of Houou]‹/1›
+90a55010	Count the points before you panic
+21985312	Once you have read the direction, estimate the price. There are 3 red fives and 4 of each dora tile. How many can you see? If an open tanyao faces you while you hold two reds and see all the dora, it is about 1000: push. The same hand with no reds in sight could be 8000.
+8299575e	<strong>Three questions per opponent, in order:</strong> 1. Which suit or tile type is missing? 2. Is their hand still changing? 3. How many red fives and dora are unseen?
+a6c6afdf	Practice A · From discards to hand
+40f252b8	Practice B · You've read it. Now what do you cut?
+f6bdad7f	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §8.1.2 (guessing tenpai) and §8.4 (open hands, pages 208–214). <br>‹2›With data: ‹3›Tenpai chance by tedashis‹/3›, ‹4›Taatsu otoshi‹/4›. The six cases at the top were built for this course to show each sign clearly; real hands are rarely that clear.‹/2›
+c4032c35	<strong>Bring a real game.</strong> Screenshot a set of discards that puzzled you and write down your guess. We will read it together.
+564f033d	Previous: ‹1›Lesson 8 · Defense 2‹/1› · Next: ‹2›Lesson 10 · Choosing a direction‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+b1eae024	You hold all the good stuff
+ab0447b0	just push
+8d5dc8f6	Two reds and three dora accounted for: that tanyao is about 1000.
+37ece81f	In your hand
+75ddb152	Only 0s and one dora unseen
+1008a89a	None seen yet
+50e194c4	could be 8000
+88612732	The same two called sets, but every red five and dora is still hidden.
+4a4cc63f	3 red fives and 4 dora are out there somewhere
+cc95464f	1 first, then 3
+1b50c596	Clearing a kanchan from the outside in. The data suggests a more developed hand.
+5ef97a25	First the 1s
+4018a447	Then 3s: the 13s block is gone
+6e126b38	3 first, then 1
+a2bfd45a	The same block, from the inside out. It suggests the remaining wait is wider.
+86545e36	3s goes first
+d8fae694	1s follows
+85f17830	Breaking a ryanmen mid-hand
+a6a9812a	The hand already has five good blocks, or isn't building runs (toitoi, chiitoitsu, another suit's honitsu), or is folding. Check whether the next tile is somebody's genbutsu to tell them apart.
+2d6cc90c	6p, 7p back to back: unusual
+2ce74164	The next tile is the riichi player's genbutsu: they are folding
+4786fa57	Two draws, two stories
+d0cceea5	The opponent's hand turned face up, so you can see what happens inside.
+ff5b86e8	Tile drawn
+458d06a8	Tile discarded
+24d2733a	One of the tiles this hand needs is 6s, to finish the 578s block.
+2adcea13	Draw 1z
+c0e93aeb	No help.
+f3ab05c6	They throw the same tile back. Now you know: the hand is exactly what it was last turn.
+9add6b2a	Draw 6s
+19f14b54	The tile they needed. You don't see it, you only see that they didn't throw it.
+f11e0c67	8s comes out of the middle of the hand. A middle-tile tedashi after a quiet turn: the hand moved forward, and here it is tenpai.
+d4ef3c4a	All 4 copies of ‹1/› are visible. Which tiles are no-chance?
+f99dab22	8p and 9p
+980affbf	5p and 6p
+d6a07a23	A kabe protects the two tiles outside it (lesson 8).
+207f9612	You are 1-shanten, about 2000 points, facing riichi. The spare is a non-suji 5s. Cut it?
+7902051d	No, switch to a safe tile
+a4d2a3b5	Yes, there is still a chance
+2fdff5cc	1-shanten may only go down to rank C unless mangan is guaranteed (lesson 8).
+558f3b9e	Open honitsu with a yakuhai triplet and 1 dora. How many points in Hololive Mahjong for a non-dealer?
+e52f2cc8	2 + 1 + 1 = 4 han 30 fu, and kiriage makes it mangan (lesson 6).
+acf15954	Turn 6, nothing called. Discards:‹1/›
+9e5b3170	Collecting sou
+a53d85f9	A fast standard hand
+e18ed60a	Even middle man and pin tiles were thrown from the start, and not one sou. The hand is closed, so this could be an expensive honitsu.
+bdfe2486	Turn 6. Discards:‹1/›
+90c33032	Tells you nothing yet
+5000e859	Collecting man
+6928da1a	Honors and 1s and 9s first is the order of almost every hand. Nothing to read yet.
+f5d4a395	Pon on ‹1/› and pon on ‹2/›, then 5s and 6s straight from the hand.
+4852f18f	Breaking a 56s ryanmen with pons in two suits: no runs, no flush. Tanyao is possible, but a tanyao hand would keep 56s.
+985937f7	An opponent with 2 called sets has thrown four tsumogiri in a row, including 5m and 4p.
+eeb8b1f6	Still far, the hand is stuck
+ab039ec9	The easiest tiles to use, thrown the moment they are drawn, four times in a row. RB1 says to treat it as tenpai.
+392178c9	What does a tile from the hand (tedashi) tell you for certain?
+9f43827f	The drawn tile was kept
+d92b3158	They just reached tenpai
+0f5c0264	All you know is that the hand changed. Tenpai needs other signs.
+c7d610ef	An opponent has pon Hatsu and chii ‹1/›, with only man and sou in the discards. You are 2-shanten and cheap. Which tile do you cut?
+3bdd9758	‹1/›, nobody has cut it
+e3d30230	‹1/›, suji of 6p
+f68607e4	Against pin honitsu, any man tile is safer than a pin tile. Suji won't save you when their whole hand is pin.
+ed86dea2	An opponent has open tanyao (chii 456p, pon 5s) and is probably tenpai. You want safety. Which tile?
+8341889e	‹1/›, suji of 5m
+64fc2e4c	Tanyao never wins on 1s, 9s or honors. 9m is completely safe against this hand.
+c41b5066	An opponent has open tanyao. You hold 2 red fives and have seen 3 dora. You are 1-shanten with good waits.
+f3a76750	Keep attacking
+a8b59ef0	Their hand is almost certainly just 1000–2000. Worth racing.
+a913eaf3	Three pons in three suits. Which tile is the most dangerous?
+ba6a4170	‹1/›, nobody has seen one
+05895f8a	‹1/›, 2 already out
+ac918f71	Toitoi waits on shanpon or tanki. With two 5m out they can't have a pair of 5m. A live Chun is quite possible.
+317c2c77	Lesson 10 · Choosing a direction
+ba2c446b	‹1›← Course‹/1› · ‹2›Lesson 9‹/2› · ‹3›Reference: Hand direction and bad hands‹/3›
+e81affb5	Standard hand, chiitoitsu, toitoi or honitsu? Choose within the first few turns, and know when you may change your mind.
+ba9cb47b	~30 minutes · Review lessons 7–9 → measure directions → 4 forks → 7 questions → 4 hands
+4ec5837d	Distance and price
+5257cbcd	Each direction has two numbers: how many steps away it is, and what it pays when you get there. A standard hand is almost always closest, and it gets riichi, dora and ippatsu on top. So special directions are only worth it when they are <strong>about as close or closer</strong> <em>and</em> more expensive.
+a320b2bf	RB1 is clear: with red fives, chasing difficult yaku is worth much less. An expensive yaku should be something that appears, not something you chase from the start.‹1›[RB1 ch.5]‹/1›
+c1f46620	Fork 1 · Many pairs: standard hand or chiitoitsu?
+a0a12a0a	5 pairs is a 1-shanten chiitoitsu, which sounds close. But it accepts at most 9 tiles and always ends in a tanki. Count the ryanmen:
+52726a0a	<strong>Many ryanmen</strong> (2 or more): go for the standard hand, even if you step back 1 shanten.
+da909408	<strong>Few ryanmen, scattered pairs:</strong> go for chiitoitsu or toitoi.
+a71f880d	The rule follows RB1 §5.5.2; the example hand was built for this course and computed.
+17afcd13	Fork 2 · Chiitoitsu or toitoi?
+94593f2e	A pair just became a triplet. Keep it or cut it? RB1 §5.5.1 chooses <strong>chiitoitsu</strong> if <em>any one of three</em> things is true:
+8d7a18ee	If none apply, go for toitoi. One yakuhai pair makes about 5200, two make mangan.
+1b969514	Fork 3 · Honitsu
+22fd7e00	You know the conditions from Lesson 6: five blocks in one suit plus honors, and another yaku. Here are two tips once you have decided:
+8ef39e10	<strong>Hide your suit.</strong> You collect man and must throw both pin and sou. Throw <em>one suit completely first</em> and hold the other. With two suits missing, opponents can't tell which one you want, and the player on your left keeps feeding you man.‹1›[RB1 §5.4.2]‹/1›
+1128db99	<strong>The first call must leave a path to mangan.</strong> Pon dragons first; don't rush a chii that leaves a bare 2000-point honitsu.‹1›[RB1 §5.4.3]‹/1›
+4ed28334	Fork 4 · When can you change your mind?
+21bb87a6	<strong>Before 1-shanten:</strong> freely. Keep two directions open if it costs nothing.
+55525896	<strong>At 1-shanten:</strong> only switch if you are still 1-shanten afterwards. RB1 says so directly about sanshoku: don't step back to 2-shanten to chase it.
+d0508a13	<strong>When someone riichis:</strong> the best direction is the one that holds safe tiles. Honitsu and toitoi often keep honors, which is a bonus.
+3be72954	Practice A · Choose a direction
+c88e86b8	East 1, you are South, turn 5, unless stated otherwise.
+f94af373	Practice B · Which tile do you cut?
+daf7e4d3	On the second hand the course disagrees with the machine: the machine only sees the next step.
+4586ece2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §5.4 (honitsu, pages 128–133) and §5.5 (toitoi, chiitoitsu, pages 134–137).
+a2c406e9	<strong>Something unclear? Ask.</strong> Send a 13-tile starting hand you weren't sure about, with the dora and your seat.
+9be88b12	Previous: ‹1›Lesson 9 · Reading discards‹/1› · Next: ‹2›Lesson 11 · Bad hands‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+a4348714	First call: a rushed chii
+efb9e78b	avoid
+8eccea04	You are left with a bare 2000-point honitsu, and everyone sees you collecting man.
+042b4fbb	Someone cuts 4m
+fa08684b	Suit revealed, no extra yaku yet
+dc938ee8	First call: pon a dragon
+460cd937	do this
+04006e36	An instant yaku, your suit stays hidden, and mangan is still in reach.
+897d24c0	Someone cuts Chun
+849369bf	Honitsu + Chun, with a pair of East left
+28e0fd79	1. A dead pair
+86507d7a	most important
+cd0a8a6a	The other two copies are already gone. This pair can never become a triplet.
+8b7f1056	The other two 2p are in the discards
+ba138dec	2. No yakuhai pair
+04012f98	Toitoi alone is only 2000–2600.
+43040c82	North is worthless for you
+9711c646	3. Three or more pairs of 3–7
+a9d3916c	Everybody needs those tiles; nobody will discard them for you to pon.
+bef388b3	Four middle pairs: which one could you pon?
+91be0d54	None of the above
+a4ab3210	One yakuhai pair makes about 5200, two make mangan.
+ddc74cc3	Two dragon pairs, and 1/9 pairs that people discard
+01045437	Five pairs, but don't go chiitoitsu
+b6943929	Count the pairs
+2ee9da88	55m 99p 33s 44s 88s. Five pairs, a 1-shanten chiitoitsu.
+266b37eb	Accepts
+76090189	Count the ryanmen
+6028e05e	Rearrange: 345s is done, and 56m, 67p, 34s are three ryanmen. This hand wants runs.
+6b9a05ea	Which tile do you cut?
+e0179ba9	99p and 88s could both be the pair. Only one of them kills tanyao.
+ffeecb9b	Keep the ryanmen. Find the pair that doesn't fit tanyao.
+68f265a8	Cut 9p: one step back, much more gained
+b2e5dc41	From 9 accepted tiles to 39, opening tanyao, pinfu and iipeikou, with a ryanmen at the end instead of a tanki.
+6c859ab3	Collecting man without telling anyone
+18e1feba	Your discards
+4e203375	8p, 3s, 4s must go
+5e0ec7e1	A man hand plus honors. These three tiles will leave sooner or later.
+4ffa27a4	The obvious way
+d01f282e	8p first, then 3s: pin and sou are both in the discards and only man is missing. Anyone can guess.
+400b2a87	The hidden way
+9c867ef7	3s, 4s first, holding 8p. Both man and pin are missing: they have to guess between two suits, and you get a few more turns of chii on man.
+c4da3a70	Four triplets, 2 of them called. Which yaku, how many han?
+c1f1c976	Sanankou needs three closed triplets (lesson 7).
+ced6fd1a	An opponent throws four tsumogiri in a row, including 5p. What do you think?
+50ba4024	They may be tenpai
+68f5f8fd	They are still far away
+572f2eb1	They throw even middle tiles at once: the hand needs nothing more (lesson 9).
+a942c3a5	How much does suji help against toitoi?
+4c9b4388	Almost not at all
+93a74505	As much as usual
+a195f2d1	Suji only blocks ryanmen (lesson 8).
+2f59684f	The other two ‹1/› are already out. You just drew a third 8s.‹2/›
+65f902b6	Chiitoitsu, cut 8s
+6c1d9d9c	Toitoi, keep 888s
+35c066dc	22p is a dead pair that can never become a triplet. RB1 calls this the most important condition: go for chiitoitsu.
+956b0512	Every pair is live. You just drew a third 8s.‹1/›
+7f266545	No dead pair, two dragon pairs, and the other pairs are 1s and 9s that people discard. Toitoi + 2 yakuhai is mangan.
+174724e8	You just drew a third 9m, with no yakuhai.‹1/›
+f297952a	Two conditions apply: no yakuhai pair, and all four pairs are in 3–7, which others hold on to.
+343fcec6	Man honitsu
+99cd8834	Standard, cut the honors
+c499042d	Ten man tiles, enough blocks in a single suit. If you can stay closed, riichi + honitsu is already 4 han, mangan. 7p is the only odd one out.
+ba6e1ef8	You already have 5200 locked in (seat wind triplet, Hatsu triplet, a red five), 1-shanten with two ryanmen in two suits. Break one ryanmen for honitsu?
+cba5b0c1	No
+ce3dcb8a	Yes
+3deabfb9	RB1 §5.4.1: if the hand is 5200 or more without honitsu, keep tile efficiency.
+224ae1f4	You collect sou and must throw 5m, 6m and 9p. Which order hides it best?
+4079b3f1	5m, 6m, then 9p
+a1a7e01f	9p, 5m, then 6m
+df3df685	Finish one suit first. With both pin and sou missing, they can't tell which you collect.
+917cd59c	1-shanten with a good wait. Stepping back to 2-shanten gives hope of sanshoku. Do it?
+0b4fb5df	Yes, if it's still early
+7be2a344	Sanshoku is only 2 han closed, 1 han open, and the last ryanmen often spoils it. RB1 §5.1: only switch if you stay 1-shanten.
+f947dede	Turn 6, no riichi.
+01473e64	<p>Five scattered pairs and no ryanmen: chiitoitsu. All four lone tiles leave the same 9 tiles, but keep the honor ‹1/›. A tanki on an honor comes out far more easily than a middle tile.</p>
+e89d88ed	Turn 5, no riichi.
+c4162fd1	<p>This is the hand from Fork 1. The machine says chiitoitsu because it is 1 step closer, but it only accepts 9 tiles and ends in a tanki. Cutting ‹1/› steps back once to accept 39 tiles, heading for tanyao + pinfu.</p>
+d36fb423	East 1. A pair of Haku and a pair of Hatsu.
+a128bc05	<p>Pin honitsu with two dragon pairs. 3m and 8s are both spare. Either may go first, since there is only one of each suit.</p>
+8ad8324a	Review of lesson 1. Turn 7.
+130c78e8	<p>Six small blocks. ‹1/› is the spare support tile: 22m is the pair, 678m and 777p are done, 23p and 334s are two ryanmen.</p>
+1d93d5f3	Lesson 11 · Bad hands
+2e5c56ec	‹1›← Course‹/1› · ‹2›Lesson 10‹/2› · ‹3›Reference: Hand direction and bad hands‹/3›
+4e3621a9	You won't win with this hand. But you still decide how much it costs you.
+bdfcf5b2	~30 minutes · Review lessons 8–10 → is there time? → three plans → 6 hands to plan → 4 call situations → drag a bad hand
+2a2747d4	How bad is bad?
+66a1638f	I had the machine deal 61,716 random hands and measure their starting shanten:
+493967f5	So 3–4 shanten is normal; don't be discouraged. Only 1 hand in 7 is truly bad. But <strong>time</strong> matters as much as steps: a 3-shanten hand on turn 3 is normal, on turn 10 it is bad.
+bb8aeec9	These numbers come from the course's own simulation: self-draws only, always the widest discard, no calls or riichi from anyone. In real games others win first, so the true numbers are lower. The 50% and 20% lines are this course's suggestion, not a rule from a book.
+caba9025	Three plans
+1b2532bc	Bad hands without a plan usually end the same way: turn 12, 2-shanten, all middle tiles, and someone riichis. Choose one of three from the first turn:
+08d2b928	<strong>Forbidden:</strong> opening a hand that is <em>both cheap and slow</em>. RB1 lists it among the two "biggest sins" (Lesson 5). A bad hand kept closed still has 13 tiles for defense. Once opened, it doesn't.
+98f76913	Playing backwards: the Defend plan
+bfb49a09	Normal hands throw honors first and middle tiles later. A hand that plans to defend does <strong>the opposite</strong>. A 5m on turn 4 hits almost nobody; on turn 11 it may cost 8000. Throwing a dangerous tile early while it is still safe is called <em>sakigiri</em>.‹1›[riichi.wiki]‹/1›
+37865f8d	There is a fun side effect: discards full of middle tiles look just like honitsu or chanta (Lesson 9). Opponents who read discards will be wary of you.
+48ceeb03	End of the hand: 3000 points from noten players
+27c700cd	On a draw (wall empty, no winner), players who aren't tenpai pay a total of 3000 to those who are. Alone in tenpai you get 3000; alone in noten you lose 3000: a swing of up to 4000 against one opponent.
+0305b133	Hololive Mahjong accepts <strong>keishiki tenpai</strong>: tenpai without a yaku still counts. So in the last 3–4 turns you can chii/pon <em>without a yaku</em>, as long as it makes tenpai.
+0bbe7a7c	Only do it when the tile you must cut is <strong>safe</strong>. Risking 8000 for 1500 is a losing trade.
+8ed8c37b	A dealer in tenpai keeps the deal (tenpai renchan), so it is worth even more.
+f9783b2c	Practice A · Choose a plan
+31dc5350	East 2, you are a non-dealer, even scores, turn 1. Each hand shows the computed shanten.
+f320555e	Practice B · Call or hold back?
+a90c873b	Try dragging a bad hand
+477520c1	This hand is 6-shanten. Turn off X-ray and play all 18 turns. Most of the time you won't reach tenpai, and that is the feeling to learn.
+f0771620	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §9.1–9.2 (to call or not) and §8.3 (defending from far away). <br>‹2›The three plans are this course's way of grouping those principles so they are easy to remember. Sakigiri: ‹3›riichi.wiki — Defense‹/3›.‹/2›
+da7ce203	<strong>Bring a real game.</strong> Screenshot your three worst starting hands this week, and note which plan you chose and what happened.
+804946d4	Previous: ‹1›Lesson 10 · Choosing a direction‹/1› · Next: ‹2›Lesson 12 · Placement strategy‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+af67c7dc	Turn 17. No yaku, but tenpai still gets paid.
+f6f6975a	The player on your left cuts 3m
+6e642883	Chii, cut the dead East: tenpai, and safe
+667cd2f5	Run
+fa8e0f12	cheap but fast
+f225b1e8	When you have a yakuhai pair, or are close to tanyao with good waits. Especially when you are leading, or want to end the dealer's turn. Pon the first yakuhai at once and accept 1000–2000.
+641aa9e3	A messy hand, but with a pair of Hatsu
+c90d3cb0	Pon: a yaku, and one step forward
+094bf76b	Value
+d50a72ab	slow but worth it
+a06c842c	8 tiles of one suit plus honors, 4–5 pairs, or lots of dora. Go for honitsu, toitoi or chiitoitsu, as long as it pays 8000 at the end.
+0a355cf3	11 pin and honor tiles
+c9efe54f	Honitsu + East + Haku
+ff3451d2	Defend
+1bf21d79	don't deal in
+a596f9ef	None of the above. Throw dangerous middle tiles <em>first</em>, and hold honors and 1s and 9s.
+d94800ca	Cut 5p, 4m first. Five honors are your armor
+2a7656f8	One bad hand, two discard orders
+9d1c5c0c	A 5-shanten hand
+0eea99d5	No dragon pair, no suit, no dora. A hand for the Defend plan.
+f703a4aa	Playing on habit
+626afc44	Honors first. Three turns later (draws are left out here), almost everything left in hand is dangerous.
+2d88e433	Someone riichis
+69ab02b2	Every tile is scary. This is when most deal-ins happen.
+42b0a297	Playing backwards
+4cd01f2a	Throw 5m, 5p, 6s in the first three turns, before anyone is tenpai.
+8685699e	You still have a pair of North, two single honors, and 1s and 9s. Safe for many turns.
+09b02076	Drag a 6-shanten hand
+1799a1ae	Press New hand to try another.
+8f12659e	Five scattered pairs and no ryanmen. Which direction?
+810adb32	With few ryanmen, follow the pairs (lesson 10).
+f84f6b75	Someone's discards are all 4, 5, 6 of three suits from the start. What do you think?
+ab855b91	Chanta, orphans, or defending
+6c68e8e3	A fast tanyao hand
+508bf0af	Throwing the easiest tiles to use has a reason (lesson 9).
+42126ef0	2-shanten, facing riichi. How far down may you cut?
+920355dc	2-shanten or worse only goes down to rank B: non-suji 1/9 (lesson 8).
+64b77f66	Run: pon Hatsu
+01f8d967	The Hatsu pair is the only ticket, but a good one: one pon gives a yaku and a step forward. If nobody discards Hatsu, switch to defending.
+fc4f2059	No pairs, no dominant suit. Throw 5p and 4m early and keep the honors.
+c53ee162	3-shanten, but slow.‹1/›
+078c19a8	Value: pin honitsu
+1dc6ce21	Run: tanyao
+e330dd66	Seven pin tiles, a pair of Haku, a pair of East (round wind). It easily pays mangan at the end. Worth being slow.
+97052236	Standard hand, play normally
+487fce3d	Value: honitsu
+7c7c216b	A trap: this isn't a bad hand. 2-shanten, two dora, close to tanyao. Build it as in lesson 1.
+2fa8c6c4	4-shanten as a standard hand.‹1/›
+05890977	Value: follow the pairs
+c49e903c	Four pairs: as chiitoitsu it is only 2-shanten. The two lone honors are safe and also good tanki waits.
+41482e65	A 4-shanten hand on turn 11, and the dealer riichis.
+3a426458	Fold completely
+74becb68	Keep trying, 7 turns left
+e5757908	Check the tool above: 4-shanten with 7 draws left reaches tenpai only about 7% of the time. And the dealer collects 1.5 times.
+22c02dfa	Turn 3. A 4-shanten hand with a pair of Hatsu.
+0df6dbda	The hand is slow, but Hatsu gives a yaku at once and you may not see another one. This is the Run plan.
+e25fda55	Turn 4. No yaku within reach.
+0f7f7395	Cheap, slow, and no idea where the yaku is. Exactly the call RB1 forbids.
+04ef79da	Tenpai on 3–6s, with Chun already called.
+18e2ccce	You are already tenpai on a ryanmen. Pon on 9s forces you to break a good block and worsens the wait.
+84a6fa55	Turn 17, one draw left. No riichi, and 3 of the 1z are out.
+e10651d0	No yaku, but at the end of the hand keishiki tenpai is enough. Chii 3m and cut the dead East: safe, and you get tenpai money.
+07c69452	Lesson 12 · Placement strategy
+4d7a8afe	‹1›← Course‹/1› · ‹2›Lesson 11‹/2› · ‹3›Reference: Placement and the last hand‹/3›
+33cf164f	Rank doesn't count how many hands you win. It counts where you stand when the game ends.
+5144b60b	~35 minutes · Review lessons 9–11 → Holojan rank points → what you need in South 4 → when leading → 12 questions
+7b1a0599	How ranking works in Hololive Mahjong
+42eb07a9	Ranks go <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player are separate. The Bronze room covers D to C++, so from B you move to a higher room.‹1›[holojong.com]‹/1›
+4ac02efa	The in-game table shows "base rank points" (from your screenshot): tonpuu +20 / +10 / 0 / −5 to −20, hanchan double. But the real result adds two more parts. holojong.com lists four real tonpuu results, and all four fit one formula:
+2457b026	<strong>rank points = base + uma + (final score − 25000) ÷ 1000</strong>, rounded up<br>‹1›uma: +15 / +5 / −5 / −15‹/1›
+9158fde7	Final score
+267955b0	Base + uma + score
+03adab14	Game gave
+c450fbee	This formula was worked out for this course from four results of a single game; the game doesn't publish it. After your next game, compare it with what you received. If it differs, send a screenshot so it can be fixed.
+c41e3316	Three takeaways:
+524ade8d	<strong>Moving up one place is worth about 20,000 table points.</strong> 3rd to 2nd, or 2nd to 1st, is +20 rank points in tonpuu. A mangan is only +8. In the last hand, a 1000-point hand that changes your place beats a haneman that changes nothing.
+66b34f2d	<strong>4th gets more expensive as you climb.</strong> The gap between 3rd and 4th is 15 at the mildest penalty and 30 at the harshest. The higher you go, the more avoiding last matters compared with chasing first.
+8ebe0c54	<strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, for better and for worse.
+f998a1f7	South 4: three ways to pass
+25ea367d	Before the last hand is dealt, work out the gap to the player just above you. There are three ways to pass, and each needs a different hand:
+fefd3b9c	<strong>Ron on someone else:</strong> you only gain the hand's value. It asks for the most expensive hand but is the most realistic. RB1 recommends using it as your benchmark.
+81f15b43	<strong>Tsumo:</strong> your rival pays too, so the gap closes by more than you receive.
+b51db74d	<strong>Ron on that very player:</strong> the gap closes by double. Don't count on it, because they will be defending.
+b54416a8	Numbers worth memorizing, as a non-dealer:
+e700c61b	Gap closed vs non-dealer
+af7881ad	Gap closed vs dealer
+04bb25ad	Each honba adds 400. Based on RB1 tables 10.1–10.4; in Hololive Mahjong 4 han 30 fu is already mangan.
+903a0be0	Before that: South 3 is when you fix the gap
+db413103	<strong>Behind:</strong> bring the gap <strong>under 10000</strong> before South 4. That is one mangan tsumo.
+52df6737	<strong>Ahead:</strong> push the gap <strong>over 10000</strong>, or over 12000 if you will be the dealer in South 4.‹1›[RB1 §10.2]‹/1›
+a2d8924d	So in South 3, leading by 1000 and tenpai, just riichi. Winning in dama to lead by 3600 is as fragile as leading by 1000. In tonpuu, read "South 3" as "East 3".
+71647713	When you lead in the last hand
+8f7fc61a	<strong>Check the 30000 line first.</strong> If nobody has 30000, play continues after South 4, and the game stops when someone reaches 30000. Leading with 28500, you need one more win, not to sit still.
+4dd5c010	<strong>Cheap and fast.</strong> Pon yakuhai, open tanyao, 1000 points is enough. This is where Lesson 5's "don't open cheap hands" doesn't apply.
+f459a9de	<strong>Don't riichi unless you need to.</strong> Riichi costs a 1000 stick and locks your hand just when you may need to defend.
+908144b2	<strong>Know who can hurt you.</strong> Leading by 15200, not even a non-dealer haneman tsumo passes you. The only real danger is dealing a mangan to them yourself.
+a1dd83eb	<strong>Let others win for you.</strong> A small win by 3rd or 4th also ends the game. Feeding them easy calls is a real strategy.
+c40b6923	When you are last
+555a0250	Riichi with every hand that can. Losing a few more points is cheap (−1 rank point per 1000); a place is expensive.
+cab10fd2	But watch your score: tobi ends the game at once with you in 4th.
+bbbfd902	If one hand can't close the gap, keep it from growing and try to keep the deal.
+30523780	Practice A · What hand do you need?
+7cc465a8	South 4, you are a non-dealer. Work it out first, then check with the tool above.
+d6ce7e50	Practice B · Decisions by placement
+9161ac42	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br>‹2›Holojan ranks: ‹3›holojong.com — ランク一覧‹/3› (a fan site, updated 2026-12-24; points for Silver and above aren't available yet), and your screenshots of the in-game rules.‹/2›
+942700e6	<strong>Help me finish this lesson.</strong> When you unlock the Silver room, screenshot its ランクポイント変動 table. And tell me which rank you are aiming for: B, A or S?
+2a8757ef	Previous: ‹1›Lesson 11 · Bad hands‹/1› · Next: ‹2›Lesson 13 · Advanced efficiency‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+2ca7c997	Leading, with a yakuhai pair
+18c4bafb	In the first hand this is cheap and slow. In the last hand while you are first, 1000 points is the most beautiful hand in the world.
+ca6df47f	South 4, you are first with 38000
+77561a86	Any win keeps first place
+065eb02e	Leading, and someone riichis
+b67d974e	break the hand
+022f7537	You lead 2nd by 15200: even a haneman tsumo can't pass you. Only dealing in costs you the place.
+39a7264b	A fairly good 1-shanten
+bd06e760	Break the 9p pair, then 2m: both are genbutsu
+2c4474cf	A cheap, slow hand with no yakuhai. Your plan?
+6a9165ac	Defend, stay closed
+425d8a35	Open it to go faster
+f8fce5c0	Opening a cheap, slow hand is forbidden (lessons 5, 11).
+e126051b	5 pairs, one of them dead. You just got a triplet. Which way?
+5edd5302	With a dead pair, only chiitoitsu is left (lesson 10).
+e4dbd30e	An opponent has thrown all their man and sou. Which tile is safer?
+7950e66b	A man tile nobody has cut
+797909a5	A pin tile that is suji
+b5d99f47	They collect pin: suji won't save you (lesson 9).
+dc9b6ea6	The player above you leads by 1800 and is a non-dealer. What is the smallest hand that passes them by ron on someone else?
+cda1565c	You need more than 1800. One extra han buys a whole place.
+ddf0183d	A 9500 gap, non-dealer. Which tsumo passes them?
+5c3d94bb	A mangan tsumo closes 8000 + 2000 = 10000. A 5200 tsumo closes only 6500.
+aaa9d4a0	An 11000 gap, and that player is the dealer. Is a mangan tsumo enough?
+655d6e57	Yes, enough
+12c3c2af	Not enough
+18ea5f72	The dealer pays 4000: 8000 + 4000 = 12000.
+49ffb7f2	A 15200 gap, non-dealer. What do you need for a direct ron?
+591e9b1c	A direct ron closes double: 8000 × 2 = 16000.
+cb49d781	You are 2nd, 3300 behind 1st. Tenpai with pinfu and a good wait, worth 1000 in dama. What do you do?
+061261d3	1000 changes nothing. Riichi + pinfu + tsumo is 700–1300, closing 3400: just enough. This example is from RB1 §10.1.
+28f5e6ea	South 4 ends. You lead with 29000 and nobody has 30000. What happens?
+4f813234	Play goes on into West
+e295ba9e	You finish in first place
+1af1d672	Holojan rule: 30000 is needed to finish. The game stops when someone reaches it.
+2beee1ee	South 4, you are 1st, 15200 ahead of 2nd, both non-dealers. Someone riichis and you are 1-shanten.
+d0250a17	Push until tenpai
+bacaefaf	Even a haneman tsumo can't pass you. Only dealing in costs you first.
+49dd4426	South 3, you lead 2nd by 1000. Tenpai with a good wait, and dama has a yaku.
+00d804a0	Dama to be safe
+515563f6	The goal is to enter South 4 more than 10000 ahead. A 3600 lead is still easy to pass (RB1 §10.2).
+8530ee4c	South 4, you are 1st with 38000, 6000 ahead of 2nd. You have a pair of Chun and a messy hand. Someone cuts Chun.
+21876248	Pass, the hand is too cheap
+4556303a	Any win ends the game with you in 1st. Hand value no longer matters.
+ae185d19	South 4, you are 3rd, 14000 behind 2nd and 900 ahead of last. A cheap hand, nearly tenpai.
+3bd20c85	Win cheap, hold 3rd place
+f99fc0b8	Break it, chase haneman
+5f9da7fb	Dropping from 3rd to 4th costs 15–30 rank points. Hold on to what you have.
+831bf4dd	In tonpuu, which win is worth more for your rank?
+6e456c0c	1000 points, one place higher
+5ed9e0a6	8000 points, same place
+233db519	One place is about +20, plus +1 for the score, versus +8.
+56f8e569	South 4, you are 1st and the dealer, 5000 ahead of 2nd. The wall runs out and you are tenpai, which nobody knows.
+b99ffd18	Hand down, take noten
+9a3ed7fd	Reveal your tenpai hand
+a652dc12	Noten shrinks your lead by at most 4000 and the game ends. Showing tenpai keeps the deal, so another hand must be played (RB1 §10.2). Do check that you still have 30000 after paying.
+2010c786	Lesson 13 · Advanced efficiency
+fc22b7bd	‹1›← Course‹/1› · ‹2›Lesson 12‹/2› · ‹3›Reference: Types of 1-shanten‹/3›
+969d5eaa	A fast tenpai isn't enough. You need a tenpai whose wait can win.
+f02aa444	~30 minutes · Review lessons 10–12 → seven types of 1-shanten → pairs, safe tiles → 6 questions → 7 hands
+5a6d7dc4	Two numbers, not one
+ffbf3b34	Since Lesson 1 you have chosen discards by ukeire: how many tiles the hand accepts. At 1-shanten there is a second number that matters just as much: <strong>how many of those lead to a good wait</strong>.
+da24c7ca	Type of 1-shanten
+ab254b9f	Good waits
+6f86e3a3	Perfect (ryanmen + supported ryanmen, one pair)
+31746c73	Two ryanmen + a safe tile
+bad65770	Floaters (3 sets, 1 pair, 2 middle lone tiles)
+f3f7270c	No pair (3 sets, 1 ryanmen, 2 edge lone tiles)
+273fb6e3	Two kanchan
+e5cc87d3	Computed exactly for the hands in the tool above. "Good wait" = at least 2 kinds and 5 tiles left. Your own hands will differ by a few tiles.
+0904c79e	<strong>At 1-shanten:</strong> when ukeire differs by a few tiles, choose the side with more good waits. A ryanmen hits nearly twice as often as a kanchan (see the race in ‹1›Lesson 3‹/1›), so giving up 4 ukeire tiles to avoid a kanchan almost always pays.
+04e3606f	Two pairs is best
+78981ab0	RB1 rates pairs by how many are in the hand:‹1›[RB1 §3.2.6]‹/1›
+88f323dd	No pair yet? Don't worry
+7ff6fe47	The pair is the easiest block to make: any lone tile becomes one when it meets its twin. With 3 sets and no pair:
+a0897a35	Keep lone tiles that <strong>connect to an existing set</strong> (a 4 next to 567 makes 4567, waiting on both ends).
+0518d2ce	A tanki tenpai doesn't mean you must riichi at once. Many tiles turn it into a ryanmen or a three-sided wait. RB1 shows a tenpai hand with only 3 winning tiles, but 12 kinds and 41 tiles that improve the wait a lot.
+4fc9d36e	When do you start keeping a safe tile?
+29f51d82	<strong>Once you are 1-shanten with two ryanmen</strong>, the 14th tile no longer needs to help. Trade it for a safe tile (an honor already out, or genbutsu of the scariest player).‹1›[RB1 §5.3]‹/1›
+b72c4884	<strong>Exception:</strong> if that lone tile can add 3 han or more, keep it.
+0dd1b151	Why is it worth it? If you keep the spare, you still have to cut it when you reach tenpai, maybe right after someone's riichi. With a safe tile you cut something harmless, then chase with your own riichi.
+0f4a96ed	At 2-shanten or more: good hands should stay greedy for ukeire. Bad hands keep a safe tile earlier (Lesson 11).
+408637db	Don't step back unless it's really worth it
+5a7b1c4e	Going from 1-shanten back to 2-shanten only makes sense when the current 1-shanten is too narrow (two kanchan, a thin chiitoitsu) <em>and</em> it is early. You saw one example in Lesson 10: giving up a 9-tile chiitoitsu for a 39-tile hand.
+b85ee055	Practice A · Principles
+f2c4d136	Turn 7, no riichi yet. On some hands the course disagrees with the machine, which only counts ukeire. Ask yourself: "once I'm tenpai, what am I waiting on?".
+f7dc98f2	<strong>Main source</strong> ‹1›Riichi Book 1 — Daina Chiba‹/1›, §3.2.5–3.2.7 (the pair, perfect 1-shanten, pages 58–62) and §5.3 (safe tiles, pages 125–127). <br>‹2›Daily practice: ‹3›Mahjong Efficiency Trainer‹/3›.‹/2›
+4e68f9c0	<strong>Something unclear? Ask.</strong> Paste your 1-shanten hand in mpsz and I'll compute both numbers. Or enter it yourself in the analyzer in Lesson 14.
+3cbdf660	Previous: ‹1›Lesson 12 · Placement strategy‹/1› · Next: ‹2›Lesson 14 · Self-review‹/2› · ‹3›Reference‹/3› · ‹4›Index‹/4›
+88617920	Keeping the spare
+c1e2b551	it hurts at riichi time
+9d4c37f2	You accept a few more tiles, but at tenpai you have to cut 7p.
+17e2e5a0	1-shanten, holding an extra 7p
+348e800c	Draw 2p: tenpai! But someone just riichi'd
+302bdd53	You have to throw 7p right at them
+8ac92017	Keeping a safe tile
+ddd680ba	A few tiles fewer, but the exit is always clean.
+07820a4b	1-shanten, holding North with 2 out
+4d5d8b1d	Draw 2p: tenpai, and someone just riichi'd
+3daeb2ea	Cut North and chase with riichi. Nothing lost
+3ac11eed	One pair
+098d72d6	acceptable
+11407d25	This pair has to be the head, so it can't complete a set.
+caf98208	The pair adds 0 accepted tiles
+52c8fcb3	Two pairs
+4987bfb5	best
+8cd53290	One pair becomes a triplet, the other becomes the head. 4 more tiles accepted.
+6ea97465	8p or 5s both move you forward
+ab0759e0	Three pairs, closed hand
+1b6376fd	weakest
+69c6672b	Keeping a third pair costs a ryanmen: 8 tiles traded for 2. Break one, or with four pairs go for chiitoitsu.
+508d032d	Which pair is worst? 99s
+c4a9d428	Two pairs and two ryanmen left
+2c38690f	Three pairs, about to pon
+5a5f16ca	good again
+802e2f0c	After the pon you have exactly two pairs.
+cfe31682	Chun, 8p, 5s
+b22ac89f	Pon Chun: still two pairs
+03e7fbb7	24 tiles or 20 tiles?
+ade5cb82	No pair yet, two taatsu
+dfe739f0	Three sets are done: 234m, 456s, 567s. Left over: 78m, 68p and one 5m.
+2ba7a2d1	The machine's way: cut 5m
+4f70b26c	Keep both taatsu and accept 24 tiles. But only 6 of them give a good wait: most of the time you will sit on a kanchan or tanki.
+343f006c	A better way?
+8aef1159	Which block is dragging the quality down?
+70e60350	78m is a ryanmen, keep it. Find the weakest block.
+e95f2c3a	Cut 6p
+59f56154	Only 20 tiles, but 17 lead to a good wait. The remaining 8p can still become the pair.
+eaf4f230	A tanki grows into a ryanmen
+2bfffc09	Waiting on
+fc9cf8a1	Tenpai on a single tile
+e44cc693	Four sets done, tanki wait on 5p. Only 3 tiles.
+a7c551ab	Winning tiles
+dea27e0d	Draw 6p
+38d85faf	Still a tanki: 5p or 6p, 3 tiles either way. No help yet.
+d612a796	Draw 8s instead of 6p
+6a76c9a1	567s becomes 5678s: a nobetan waiting on both ends, 5s and 8s.
+e64db9fe	Which tile is loneliest now?
+173dcec2	From 3 to 9 winning tiles
+0ef3ce5e	Cut 5p. You wait on 5s and 8s, plus 2s thanks to the 234s next to it.
+a1be9fc1	You are 3rd, 1800 behind 2nd in South 4. A 1-han hand with a good wait, or 2 han with a bad wait?
+45cad41d	2 han with a bad wait
+bfa216aa	1 han with a good wait
+41824717	1000 points doesn't change your place (lesson 12).
+d3b9444c	Five pairs, but three ryanmen. Which direction?
+088b31aa	With many ryanmen, build runs, even one step back (lesson 10).
+74a48a56	4-shanten on turn 9. What is the goal?
+cf0400ee	Not dealing in
+cd77a7f5	Tenpai at all costs
+2d3ee12a	9 draws left: only about 17% reach tenpai (lesson 11).
+ecab2b72	Which 1-shanten ends in a ryanmen no matter what you draw?
+962e4aef	Perfect
+e71d548c	Two ryanmen, one with support. Whatever comes, one ryanmen remains.
+c3bb3fc4	A closed hand with three pairs. What should you do?
+a21bb8c1	Break one of the pairs
+3feb8059	Keep all three
+1438936a	Three pairs is the weakest shape when you don't plan to pon (RB1 §3.2.6).
+e867f07a	You have a Chun pair and two other pairs, and will certainly pon Chun. How many pairs do you keep?
+3558d6db	All three
+49414b24	Only two
+254ee515	After the pon two pairs remain, the best shape.
+87003e14	1-shanten with two ryanmen. You draw North (2 already out) and hold a lone 1s.
+a1f9f1eb	Keep North, cut 1s
+bdaec3d8	Cut North, keep 1s
+1998fd45	The hand needs nothing more. North is a safe tile for when someone riichis.
+aafbaff2	The same, but the lone tile is dora and opens up sanshoku.
+18cf3587	Keep that lone tile
+ee083f13	Still trade it for safety
+88718271	If it can add 3 han or more, keep it. The exception in RB1 §5.3.
+01011701	24 accepted tiles that mostly end in a kanchan, or 20 that mostly end in a ryanmen?
+cdb1a9e2	20 tiles
+37babce9	24 tiles
+685626a6	Lose 4 tiles at this step, gain twice the wait at the next.
+6cfaaa3f	<p>Blocks: 123m, 56m, 345p and 678p (with a spare 6p), 35s. 56m is a ryanmen, 35s a kanchan. Drop the kanchan: 20 tiles, all leading to good waits. The machine's choice (24 tiles) leads to a good wait with only 6.</p>
+38787e3c	<p>Two ryanmen, a pair, two sets: the hand needs nothing else. 1s and North are equally spare. Keep ‹1/› as a safe tile.</p>
+e7bdfd17	<p>345m, 234p and 6789p. ‹1/› stands alone, while 2p, 6p and 9p can all become the pair. Cutting 7m accepts 20 tiles, and all 20 lead to good waits.</p>
+742eec7a	<p>123m, 123p, 123s are done, plus a spare 1p and the ryanmen 56p. Cutting 1p accepts 1 more tile, but more than half of them end in a tanki. Cut ‹1/› or ‹2/›: 13 tiles, all leading to good waits, because 1p helps make the pair. It is also sanshoku 123.</p>
+b79cd4ae	<p>222m and 678m are done, 99p is the pair. 568p and 357s remain. Cut ‹1/› to keep the ryanmen 56p, and leave 357s alone: a ryankan that takes both 4s and 6s.</p>
+5ebe693b	<p>The hand from "24 tiles or 20 tiles". Cut one tile of the 68p kanchan.</p>
+e058768d	<p>Review of lesson 1. 789m and 678p are done, 99p is the pair, 34p is a ryanmen, 122m is the fifth block. ‹1/› belongs to none of them.</p>
+d0626837	Lesson 14 · Self-review
+b3c2be4d	‹1›← Course‹/1› · ‹2›Lesson 13‹/2› · ‹3›Reference: Reviewing a game‹/3›
+d19b5cb2	The last lesson. From here on, your own games are the textbook.
+3b152c02	~40 minutes · Hand analyzer → how to review a game → Mortal AI → mistake journal → 16-question final test
+7c807b0c	Review a game in 10 minutes
+5b1b4ebb	Don't review the whole game. Don't review hands you lost to bad luck. Stop only at <strong>decisions</strong>:
+bfe04ede	<strong>While playing:</strong> take a screenshot whenever you think for more than 5 seconds. That is exactly where your knowledge has a gap.
+78a0d911	<strong>After the game:</strong> open each screenshot, hide the result, and answer the question in the table below.
+8ca63729	<strong>Check with the machine:</strong> enter the hand in the analyzer above. If you were off by more than 4 ukeire tiles with no reason in han or safety, it is a mistake.
+44c58ac0	<strong>Write it down:</strong> at most 3 mistakes per game. More than that won't stick.
+d4bf4c5c	Situation
+7cc53b74	Ask yourself
+01776b72	A normal discard
+8e98a052	How many blocks do I have? Which block is this tile in?
+1efc95aa	Just reached tenpai
+803d9069	Do I meet 1 of the 3 riichi conditions?
+db0da5c5	Do I meet 2 of the 3 push conditions? How far down may I cut?
+44745bc6	A pon/chii button appears
+5b02ad13	Where is my yaku? What do I cut afterwards?
+780a15a7	Turns 1–3
+cef290c4	Run, value or defend?
+f0c6b0df	The last two hands
+a0b9a01a	How far am I from the players above and below?
+f5a3ce8a	<strong>Separate decisions from results.</strong> Pushing correctly by 2-out-of-3 and still dealing in is a good decision. Cutting a rank D tile at 2-shanten and getting away with it is a bad one. Only the second kind goes in the journal.
+7538fb55	Your mistake journal
+c0983d64	Mortal AI: what it can and can't review
+5b814c53	At ‹1›mjai.ekyu.moe‹/1›, the Mortal AI grades every discard you made, free, in under 10 seconds. It accepts four-player games from <strong>Tenhou, Mahjong Soul, Riichi City and Hime Mahjong</strong>.
+d36f8083	<strong>Hololive Mahjong is not on the list</strong> (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.
+169f80c5	Results look roughly like this (a made-up example). The first row deserves your attention, not the second:
+9e2adfa7	AI chose
+fa44b1cf	AI confidence
+39ba12e1	What to do
+2477c224	Very sure
+4fa9dde3	Stop and find the reason
+dc2d41bd	Undecided
+a3b53366	Skip
+3c35c53e	Same choice
+f6f96f8f	How to read the results without getting lost:
+e27d238f	Start where <strong>you and the AI differ and the AI is very sure</strong> (its choice has π near 100%, yours near 0). Skip the places where the AI hesitates too.
+b6b57b45	The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, send it to me.
+c5b74f9c	<strong>Ignore the rating</strong> of a single game. The author says that number swings a lot and isn't a reliable measure of skill.‹1›[mjai-reviewer FAQ]‹/1›
+c63527bd	The AI is trained on Tenhou's rank points, where 4th is punished very hard. In Holojan's Bronze room you may play a little more aggressively than it does.
+9d79ffcb	A 3–5 hour weekly schedule
+2cdab5de	Task
+84864ffd	Time
+21a4aa45	Play ranked, screenshot when unsure
+a09dd262	2–3 hours
+679953d6	Review 2 games, fill in the journal
+ff3d3794	30 minutes
+291cd1f5	Redo the exercises for the longest bar in your journal
+64f0acc4	The practice table on the ‹1›index‹/1›, X-ray off, 5 minutes a day
+c32ee1fe	Final test A · Decisions
+f48d3c79	Sixteen questions mixed from all 13 lessons. 13 or more correct means you have mastered the course. Below that, review the lessons you missed.
+f2ebe550	Final test B · Which tile do you cut?
+d414a89e	Final test C · Folding properly
+21d61ddf	Final test D · Call or not?
+4e2ea95c	<strong>You have finished the course.</strong> Go to the index, press "Copy results to send to your teacher" and paste them into the chat, with your mistake journal if you have one. From there I'll write lessons for your exact weak spots, based on real games instead of a book.
+6541fdce	<strong>Sources</strong> ‹1›mjai.ekyu.moe‹/1› · ‹2›mjai-reviewer FAQ‹/2›. <br>‹3›Where to go next: the rest of ‹4›Riichi Book 1‹/4› (§7.3 dama exceptions, §9.3 kan) and ‹5›Path of Houou‹/5›.‹/3›
+b1fb3fef	Previous: ‹1›Lesson 13 · Advanced efficiency‹/1› · ‹2›Reference‹/2› · ‹3›Index‹/3›
+a90bd98d	Non-dealer, tenpai on a kanchan, riichi only, no dora.
+c1af09de	Dama, look to improve
+aec1ca95	The one case for no riichi (lesson 3).
+58b8cec2	Facing riichi. You are tenpai on a ryanmen with a 2000-point hand.
+43c40056	Cut
+d826553b	Tenpai + good wait: 2 out of 3 (lesson 4).
+837c1d23	All 4 copies of ‹1/› are visible. Which tiles are no-chance?
+558765fd	2s and 3s
+e975bd58	3s and 5s
+ced03ced	A 4 wall saves 2 and 3 (lesson 8).
+2756d3cd	An opponent chiis 678p, then cuts 4s from the hand. Which area is dangerous?
+4a76ecb4	Chii then a different suit: the wait is next to that tile (lesson 8).
+cced2b68	A 3-han hand gets 1 more han in Hololive Mahjong. From 3900 to what?
+ef2b7d34	4 han 30 fu is mangan thanks to kiriage (lesson 6).
+1ec21a6e	South 4, you are 2nd, 9800 behind 1st (a non-dealer). What do you need to ron someone else?
+48c2d137	8000 doesn't cover 9800. A mangan tsumo would: it closes 10000 (lesson 12).
+9a1cdcb5	Turn 1, 5-shanten, no pairs, no suit.
+2084cb8f	Middle tiles first, keep honors
+9af63bf3	Honors first, as usual
+34cdab20	The Defend plan (lesson 11).
+3f4daaf4	<p>567m, 345p, 234s are done. 78s is a ryanmen, 24m a kanchan, and one 5p is spare. The machine cuts 5p to accept 27 tiles, but only 17 lead to good waits. Cut ‹1/›: 20 tiles, all 20 leading to good waits, because 4m connects to 567m and 5p can still become the pair (lesson 13).</p>
+0b7690b2	<p>567m, 678m, 123s are done. 67p is a ryanmen, 24p a kanchan. Cutting 1s accepts 24 tiles but only 10 lead to good waits. Break 24p: cutting 2p accepts 20, with 17 leading to good waits (lesson 13).</p>
+bdf0a28e	<p>Five full blocks: 4456m, 678p, 3445s, 99s. The lone honor goes first while the hand can still grow in so many ways: 38 tiles accepted (lesson 1).</p>
+be5a8056	<p>123m, 567p, 345s, 88s and 34m: you are already tenpai. Cut ‹1/› to wait on 2m and 5m. Don't miss tenpai while staring at blocks (lessons 1, 3).</p>
+00776873	Turn 7.
+6dccb581	<p>Two 7s on the table, two in your hand: a 7 wall. ‹1/› only fears a 78s ryanmen, which is now impossible. Cutting from your 7s pair, on the other hand, is very dangerous (lesson 8).</p>
+957d0994	<p>Two Haku are out and yours is the third: only Thirteen Orphans can win on it (lesson 4). 3m is suji of 6m, in second place.</p>
+f32ab567	A guaranteed yaku, and cutting 9m makes you tenpai on 5p right away. The call finishes a block and reaches tenpai together.
+6c8d2527	Turn 6. The dora is 8p and you have one. Closed hand.
+66da35d9	Closed, you have riichi, pinfu, tanyao and dora: about 8000. Chii leaves 2000. That is no-call rule 2 from lesson 5.
+100c0d2e	Turn 8. No yakuhai pairs.
+4dd8a862	After the pon there is no yaku: 1s and 9s rule out tanyao, and the runs rule out toitoi.
+af61e6cf	Reference · Calling
+a213f4a0	‹1›← Course‹/1› · Taught in: ‹2›Lesson 5‹/2›
+835f25bf	Calling: reference
+42b70878	Pon can take from anyone · chii only from the player on your left.
+9ad2feca	Don't call when (RB1 §9.1)
+fa176949	<strong>1.</strong> Cheap <em>and</em> slow (still ≥ 2-shanten with bad waits after the call).<br> <strong>2.</strong> Value drops from ≥ 7700 to ≤ 2000.
+4fd3af01	Call when
+158ff2cd	It completes a kanchan/penchan and gives tenpai. ‹1/›
+26caba1d	An open tenpai hand can switch to a better wait. ‹1/›
+b84b2e19	It locks in a yaku (ittsu, honitsu…). ‹1/›
+91ac83aa	The hand is expensive (≥ 7700 after opening), even if slow. The hand is fast (all good waits), even if cheap.
+31280ae1	You hold a closed yakuhai triplet <em>and</em> the call moves the hand forward. ‹1/›
+705f3b9e	You lead in South 4 · ≥ 2 riichi sticks on the table · you are a dealer who is behind.
+e67f5bf4	What opening costs
+837a890c	Lost
+bf366e89	Lose 1 han
+09b893f4	Yakuhai, tanyao (Hololive Mahjong allows open tanyao), toitoi
+e4f35360	Before you press the button
+33bf3b75	Will I have a yaku after the call?
+0f844154	What do I cut afterwards? If you don't know, don't call.
+3671c671	How much faster is it? How many points does it cost?
+818814de	Is the player on my right the dealer or the leader? (pon gives them extra turns)
+04624b57	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, ch.9.
+7825855b	Reference · Complex shapes
+79f6616c	‹1›← Course‹/1› · Taught in: ‹2›Lesson 2‹/2› · See also: ‹3›Five blocks‹/3›
+2d7070c4	Complex shapes: reference
+2fb3dca1	3–4 tile shapes worth more than their current ukeire suggests.
+7735875f	3-tile shapes
+539b3013	Rule
+ca4ba03e	3 kinds · 10
+2c0fb4d7	Don't break them early. If one of two must go, break the one with the strong taatsu (cut its +1 tile).
+9d897e0e	2 kinds · 6
+eef0ed4c	2 kinds · 8
+17ccc7de	Good while far from tenpai. Near tenpai, trade it for a ryanmen.
+ff66ac82	4-tile shapes
+4ca24bd9	8 kinds · 28 (3456/4567)<br>7 · 24 (2345/5678)<br>6 · 20 (1234/6789)
+9c197d03	Keep 3456/4567 until 1-shanten.
+5d065e81	4 kinds → run + ryanmen
+19df51ec	Keep until 1-shanten. If it survives to tenpai the wait is bad.
+04f3a049	Skip shape
+fbd5eb01	more than a lone tile
+e112873a	A skip tile is worth more than a true lone tile.
+e18a6532	Order of thinking when choosing a discard
+af87a7f0	Split into blocks and count (five blocks).
+65a5a705	Spot complex shapes: they may count as more than one block (nobetan = two runs).
+94d1f1d1	Prefer ukeire, <strong>unless</strong> the widest discard breaks a nobetan/nakabukure while you are still ≥ 2-shanten and the difference is small. Then keep the shape.
+4c86de77	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, §3.3 (tables 3.2–3.4).
+9961aa94	Reference · Defense
+093b2322	‹1›← Course‹/1› · Taught in: ‹2›Lesson 4‹/2›, ‹3›Lesson 8‹/3›
+6d458517	Defense: reference
+300a2813	When someone riichis or an open hand is tenpai.
+fa7d455a	Push or fold (2-out-of-3)
+898b0855	<strong>Push</strong> with ≥ 2: tenpai · hand ≥ 7700 · good wait.<br> <strong>Fold</strong> with ≥ 2: not tenpai · cheap · bad wait.
+9d628304	When pushing, which ranks may you cut? (RB1 §8.3)
+018a4ecb	You may cut
+77b8e20e	Anything (avoid rank D unless the wait is great and the hand very expensive)
+67073008	Rank C or safer; rank D only with a guaranteed mangan
+2fd237de	Rank B or safer
+1f98cbf9	<strong>Betaori</strong>: fold completely
+41ce64f4	1–4 · 2–5 · 3–6 · 4–7 · 5–8 · 6–9. Tiles 1/2/3 and 7/8/9 need <em>one</em> genbutsu three steps away. Tiles 4/5/6 need <em>both</em> sides.
+e7194323	Suji only blocks ryanmen. The suji of the riichi tile itself is dangerous.
+bfccc84e	Safety ranking
+3239f1e5	Genbutsu · the tile the left player just cut · the 4th copy of an honor
+784f10a4	3rd copy of an honor · 3rd copy of suji 1/9
+5d377d50	Suji 1/9 · 2nd copy of a guest wind (not yakuhai)
+5449c39d	2nd copy of an honor
+be224f5e	Suji 2/8 · suji 3/7, one-chance (early)
+043e409b	1st copy of an honor
+e2e5fdd1	One-chance (late) · non-suji 2/8
+bba9479e	Non-suji 3/7 · non-suji 4/5/6
+343376fa	"nth copy of an honor" = the nth one discarded on the table.
+0fb1639e	Kabe (count every visible tile: discards, your hand, dora indicator, called sets)
+e2bef977	Tiles 4/5/6: block both sides, each by suji <em>or</em> kabe.
+c7dc3ffb	3 visible = one-chance: trust it early; late it is almost an ordinary tile.
+49cc19e6	No-chance &gt; double one-chance &gt; one-chance (early) &gt; one-chance (late) ≈ non-suji.
+a00c9379	Kabe and suji are useless against toitoi / chiitoitsu.
+42d683f6	<strong>Treat as tenpai</strong> when: ≥ 3 called sets · a honitsu hand cuts its own suit · they keep cutting the tile just drawn.
+b00a52c3	<strong>Expensive</strong>: dora pon / red fives · honitsu · several yakuhai. <strong>Cheap</strong> (only tanyao/1 yakuhai, dora visible): no need to fold.
+becb3aba	Call, then discard
+6c84c160	Chii → same suit
+442ec552	Around that tile is fairly safe
+ae6829cb	Chii → different suit
+0fd4b38d	Around that tile is very dangerous
+0fec5825	Pon → anything
+24379d3f	Nothing to read
+5050a87e	What to check in 5 seconds
+eaf16a48	Honors with ≥ 2 out
+d0ffd967	Honors with 1 out · suji 4/5/6 · suji 2/8
+02353fbd	Pairs/triplets, 1s and 9s first
+2c0a296f	No safe tiles?
+d61f138c	Cut from a pair or triplet: once one passes, the same tile is safe next turn.
+8172902d	Prefer 1s and 9s (never loses to tanyao). Avoid dora and its neighbors.
+553fccc9	Sotogawa: a tile outside (further from 5 than) an early discard of the riichi player is fairly safe.
+ba7009ac	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, ch.8 (§8.2–8.4); ‹2›riichi.wiki — Kabe‹/2›.
+f8ce1bfe	Reference · Five blocks
+cdf87cc5	‹1›← Course‹/1› · Taught in: ‹2›Lesson 1‹/2›
+90733ea1	Five blocks: reference
+a5de6626	Print it and keep it by the screen while playing Hololive Mahjong.
+e716fae9	mpsz notation
+b857fd3b	<code>m</code> = man (萬), <code>p</code> = pin (●), <code>s</code> = sou (索), <code>z</code> = honors. <code>0</code> = red five.
+550138d9	‹1/› East
+7a34b580	‹1/› South
+724bb0f6	‹1/› West
+c60df749	‹1/› North
+c685f52d	‹1/› Haku
+62c62471	‹1/› Hatsu
+6ff0cc71	‹1/› Chun
+82049875	Example: <code>234m56m345p77p3568s</code> =
+0601346f	Blocks and tiles accepted
+ab6db941	Accepts
+f481f91e	Notes
+7fbf4d59	The standard for a "strong enough" block
+fb3ec356	3 tiles; good far from tenpai, weaker as tenpai gets closer
+50222f29	Takes 2m, 5m, and 4m (pair/triplet), RB1 table 3.2
+a4ffd148	Can upgrade to a ryanmen
+cf6a86e2	The weakest taatsu
+3808057e	Pair
+ed71d4c2	Best with exactly 2 pairs
+33b20954	Every turn
+5cd07a74	<strong>Split into blocks and count.</strong>
+89390d5b	<strong>= 5 blocks:</strong> cut a lone tile, or trim a 4-tile block to 3.
+090b653d	<strong>&gt; 5 blocks:</strong> if there is a useless lone tile, cut it and keep 6 blocks. If not, drop the weakest block (penchan, third pair). When dropping a 12 penchan, keep the tile that connects to another block.
+cdbdb23e	<strong>&lt; 5 blocks:</strong> keep lone tiles that connect (3–7), cut those that don't (worthless lone honors, then 1s and 9s).
+c7e53e2e	Two rules
+8f461902	No block needlessly weaker than a ryanmen.
+6f8a2e79	At most 3 tiles per block.
+327b8ca6	How to choose the block to drop
+b6a93c6a	In this order (RB1 §4.3): <strong>1.</strong> tile efficiency · <strong>2.</strong> hand value (dora, red fives, yaku) · <strong>3.</strong> safety of the tiles you will cut.
+f4bbc513	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, ch.3–4 (based on Fukuchi Makoto, <em>Haikouritsu Nyumon Doriru 76</em>).
+b8c334c5	Reference · Hand direction and bad hands
+b30840d0	‹1›← Course‹/1› · Taught in: ‹2›Lesson 10‹/2›, ‹3›Lesson 11‹/3›
+f4307677	Hand direction and bad hands: reference
+c8198062	Decide within the first three turns.
+d8daae65	Choosing a direction
+4b0056e5	You have
+5138694d	Go for
+67f271e5	5 pairs and 2 or more ryanmen
+e5a8926e	5 pairs, few ryanmen
+7d4a40fd	Chiitoitsu or toitoi
+86f68063	A dead pair, <em>or</em> no yakuhai pair, <em>or</em> ≥ 3 pairs of 3–7
+842b602f	None of the above
+ddad7e44	Five blocks in one suit + honors, plus another yaku
+118baa5f	Already ≥ 5200
+c32a4a03	Keep efficiency, don't change direction
+f8a722ea	Three plans for bad hands
+3b2fadcb	A yakuhai pair, close to tanyao. Pon at once, 1000 is fine
+d54e58b3	8 of one suit, 4–5 pairs, lots of dora. Slow but reaches 8000
+db1f4fa8	Everything else. Middle tiles first, keep honors
+c5abec7f	Chance of reaching tenpai (%)
+74dcceb9	Draws left
+7733ce89	The course's simulation of 61,716 hands: self-draws only, no calls, ignoring other players winning first.
+3c3adad3	Source: ‹1›Riichi Book 1‹/1›, §5.4, §5.5, §9.1.
+612d8bf5	Reference · Hand value
+9bbee73e	‹1›← Course‹/1› · Taught in: ‹2›Lesson 6‹/2›
+c92cd9af	Hand value: reference
+60c1fd91	Score benchmarks, and when to trade speed for han.
+5ff55127	Ron points (30 fu)
+e1139138	40 fu (closed hand with a closed triplet / bad wait): 1300 · 2600 · 5200 · mangan.
+a44447ad	<strong>Hololive Mahjong:</strong> 切り上げ満貫 is on by default: 4 han 30 fu and 3 han 60 fu = mangan (8000 / 12000). Mahjong Soul: 7700 / 11600.
+663832fc	1–3 han: 1 more han ≈ ×2 points → worth losing a few ukeire tiles.<br> Already 4 han (7700): go for speed.<br> Equal ukeire → choose value. Large difference → choose speed.
+50b58f17	The easiest han
+916b6c2a	Dora, red fives
+4e7e20ad	Tanyao, pinfu (drop blocks with a 1/9; a pinfu pair can't be yakuhai)
+bc9a7ad1	Sanshoku, ittsu, honitsu: only when nearly there
+d258b928	Go when: five blocks in one suit + honors, <em>and</em> another yaku (a yakuhai pair).
+d1986278	Don't go when: honitsu is the only yaku, or the hand is already ≥ 5200.
+099a11a6	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, §4.3, ch.5, ch.6.
+503b8771	Reference · Types of 1-shanten
+ccb87c50	‹1›← Course‹/1› · Taught in: ‹2›Lesson 13‹/2›
+c551affd	Types of 1-shanten: reference
+392ae93a	How many tiles you accept, and how many lead to a good wait.
+37b1db11	Type
+0b01a67a	Good wait
+9ce9cab0	Floaters
+3f97d1ed	No pair yet
+1876618c	When a few tiles apart, choose the side with more good waits.
+591fe0ce	Closed: 2 pairs beat 1, 4 pairs beat 3. About to pon: 3 pairs beat 2.
+1de81a71	With two ryanmen already: trade the spare for a safe tile, unless it can add 3 han or more.
+6d454d8c	Source: ‹1›Riichi Book 1‹/1›, §3.2.6–3.2.7, §5.3; numbers computed by this course.
+0cb9a496	Reference · Placement and the last hand
+90c06e9c	‹1›← Course‹/1› · Taught in: ‹2›Lesson 12‹/2›
+49f42a7b	Placement and the last hand: reference
+7b9dee14	Work out the gaps before South 4 is dealt.
+1c4624f3	Hololive Mahjong rank points (Bronze, 4 players)
+15bd2131	base + uma + (final score − 25000) ÷ 1000, rounded up
+538ac4cc	Base, tonpuu
+19bddc03	−5 to −20
+5747e3e0	Base, hanchan
+bd5f1bd7	−10 to −40
+80b637c8	Formula worked out for this course; it matches 4/4 real results on holojong.com. No data yet for Silver and above.
+c0739f61	How much tsumo closes (you are a non-dealer)
+b04655f0	Hand
+b8a58958	vs non-dealer
+0c22b09b	vs dealer
+d824169e	Direct ron: hand × 2. Each honba: +400 on tsumo.
+8badae17	Remember
+fde044db	Before South 4: if behind, get under 10000; if ahead, get over 10000 (12000 if you will be the dealer).
+274dc0dc	If nobody has 30000, the game isn't over.
+56eda547	Below 0 is tobi: the game ends at once.
+5f4cef9a	Leading in the last hand: any win will do, just don't deal in.
+f70db67a	Source: ‹1›Riichi Book 1‹/1›, ch.10; ‹2›holojong.com‹/2›; screenshots of the in-game rules.
+4ff0753a	Reference · Reading discards
+ef364a39	‹1›← Course‹/1› · Taught in: ‹2›Lesson 9‹/2›
+7ff5b6f3	Reading discards: reference
+e618bc4b	What is missing? Is the hand still changing? How many dora are left?
+dbbc787f	Signs and what to avoid
+54a15735	One suit missing entirely
+f8d39b26	The other two suits
+9585e74e	Many pons, a broken ryanmen
+6e687c8d	Tiles with 2–3 visible
+705b2e95	Open, only 2–8 exposed
+044eae8c	1s, 9s, honors
+f75c6d44	4, 5, 6 thrown very early
+ffe82531	Honors, 1s and 9s, then middle tiles
+5872ff01	Discard rhythm
+9a38fc93	Tedashi: the hand just changed. A middle-tile tedashi after a quiet stretch is the most suspicious.
+15497f0d	Repeated tsumogiri, including middle tiles: treat as tenpai.
+85fc4438	3 or more called sets: treat as tenpai.
+59a414ae	Reading gives probabilities. If you have genbutsu, cut genbutsu.
+dd888b72	Source: ‹1›Riichi Book 1‹/1›, §8.1.2, §8.4; ‹2›Path of Houou‹/2›.
+c322763e	Reference · Riichi
+203d623d	‹1›← Course‹/1› · Taught in: ‹2›Lesson 3‹/2›
+d0f6020f	Riichi or damaten: reference
+2c46afa6	Three questions in order, every time you reach tenpai.
+ecaf90fd	1 · Good wait or bad?
+66155e53	Good = ≥ 2 kinds <em>and</em> &gt; 4 live tiles.
+b0dada77	Nobetan / ryanmen next to a pair
+272730d0	<em>Bad:</em> shanpon · kanchan · penchan
+9a951c6b	<em>Bad:</em> tanki
+cd8ab9fe	A bad wait on a "cheap" tile (one few people need, such as an honor already out, or a suit everyone is discarding) can still deserve riichi. ≥ 3 winning tiles left → riichi; only 1–2 number tiles left → dama. (RB1 §7.3.1)
+9953cd28	2 · Riichi or not?
+e977e030	Riichi with ≥ 1 of: <strong>(1)</strong> ≥ 1 han besides riichi (dora / red fives count) · <strong>(2)</strong> a good wait · <strong>(3)</strong> being the dealer.<br> The only no-riichi case: non-dealer + riichi only + bad wait.<br> If you riichi → <strong>riichi now</strong>.
+bf0b3119	3 · Good wait or value?
+21747706	Minimum value &lt; 5200 → choose <strong>value</strong>. ≥ 5200 → choose the <strong>wait</strong>.
+9d6cffb7	Five reasons to dama (RB1 §7.3)
+85fe783f	A very bad wait (only 1–2 number tiles left), and a yaku to ron with.
+58d11c9b	Far ahead near the end; riichi would open the door for others.
+3f8b500c	Your wait is genbutsu of someone the whole table fears (riichi, dora pon…).
+3e9640de	Already ≥ 7700 on ron (with red fives), has a yaku, and the wait isn't good.
+b63386a4	Many tiles would clearly improve the hand.
+72fc00a8	Otherwise: riichi. When in doubt, riichi, and you will be right most of the time. (RB1 §7.2.1)
+939e9ed9	Source: Daina Chiba, ‹1›Riichi Book 1‹/1›, ch.7.
+20f64f6b	Reference · Reviewing a game
+20538c1a	‹1›← Course‹/1› · Taught in: ‹2›Lesson 14‹/2›
+53651688	Reviewing a game: reference
+4e083072	10 minutes, at most 3 mistakes.
+69dc3fd4	Screenshot whenever you think for more than 5 seconds.
+10bdc6eb	Hide the result and answer again.
+6a622845	Enter the hand in the ‹1›analyzer‹/1›. More than 4 tiles off with no reason: write it down.
+91cb0423	At most 3 mistakes. After 10 games, review the lesson for your most common one.
+7de37cd9	Grade decisions, not results.
+347ea488	‹1›mjai.ekyu.moe‹/1›: Tenhou, Mahjong Soul, Riichi City, Hime Mahjong. Not Hololive Mahjong. Four-player hanchan only.
+6e926b02	Only look where the AI is very sure and you differed. Ignore the rating.
+45830ee7	Source: ‹1›mjai-reviewer FAQ‹/1›.
+c26fe94f	Reference · All yaku
+04c6ba83	‹1›← Course‹/1› · Taught in: ‹2›Lesson 7‹/2›
+7e6a7222	All yaku: reference
+9d18a943	Hololive Mahjong rules (same as Mahjong Soul). Han shown as "closed / open"; "—" means not allowed when open.
+b37b2052	Group 1 · The backbone
+b8b25601	Closed tenpai, bet 1000, declare
+772a7e2c	Closed hand draws its winning tile
+6e605378	Only tiles 2–8<br>‹1/›
+1eb1eb49	4 runs, a valueless pair, a ryanmen win<br>‹1/›
+b69c6e84	1 / 1 per triplet
+dc6102b9	Triplet of dragons, round wind, seat wind (both = 2)<br>‹1/›
+8fb5ea75	Two identical runs
+019526cb	One run in all 3 suits
+665270c7	123-456-789 in one suit
+4a23fc93	Every set and the pair contain a 1, 9 or honor (at least 1 run)
+2d018d5b	One suit + honors
+9557d83d	Win within 1 go-around after riichi, no calls
+f716a97e	Riichi on the very first turn, before any call
+1229280a	Tsumo on the last tile of the wall · ron on the last discard
+0b7467d6	Win on the replacement tile after a kan
+887b4948	Ron a tile someone adds to their pon for a kan
+f3bfd87f	Three closed triplets (self-drawn)<br>‹1/›
+536ded46	The same triplet in 3 suits (e.g. 777m 777p 777s)<br>‹1/›
+8b17e32d	Three kans<br>‹1/›
+9c37defa	Two dragon triplets + a pair of the third (really ≥ 4 han with yakuhai)<br>‹1/›
+8231402c	Only 1s, 9s and honors (always with toitoi or chiitoitsu)<br>‹1/›
+3ee0ec1a	Like chanta but without honors<br>‹1/›
+eb7f0de1	Two iipeikou (doesn't combine with chiitoitsu)<br>‹1/›
+1bf76d2a	A single suit, no honors<br>‹1/›
+d12b288d	Yakuman (32000 · dealer 48000)
+26590ebf	All 13 kinds of 1/9/honor + 1 pair among them<br>‹1/›
+013c3794	Four closed triplets (ron only on a single wait)<br>‹1/›
+8e19d462	Three dragon triplets<br>‹1/›
+e4f3574e	Three wind triplets + a pair of the fourth · four wind triplets<br>‹1/›
+04f17d1c	All honors<br>‹1/›
+51601618	Only 2s 3s 4s 6s 8s and Hatsu<br>‹1/›
+3f6569fa	Only 1s and 9s<br>‹1/›
+6b190b16	1112345678999 in one suit + 1 more of that suit, closed<br>‹1/›
+bbaa79c1	Four kans<br>‹1/›
+b2b385da	Dealer wins on the deal · non-dealer tsumo on the first turn (before any call)
+284678c7	What is different in Hololive Mahjong (ホロじゃん)?
+3cc8361f	Compared with the in-game 役一覧 (screenshots from 2026-11-26): <strong>every yaku, its han and its open reduction are the same as in Mahjong Soul</strong>, including open tanyao, red fives in 5m, 5p and 5s, 4 double yakuman and nagashi mangan. The differences:
+93e55c7b	<strong>切り上げ満貫 is on by default:</strong> 4 han 30 fu and 3 han 60 fu = mangan (see the ‹1›hand value reference‹/1›).
+6147aaee	<strong>ローカル役 (local yaku)</strong> exist only in rooms that enable them: オープン立直 (riichi with an open hand, +1 han; a ron on a player without riichi is yakuman), 三色通貫 (123-456-789 across three suits, 2 / 1 han), 三連刻 (three consecutive triplets, 2 han). Ranked rooms don't use them.
+772ce0c6	Not yaku
+647b70cc	Dora, ura-dora and red fives add han but <strong>don't</strong> make a hand eligible to win.
+4b1db046	Source: ‹1›riichi.wiki — List of yaku‹/1›; Daina Chiba, ‹2›Riichi Book 1‹/2›, ch.1 and ch.5.
+a8a0cb24	The player on your left (kamicha)
+83e0b514	The player opposite (toimen)
+0b67599a	The player on your right (shimocha)
+e8f3cc18	Win
+644ad951	Score:
+a7abcf4e	(
+df3938ef	left)
+ad81fdbb	— done!
+776c8c74	just discarded</span> <span data-tile="
+cfdec059	tiles</td></tr>
+89dfa72a	Correct.
+aa34fad5	Not quite.
+f70f7fd7	‹1›<tr><th>Choice</th><th>Discard</th><th>Then</th><th>Ukeire</th></tr>
+1bb3d711	‹1›The table only measures speed (computed). Value and yaku are yours to weigh.‹/1›
+b01a8ef3	Genbutsu: perfectly safe
+7ad63dc8	Honor, ≥ 2 already discarded
+a2e6a2a6	No-chance 1/9 (kabe blocks the ryanmen)
+c17b9a97	Honor, 1 already discarded
+77250c17	No-chance (kabe blocks every ryanmen)
+e8ee0bb0	Suji 4/5/6 (both ends are genbutsu)
+8b3b9eb5	One-chance (early/mid hand)
+ca5b60d9	One-chance (late, almost an ordinary tile)
+65ce2221	Non-suji 2/8
+329c77e2	Non-suji 3/7
+417ebd60	left)
+e9b7ae4e	‹1›Situation
+eda13d1a	. An opponent riichis. You are folding: which tile is safest?</div>
+27033d60	‹1›Riichi player's discards (the sideways tile is the riichi tile):‹/1›
+48de4014	Other players have discarded:
+ffd66f2c	Called sets on the table (other players):
+65a01dac	Dora indicator:
+58db2d88	Your hand:
+453eeb56	Not the safest.
+f4d20155	‹1›<tr><th>Tile</th><th>Rank</th><th>Reason</th></tr>
+886af532	Last time you did
+6d509524	situations. Redo them from memory.
+ddcf753b	1-han yaku: a closed tenpai hand bets 1000 points and declares. The hand is then locked, with chances for ippatsu and ura-dora.
+41c97f60	1-han yaku: a closed hand draws its own winning tile.
+647326bc	1-han yaku (closed only): all 4 sets are runs, the pair isn't yakuhai, and you win on a ryanmen wait.
+bddf08ee	1-han yaku (closed only): two identical runs, e.g. 234m + 234m.
+65c30bb7	3-han yaku (open: 2): one suit (m, p or s) plus honors.
+eeadde1d	6-han yaku (open: 5): exactly one suit, no honors.
+6dc0d2a1	2-han yaku (open: 1): the same run in all three suits, e.g. 234m 234p 234s.
+7dfe222d	2-han yaku (open: 1): the runs 123-456-789 in one suit.
+26e7e91e	2-han yaku (open: 1): every set and the pair contain a 1, 9 or honor.
+b8533956	1 han per triplet: dragons (Haku, Hatsu, Chun), the round wind, or your seat wind.
+d4b85113	1-han yaku: only tiles 2–8, no 1s, 9s or honors. Hololive Mahjong allows it open.
+77601b8d	2-han yaku: all 4 sets are triplets (called or closed).
+07d6e584	2-han yaku (closed only): 7 different pairs.
+a5ef594d	Yakuman: 13 different 1/9/honor tiles, with one of them paired.
+b470e3ba	2-han yaku: three closed triplets (self-drawn, no pon).
+13b79565	2-han yaku: the same triplet in all three suits, e.g. 777m 777p 777s.
+f4733ad6	2-han yaku: three kans.
+7a5cd18f	2-han yaku: two dragon triplets + a pair of the third. Really ≥ 4 han, since both triplets are yakuhai.
+feffdf74	2-han yaku: only 1s, 9s and honors.
+4965176a	3-han yaku (open: 2): every set and the pair contain a 1 or 9, no honors.
+80b2268b	3-han yaku (closed only): two sets of iipeikou, e.g. 223344m + 667788p.
+d7e37ef0	2-han yaku: riichi on your very first discard, before any call.
+f2579300	1-han yaku: tsumo on the last tile of the wall.
+2a76218a	1-han yaku: ron on the last discard of the hand.
+1f973487	1-han yaku: win on the replacement tile drawn after a kan.
+22021e21	1-han yaku: ron the tile someone adds to their pon to make a kan.
+88729b37	Yakuman: triplets of all three dragons (Haku, Hatsu, Chun).
+92870774	Yakuman: four closed triplets.
+ef17302b	Yakuman: all honors.
+ad63a5d1	Yakuman: only 2s, 3s, 4s, 6s, 8s and Hatsu.
+e220bd26	Yakuman: only 1s and 9s.
+bd2079ab	Yakuman (chuuren poutou): 1112345678999 in one suit plus one more tile of it, closed.
+fe24cf1a	round wind
+a1b10f71	East in the East round, South in the South round. A triplet of the round wind is yakuhai.
+73697c18	seat wind
+d01d2569	The wind of your seat: the dealer is East, then South, West, North in turn order. A triplet of your seat wind is yakuhai.
+5bd0fab6	What allows you to win. Without at least one yaku you can't ron or tsumo (dora is not a yaku).
+4c6ad9cc	The highest limit hand: 32000 points (48000 for the dealer).
+9086518f	The unit of hand value. Every yaku and dora adds han; each han doubles the score until mangan.
+1c432001	Small points for the hand's shape and how you won; they matter for low-han hands.
+dd505389	Bonus tiles: 1 han each, but not a yaku. The dora is the tile after the indicator.
+f714ca63	Dora from underneath, revealed and counted only for a riichi winner.
+dc1b7d32	A red 5: each one is 1 dora.
+5b962bff	1-han yaku: win within one go-around after riichi, with no calls in between.
+81a56697	5 han (or 4 han with 40+ fu / 3 han with 70+ fu): 8000 points, 12000 for the dealer.
+0b6a6d08	6–7 han: 12000 points, 18000 for the dealer.
+8843245d	How many tiles you are from tenpai. 1-shanten = exactly one useful tile away.
+b5f446bc	One tile away from winning.
+72ee9b7a	The tiles (kinds and total) still out there that bring the hand closer to tenpai.
+b5bf7be6	Two-sided wait: 45 waits on 3 or 6 (8 tiles). A good wait.
+2d286328	Middle wait: 46 waits on 5 (4 tiles). A bad wait.
+da9595d1	Edge wait: 12 waits on 3, 89 on 7 (4 tiles). A bad wait.
+8782aef0	Two-pair wait: either pair becomes a triplet.
+78e9e9d1	Single wait: waiting for the tile that pairs a lone tile.
+f4369ba4	Four tiles in a row like 3456: a single wait on either end (3 or 6).
+37be8675	A two-tile block needing one more to become a set (ryanmen, kanchan, penchan).
+c5927483	Tenpai without declaring riichi: stay closed and say nothing.
+ee506387	Short for damaten: tenpai without riichi.
+b02da66c	A tile the riichi player discarded (or one others discarded after the riichi that they didn't ron): perfectly safe against them.
+a2e4495a	Tiles three apart (1-4, 2-5, 3-6, 4-7, 5-8, 6-9). If one is genbutsu, the other is safe against a ryanmen wait.
+8148b331	Folding completely: stop building and cut only safe tiles.
+8ded2f4a	Full push: cut whatever is needed to win, ignoring danger.
+a3bccdba	Waiting on a tile you have already discarded: you can't ron, only tsumo.
+d12670e1	"The wall": all 4 copies of a number are visible (discards, your hand, dora indicator, called sets). Nobody can have a ryanmen through it, so the tiles next to it become no-chance.
+ccecf3f7	A tile for which every possible ryanmen is blocked by kabe (or suji). As safe as suji 4/5/6 (rank A), but it can still lose to shanpon/tanki.
+107a30c5	Two neighboring numbers each have 3 copies visible: the opponent needs the last copy of both. Safer than one-chance, less than no-chance.
+d6f32ba4	Weaving: still aiming for tenpai but only cutting safe enough tiles; if the needed discard is too dangerous, change course.
+4b4c3e13	A chasing riichi: declaring riichi after an opponent already has.
+c39f0d64	Discarding a tile from inside the hand and keeping the drawn one: the hand just changed.
+47f5d13b	Discarding the tile just drawn: the hand didn't change.
+cf7651f4	Throwing early a tile that will be dangerous later, while it is still safe.
+2cd6182e	Tenpai in form: the shape is complete but may have no yaku. It still counts as tenpai on a draw.
+a2d06733	Bonus or penalty by final placement. Hololive Mahjong: +15, +5, −5, −15.
+609e2d77	Someone drops below zero: the game ends at once.
+0bb6e6b5	Repeat counters from dealer wins or draws. Each adds 300 points to a win.
+732f0fdd	"The outside": a tile further from 5 than one the riichi player cut early (early 3s → 1s, 2s fairly safe). Less reliable than suji.
+60411ec1	3 copies of a number are visible: only one is left for an opponent's ryanmen. Fairly safe early, almost ordinary late in the hand.
+a4bca6e9	Winning on someone's discard. The discarder pays everything.
+8dd6f49c	Winning on your own draw. The other three share the payment.
+008dc56f	Take a tile just discarded (by anyone) and add it to a pair in your hand to make a triplet. Opens the hand.
+7b3e09cc	Take a tile from the player on your left to make a run. Opens the hand.
+76bc6839	Four of a kind; you draw a replacement tile and a new dora is revealed.
+360ababa	Yaku that lose 1 han when the hand is open (honitsu, sanshoku, ittsu, chanta…).
+dbbd1136	A closed hand: no pon/chii/minkan yet.
+1a2f7428	Calling a tile (pon/chii/kan), which opens the hand.
+fbb78324	The player on your left: plays right before you, and you can chii their discards.
+b9020a1b	The player opposite.
+82692f89	The player on your right: plays right after you.
+1a99abeb	. Which tile do you cut?
+5715d17d	tiles /
+510cfecc	kinds
+074129c6	Not optimal.
+a8b5db4d	tiles.
+73997e1b	Highest ukeire:
+f742f52a	tiles
+139cb273	). Course answer: <strong>
+44be77ae	</strong>, which weighs shape quality, not just the next draw.
+f6200ee0	<tr><th>Cut</th><th>Shanten</th><th>Ukeire</th><th>Tiles that move you forward</th></tr>
+697ede45	Split blocks
+1bf7202f	Merge
+c29e73b2	Click another tile in the hand to compare it with yours.
+1602fc82	hands, correct:
+b70cf7ef	. Redo them from memory, without peeking at the answers.
+7113c153	run
+0de7b1be	triplet
+90bf7ee9	pair
+f9258b72	lone tile
+8aa1bc9f	Discards
+3df0ee90	Draw
+f3faa511	Back
+07370563	Autoplay
+63878752	Next
+14c12ba0	Step
+8878552e	Stop
+beaa5321	Not that one, try another tile.
+49c9d6ca	Click a tile in the hand to answer.
+cc8c5710	Start again
+86b4e420	Show answer
+a25f79d6	Next:
+d93b88b4	Incoming tile
+7254656d	Called sets
+186aa035	Discard
+166a46f1	Replay
+539251f1	Split a hand into blocks, cut the right spare
+b753ab02	Complex shapes
+21c7551e	Spot 3–4 tile shapes worth keeping
+1dc72d67	Riichi or damaten
+2846f0ad	Choose waits, decide on riichi
+e47f7fca	Push or fold
+9437c38e	Genbutsu, suji, the safety map
+6975f974	Calling
+77d8a493	When to pon, chii, or let it go
+53a1f2b2	Raising hand value
+e557fe4d	Stack han, read the score table
+e91272e6	Yaku map
+d85baa8f	Recognize yaku, choose a direction
+5f176252	Defense 2
+e25773cf	Kabe, weaving, reading open hands
+6d623483	Reading discards
+b6b3c938	Guess hands from what they throw
+191060cb	Choosing a direction
+75076768	Standard, chiitoitsu, toitoi, honitsu
+464ad912	Bad hands
+8afe63ba	Run, value or defend
+b517313b	Placement strategy
+e0dd7690	Rank points, last hand, sudden death
+24449be2	Advanced efficiency
+bb422592	Which 1-shanten gives good waits
+852ee544	Self-review
+f175d3f7	Hand analyzer, mistake journal, final test
+36970df4	Course index
+c71b013f	Riichi ranks
+37f4c79d	Options
+09ae248e	Tile numbers
+2559ef1e	Sound
+aae7c3fc	Light / dark
+d4afc978	Review
+d0249e76	Practice
+ce5734a5	Try it
+68849805	Theory
+804925fa	Go to section
+777b57e9	Practice $1
+439e82c0	Go to lesson
+b70f9f61	Back to index
+c211a717	East
+4ad35edf	South
+4416e205	West
+2ee835c1	North
+39525794	Haku (White)
+5903aefa	Hatsu (Green)
+f9e06260	Chun (Red)
+05f40133	red
+abb15358	man
+427313d9	pin
+7f55e998	sou
+ca272720	Practice table: draw and discard
+d294e5cc	Tap a tile to inspect it: what the hand accepts without it. Tap again to discard.
+24b4333a	Hover over a tile to see what the hand accepts without it. Click to discard.
+008241e9	Optimal
+f45672ff	18 draws
+303aecf3	Autoplay
+c5f88813	Undo
+28a72c4f	X-ray
+ea7b5516	New hand
+52572524	<p>A new hand. Which discard moves it forward fastest?</p>
+aed80b0c	With the best discard, you accept:
+f3366bb2	, you accept:
+baf9f096	and
+b5f7b71a	more kinds
+4650be05	<p>‹1›Optimal‹/1›
+720294f2	Tenpai! You are waiting on
+d6c31d72	No discard keeps more than
+3743b17a	Back 1 shanten
+dd555640	Missed
+e3201530	</span> Cutting
+1feb9669	means
+77a06a38	tenpai on
+5e13ba0f	accepting
+c72d9ea8	tiles.</p>
+7fb76384	<p>All 18 draws are gone.
+2cac4a53	You were tenpai, just unlucky.
+9356eacd	You didn't reach tenpai: that is normal, even for strong players.
+3b75cd25	<p>‹1›Tsumo!‹/1› You won on turn
+8f4696be	with
+70a11623	Optimal discards:
+1a7dfb27	turns.
+7da865ea	<p>‹1›Riichi!‹/1› Your hand is locked. From now on you discard what you draw, waiting on
+392801f8	<p>The machine always cuts the tile that keeps the most ukeire. Watch what it throws first and last.</p>
+805fa74d	<p>One turn undone. The next draw stays the same, so try another path.</p>
+65e04496	Try draws on each shape
+4bc04853	Choose a shape, then click a tile below to draw it. Outlined tiles move the shape forward.
+4cc8c34b	Click to draw
+1fbea07b	<p>Draw
+35556685	: <strong>makes a
+eec3a3bc	, with one spare to discard
+6b297dfb	What is left is a good wait.
+fd5ca550	: it fits nothing. Throw it back.</p>
+697968dd	Of these,
+3e2fb861	leave a ryanmen.
+2424c905	This shape accepts
+c86b83e5	Three-sided, 11 tiles left
+a0fb713d	Ryanmen, 8 tiles left
+c0e59083	Nobetan, 6 tiles left
+90903c58	Kanchan / shanpon, 4 tiles left
+40cd78cb	Tanki, 3 tiles left
+3dbe0a55	Nearly dead wait, 2 tiles left
+eba52c57	How much better is a good wait?
+353ad205	Each cell is one hand already in tenpai. Lit cells: drew the winning tile in time. Ron isn't counted, so real win rates are higher.
+da6644c9	Run 400 hands
+1d875d84	<label>‹1›9‹/1› draws left ‹2/›</label>
+c22d2883	Type of wait
+12ab0297	<p>Choose two waits, then run.</p>
+b175ddb6	<p>Exact values from the formula: <strong>
+83349de0	%</strong> and <strong>
+959849c2	The wider wait hits
+77afcf07	times as often, less than its tile count suggests.
+a10cd1ad	Nearly equal: now look at hand value instead.
+0b8b0531	Put down the riichi stick?
+3194c37f	Toggle the three conditions and watch the stick.
+561fea8f	1 han besides riichi
+1e599b4f	You are the dealer
+e2c56909	<p><strong>Riichi now.</strong>
+c9b3f90f	One condition is enough:
+aaad9eb8	/3 conditions, nothing to think about.
+e7b9fdf7	<p><strong>Dama.</strong> The only combination without riichi: non-dealer, riichi only, bad wait. Hold the hand and look for improvement.</p>
+85428217	Safety map with kabe
+e7001fe1	Click a tile to have the riichi player discard it. The whole map changes color.
+f04d1113	Safe tiles (A or better)
+c68d6013	Sample discards
+3e39098f	4m out
+62a85dd4	1m and 7m out
+6bde6b48	Click = visible tile
+6fea7524	Click = riichi discard
+c77d231b	Late hand
+a7545871	Clear all
+a0bd9526	<p>Green is safe, red is dangerous.
+07e91916	Tap
+9914a2f9	Hover over
+b92fc1a0	a tile to see why.</p>
+7d72ff13	Left player
+779eb719	Opposite player
+997f5942	Right player
+1fd75bd5	You
+1cdf5e15	Who discards, and what can you call?
+296faed1	Click an opponent's tile to make them discard it. Try the same tile from two different seats.
+a7fe8dde	<p>An opponent's turn.</p>
+4cba3af4	You can call
+beaa3e19	You can't call: <strong>chii only takes from the player on the left</strong>.
+a4c8baa9	It doesn't fit your hand.
+361be479	and n
+132605fc	skipped.</strong>
+a07b5fea	Nobody is skipped.
+592ef95f	You discard, then it is the right player's turn.
+90f92585	This Chun triplet is yakuhai: you already have a yaku.
+b88be798	Try another tile
+3b14db31	Red five
+c75f2559	Stack han into points
+d368acaf	Closed hand, ron, 30 fu, Hololive Mahjong rules. Click to add, click a block in the column to remove it.
+0fb06103	‹1›0‹/1›<span>points</span>
+9917eed8	Clear
+66919d69	The column is empty. Start with Riichi.
+be6b7d1d	<strong>You can't win.</strong> Dora and red fives add han but are not yaku.
+7c36bff0	Top of the scale.
+54183fa1	One more han: +
+44dbb93e	points.
+4bb7624b	Nearly double, worth slowing down a little.
+e350a6fb	One more han: <strong>+0 points</strong>. You need
+87d271c8	more han for the next step. Go for speed now.
+9bc57be6	Only tiles 2 to 8.
+b467cda5	Four runs, a valueless pair, a ryanmen win.
+ad0b4648	A triplet of dragons, the round wind or your seat wind.
+2e4ecb7b	Two identical runs.
+d115a28a	The same run in all three suits.
+39daa972	1 to 9 in one suit.
+7ee1d287	Every block has a 1, 9 or honor.
+553c9038	Four triplets. Every pon is progress.
+035e0000	Seven different pairs. The exception to 4 sets + 1 pair.
+c840ace8	One suit plus honors.
+2affa134	Like chanta but without honors.
+55e6c82f	Three dragon triplets.
+45ccdf6c	One hand, fourteen shapes
+30b5ea7f	Choose a yaku and watch the hand rearrange itself.
+98f485d2	Han closed
+c8bd8057	Han open
+291c6cb8	Lost when open.
+cd571199	1 han less when open.
+0aee3073	The first three discards are middle man and sou tiles. Most players throw honors first; this one doesn't.
+46dd80b8	Pon Hatsu: 1 han already. Still not a single pin.
+7bab9524	Chii in pin. Man and sou are all thrown away.
+7c44cf80	The first pin discard, and it comes from the hand: the hand is full and is adjusting its wait.
+18b189d0	Pin honitsu + Hatsu = 3 han. From discard 8 treat it as tenpai: avoid every pin and live honor.
+3d809dc3	Pon 2m: not yakuhai. So where is the yaku?
+fcc1ccf6	6s then 7s: a good ryanmen thrown away. Someone building runs wouldn't do that.
+9bba9a6d	Pon 9s: no more tanyao. A second pon and still no other yaku.
+4bd36187	Three triplets in three suits. Only toitoi makes sense.
+3a94799c	Toitoi, a shanpon wait on 3s and Chun. Suji and kabe are useless. Live honors are the most dangerous tiles.
+7460979e	Honors, 1s and 9s first. Normal, it tells you nothing yet.
+afba4bd4	Chii 456p with no dragon triplet: the yaku must be something else.
+d0069c5e	Pon 5s: everything exposed is 2 to 8, everything thrown is a 1, 9 or honor.
+477eb4aa	The last two are tsumogiri: the hand has stopped changing.
+ea7e0bc9	Open tanyao, usually just 1000–2000. Count reds and dora: if you can see them all, there is no need to fold.
+d43e40dc	5m, 4p, 6s right away: the easiest tiles to use. This player doesn't need middle tiles.
+54cf1047	Chii 789s. Still no 1, 9 or honor thrown.
+04d112d1	Chii 123p: every block touches an edge tile.
+20978cb0	Middle tiles are thrown the moment they are drawn.
+db9bc043	Open chanta, 1 han, usually cheap. Middle tiles 4, 5, 6 are almost safe against it; 1, 2, 3, 7, 8, 9 and honors are not.
+29e90b01	A normal start.
+85d0bf42	8s, 3s, 5s all come from the hand: it is being adjusted.
+74971927	Three tsumogiri in a row. Edge tiles don't say much yet.
+d3598888	4s and 8p are middle tiles, thrown without a thought. This hand needs nothing but its winning tile.
+40a16a36	Pinfu tenpai in dama. RB1 suggests ignoring dama because it is rare and hard to guess, but a run of middle-tile tsumogiri is a moment to be more careful.
+425ad31d	Winds, 1s and 9s first.
+6b5c98ed	A mix: some from the hand, some straight from the draw. No suit is being held back.
+cc5279b3	A standard hand, 2-shanten. Most discards look like this. Reading is about noticing when they DON'T.
+4d2e4d79	Open tanyao
+c2946324	Standard hand, still far
+9b2b6a22	Guess the hand from the discards
+8a226afb	Flip one tile at a time. Guess as soon as you can: earlier is better. Dimmed tiles are tsumogiri (discarded straight from the draw).
+346dd877	Case
+3c896a39	Tiles seen
+4a99ecba	Correct
+ce54115e	Flip next tile
+e84042a9	Your guess
+d137ce92	<p>Case
+437811a3	. Flip the first tile.</p>
+9886a637	<p>No more tiles to flip. Make your guess.</p>
+32f8a220	<p>Watch which suit is thrown and which is missing.</p>
+b0996be9	<p>Flip at least one tile first.</p>
+9823f78a	Play again from case 1
+54bdda5f	Next case
+071bb7a9	Correct, with just
+c68985eb	It was
+63fc17c1	Many pairs
+1ea1bd2e	One suit
+8d855f7f	All runs
+90c6ed43	Valued pairs
+46229002	Scattered
+3aec6c2f	Which direction is this hand closest to?
+2eefa1a7	Click a direction to see which tiles it keeps. Click a tile to discard it and draw a new one, and watch the bars change.
+516250e6	Closest
+dd9b2032	Deal at random
+44737750	man
+b5a454f8	pin
+1bcdb34a	sou
+9ab754f1	1 / open 1
+501494e1	2 / closed only
+4337cd12	2 / open 2
+0e30de97	3 / open 2
+f33f48c9	<p>Closest: <strong>
+6e3e0431	When tied, choose the one with more han, or the one that can still open.
+82911b80	dragon pair(s): one pon gives a yaku.
+72299d29	Is there still time for tenpai?
+0fa590d2	Drag the two sliders. 100 cells are 100 hands just like this one; lit cells reach tenpai in time with self-draws and perfect discards.
+4bdaa63b	Reaches tenpai
+d066ad00	<label>Hand is ‹1/› ‹2/›</label><label>Turn ‹3/› ‹4/›</label>
+b6bef1f1	0 (just dealt)
+d9f9957e	<strong>There is time.</strong> Build the hand normally.
+da29eb73	<strong>Borderline.</strong> Only continue if the hand is expensive or you can call to speed up. Start holding a safe tile or two.
+7f287220	<strong>Almost no time.</strong> Change the goal: don't deal in. Keep honors that are already out, and throw dangerous middle tiles before anyone riichis.
+fc8ebccd	How many rank points is this game worth?
+e904ad0b	Bronze room, 4 players. Choose a place and drag the final score.
+701f5828	Rank points
+99a4fca4	<label>Final score ‹1/› ‹2/›</label><label>4th penalty: ‹3/› ‹4/›</label>
+f737f293	<span>Place
+b5c071d5	base,
+32f28df6	from the score. With the same score, one place higher is worth
+e6fa6515	rank points, the same as
+d3feb1a7	000 table points.
+3e716988	South 4: what hand do you need to pass?
+285ff863	Enter the scores from your game. It finds the smallest hand for each way of winning, using Hololive Mahjong rules.
+5fe4c314	Right player
+29eff01e	Opposite player
+c8b3d56a	Left player
+b3597fe3	Score of
+6051919e	3rd, very close
+b1d331b8	Last, 1800 behind
+4f02fca6	2nd, 9500 behind
+5b686286	Leading under 30000
+c20d5423	points, closes
+2b94b8a5	points
+4ac00c30	not enough
+92ce9a6c	<tr><td>Pass <strong>
+e5047777	</strong><br><small>gap
+4998cdce	<table><tr><th></th><th>Ron on someone else</th><th>Tsumo</th><th>Ron on that player</th></tr>
+c834e781	You are in first.
+721c8fd3	But nobody has 30000, so the game isn't over. You need
+b357b385	more points to finish.
+53e914da	You lead 2nd by
+ebc8e038	points. A cheap, fast hand is enough.
+daa6e2c0	Use the <strong>Ron on someone else</strong> column as your benchmark: the most demanding but the most realistic.
+ac8413c9	(The total is
+ef4b001e	; it should normally be 100000.)
+a77a0591	Two ryanmen, one with a support tile that forms a second pair. Any tenpai still leaves a ryanmen.
+38368225	Slightly fewer tiles, but with a safe one ready for someone's riichi.
+91471bd3	Three sets and the pair are done, waiting for one of two lone tiles to find a partner. Accepts a lot, but often ends in a bad wait.
+f64c4dea	Make the pair and you get a ryanmen; complete the run and you wait on a tanki.
+5b878acc	If the ryanmen fills first, the kanchan is left.
+562acbda	Two bad waits
+c9607732	Either way it ends in a kanchan.
+821f75f0	Three lone tiles with 3 copies left each. Always ends in a tanki.
+3c2e80d5	Seven kinds of 1-shanten
+95989c73	All 1-shanten, all very different. Choose one, then click a tile below to draw it and see the final wait.
+85afec47	Draw
+8eb608f3	, cut
+cef9594f	good wait
+3f706140	bad wait
+94c46162	Analyze your own hand
+e0c31562	Click tiles below to add them, click tiles in the hand to remove them. Results appear once the hand is complete.
+644f9211	or type: 234m56m345p77p3568s
+08d2e746	Enter the hand in mpsz notation
+73067625	Called: 0 sets
+5a900981	Called:
+63f7de6f	sets
+94da54c9	Mark visible tiles
+75b2aa0f	Clear hand
+843b1101	Clear visible
+6ae26247	out
+4cdbd880	hand
+026079dc	<p><strong>You already have 4 sets and a pair.</strong> Remember to check for a yaku.</p>
+3e212b79	<p>Fastest: cut
+56218047	. The machine only measures speed, not han or safety.</p>
+429166f2	<table><tr><th>Cut</th><th>Leaves</th><th>Accepts</th><th>Useful tiles</th></tr>
+fe256bfa	tiles</td><td>
+0841c782	Tenpai, waiting on
+19cb0430	Accepts
+284a547e	tiles</strong>:
+14ce1780	Too many tiles for the number of called sets. Click tiles in the hand to remove some.
+e2fe4f48	Still missing
+80910b17	for ukeire,
+502e99cc	to choose a discard.
+b0015e3e	Wrong discard
+a129ac68	Pushed, should have folded
+a4c9e109	Folded, should have pushed
+1a6ec60d	Wrong call
+40fc5b01	Last-hand math
+cf826c5f	Misclick, rushed
+8fa86c55	Mistake journal
+e2a71a14	Write down at most 3 mistakes per game. After 10 games, the longest bar is the lesson to review.
+42652b73	What happened? E.g. E3, held non-suji 5s, dealt into a mangan
+6382ed21	Describe the mistake
+1e881842	Add mistake
+cb74569b	Copy journal to send to your teacher
+670ace2f	Riichi mistake journal⏎
+e1ce6922	No mistakes yet. Choose a type, write one sentence, press Add mistake.
+a530c97e	remove
+a03f414b	Who pays you how much?
+552329f4	Change the win type and seats. Points fly from the payer to you.
+67b1613b	You receive
+b51614c2	You are the dealer
+f8af3790	<span>You</span><small></small><b></b>
+319b340d	cut your tile
+aab5bcb0	One player pays everything
+350663a2	The three players share
+c3b75d89	Click another player to change who discarded: you receive the same amount, only the payer changes.
+c070612d	You are the dealer: all three pay the same.
+cb71eb29	The dealer (on the right) pays twice as much as the others. That is the downside of being dealer when someone else wins by tsumo.
+45fdd372	One mangan, three outcomes
+f7d1162d	You have 20000, your rival 34000. Click each way of winning.
+7b5efd71	Ron on someone else
+4277a3b2	Ron on that player
+ffd7c454	Reset
+9d342f95	The gap is 14000.
+2bdc9c6a	Closes <strong>
+64172112	You pass them by
+4da72635	Still behind by
+43c40056@0014-self-review.html	Fold
+1d8fb062@widgets2.js	Place
+1d8fb062@0012-placement.html	Place
+e1905d59@widgets2.js	Waiting on
+ce3dcb8a@widgets2.js	You have
+655d6e57@widgets.js	Meets
+a3b53366@calls.js	Pass
+a3b53366@widgets.js	Pass
+ad35b2da	Tiếng Việt

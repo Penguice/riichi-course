@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 7 · Yaku map</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0006-hand-value.html">Lesson 6</a> · <a href="../reference/yaku.html">Reference: All yaku</a></div>
+
+<h1>Lesson 7 · Yaku map</h1>
+<p class="subtitle">There are over 40 yaku, but only about 10 decide most winning hands. Learn them in the right order.</p>
+<p class="meta">~30 minutes · Review lessons 5–6 → 3 groups of yaku → name the yaku in 9 hands → choose a direction for 3 hands</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Recap: what is a yaku?</h2>
+<p>A <strong>yaku</strong> is what allows you to win. A hand needs <em>at least one yaku</em> to ron or tsumo. Dora and red fives make a hand more expensive, but they are <strong>not yaku</strong>: a hand with 5 dora and no yaku still can't win.</p>
+<div id="k-noyaku"></div>
+
+<p>A closed hand always has a "backup yaku": calling <strong>riichi</strong>. An open hand doesn't, so before any pon/chii you must know where your yaku comes from (lesson 5).</p>
+
+
+<div id="morph" class="stage-slot"></div>
+<h2>Group 1 · The backbone: learn these now</h2>
+<p>Riichi, tanyao, pinfu and yakuhai appear in most winning hands. For open hands, data from Tenhou's Houou room shows about <strong>64%</strong> have yakuhai and about <strong>28%</strong> have tanyao: these two are almost the only "tickets" for opening a hand.<a class="cite" href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">[Path of Houou]</a></p>
+<table>
+<tr><th>Yaku</th><th>Han</th><th>Condition</th><th>Example</th></tr>
+<tr><td>Riichi</td><td>1 · closed only</td><td>Closed tenpai, bet 1000 and declare</td><td>—</td></tr>
+<tr><td>Menzen tsumo</td><td>1 · closed only</td><td>Closed hand that draws its own winning tile</td><td>—</td></tr>
+<tr><td>Tanyao</td><td>1 · closed/open</td><td>Only tiles 2–8, no 1s, 9s or honors</td><td><span data-hand="234m 567m 345p 678s 55s" data-small></span></td></tr>
+<tr><td>Pinfu</td><td>1 · closed only</td><td>4 runs + a valueless pair + a ryanmen win</td><td><span data-hand="123m 456p 789p 345s 99s" data-small></span></td></tr>
+<tr><td>Yakuhai</td><td>1 per triplet</td><td>A triplet of dragons, the round wind, or your seat wind</td><td><span data-hand="555z 234m 678p 345s 22s" data-small></span></td></tr>
+</table>
+<p class="aside">Round wind: East in the East round, South in the South round. Seat wind: East if you are the dealer; the next player is South, then West, North. For the dealer in the East round, East is <em>double</em> (2 han).</p>
+<div id="k-wind"></div>
+
+
+<h2>Group 2 · Follow when the hand suggests it</h2>
+<p>Don't chase these from the start. Follow them when about 2/3 of the shape is already there (lesson 6).</p>
+<table>
+<tr><th>Yaku</th><th>Closed / open</th><th>Condition</th><th>Example</th></tr>
+<tr><td>Iipeikou</td><td>1 / —</td><td>Two identical runs</td><td><span data-hand="223344m" data-small></span></td></tr>
+<tr><td>Sanshoku</td><td>2 / 1</td><td>The same run in all three suits</td><td><span data-hand="345m 345p 345s" data-small></span></td></tr>
+<tr><td>Ittsu</td><td>2 / 1</td><td>123-456-789 in one suit</td><td><span data-hand="123456789p" data-small></span></td></tr>
+<tr><td>Honitsu</td><td>3 / 2</td><td>One suit + honors</td><td><span data-hand="123p 678p 999p 666z 11z" data-small></span></td></tr>
+<tr><td>Toitoi</td><td>2 / 2</td><td>Four triplets</td><td><span data-hand="222m 888p 444s 777z 33z" data-small></span></td></tr>
+<tr><td>Chiitoitsu</td><td>2 / —</td><td>Seven different pairs</td><td><span data-hand="11m 44m 77p 22s 55s 88s 33z" data-small></span></td></tr>
+<tr><td>Chanta</td><td>2 / 1</td><td>Every set and the pair contain a 1, 9 or honor</td><td><span data-hand="123m 789p 789s 111z 99m" data-small></span></td></tr>
+</table>
+<h3>Signs that you should follow</h3>
+<div id="k-sign"></div>
+
+
+<h2>Group 3 · Take them if they come</h2>
+<p>Don't build towards these yaku. Just know they exist so you don't miss them.</p>
+<h3>Luck or timing</h3>
+<div id="k-luck"></div>
+<h3>Rare</h3>
+<div id="k-rare"></div>
+<h3>Yakuman</h3>
+<p>32000 points, 48000 for the dealer. Don't chase them unless you start with 2 dragon triplets or 9 kinds of 1/9/honor tiles.</p>
+<div id="k-ykm"></div>
+
+<p>The full group 3 table (with han and example hands) is in the <a href="../reference/yaku.html">yaku reference</a>.</p>
+
+<h2>Practice A: which yaku does this hand have?</h2>
+<p>Default: East 1, you are South (seat wind South). Hands are split into sets for easy reading. Called sets (pon/chii) always come last and are mentioned in the question.</p>
+<div id="identify" class="quiz"></div>
+
+<h2>Practice B: which direction?</h2>
+<div id="direction" class="quiz"></div>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://riichi.wiki/List_of_yaku">riichi.wiki — List of yaku</a>: the full list with examples. Read groups 1 and 2 carefully, skim group 3. <br><span class="meta">Yaku strategy: <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, chapter 5 (sanshoku, ittsu, pinfu, honitsu, toitoi/chiitoitsu). Yaku rates in open hands: <a href="https://pathofhouou.blogspot.com/2020/08/analysis-yaku-rates-by-hand-type.html">Path of Houou — Yaku rates by hand type</a>.</span>
+</div>
+
+<div class="callout ask">
+<strong>Something unclear? Ask.</strong> For example "why does pinfu need a ryanmen wait?" or "does this hand have chanta?". Tip: hover over (or tap) any yaku name in the course to see its definition. Lesson 8 is <strong>Defense 2</strong>.
+</div>
+
+<footer>
+Previous: <a href="0006-hand-value.html">Lesson 6 · Raising hand value</a> · Next: <a href="0008-defense-2.html">Lesson 8 · Defense 2</a> · <a href="../reference/yaku.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-ykm"), [{ t: "Kokushi musou", p: "One of every 1, 9 and honor, plus one duplicate.", f: [ { hand: "19m 19p 19s 1234567z 7z" } ] },
+  { t: "Suuankou", p: "Four closed triplets.", f: [ { hand: "222m 555p 888s 444z 99m" } ] },
+  { t: "Daisangen", p: "Three dragon triplets.", f: [ { hand: "555z 666z 777z 234m 99p", good: "567z" } ] },
+  { t: "Tsuuiisou", p: "All honors.", f: [ { hand: "111z 222z 555z 666z 33z" } ] },
+  { t: "Ryuuiisou", p: "All green tiles: 2, 3, 4, 6, 8 of sou and Hatsu.", f: [ { hand: "234s 234s 666s 888s 66z" } ] },
+  { t: "Chinroutou", p: "All 1s and 9s.", f: [ { hand: "111m 999m 111p 999s 11s" } ] },
+  { t: "Chuuren poutou", p: "1112345678999 in one suit, plus any tile of that suit.", f: [ { hand: "1112345678999m 5m", good: "" } ] },
+  { t: "Shousuushii, daisuushii", p: "Three wind triplets and a pair of the fourth, or all four wind triplets.", f: [ { hand: "111z 222z 333z 44z 567p", good: "1234z", say: "Shousuushii" }, { hand: "111z 222z 333z 444z 55p", good: "1234z", say: "Daisuushii" } ] },
+  { t: "Suukantsu", p: "Four kans.", f: [ { hand: "77z", meld: "1111m 5555p 9999s 3333z" } ] },
+  { t: "Tenhou, chiihou", p: "The dealer is dealt a winning hand (tenhou), or a non-dealer wins on their very first draw before any call (chiihou).", f: [ { hand: "123m 456m 789p 345s 22z", say: "Any shape works, as long as you win on the first turn" } ] }]);
+
+MJ.cards(document.getElementById("k-rare"), [{ t: "Sanankou", tag: "2 han", p: "Three closed triplets, all self-drawn. The remaining set can be anything.", f: [ { hand: "222m 555p 888s 345s 99m", good: "2m5p" } ] },
+  { t: "Shousangen", tag: "2 han + 2 yakuhai", p: "Two dragon triplets and a pair of the third.", f: [ { hand: "555z 666z 77z 234m 678p", good: "567z" } ] },
+  { t: "Sanshoku doukou", tag: "2 han", p: "The same triplet in all three suits.", f: [ { hand: "777m 777p 777s 234m 55p", good: "7m7p7s" } ] },
+  { t: "Honroutou", tag: "2 han", p: "Only 1s, 9s and honors. Always comes with toitoi or chiitoitsu.", f: [ { hand: "111m 999p 111s 333z 99s" } ] },
+  { t: "Sankantsu", tag: "2 han", p: "Three kans.", f: [ { hand: "345s 88s", meld: "2222m 7777p 5555z", good: "" } ] },
+  { t: "Junchan", tag: "3 han, 2 open", p: "Every block has a 1 or 9, and no honors.", f: [ { hand: "123m 789m 123p 999s 11s", good: "19m1p19s" } ] },
+  { t: "Ryanpeikou", tag: "3 han, closed only", p: "Iipeikou twice.", f: [ { hand: "234m 234m 678p 678p 55s" } ] },
+  { t: "Chinitsu", tag: "6 han, 5 open", p: "A single suit, no honors.", f: [ { hand: "123s 456s 678s 888s 55s" } ] }]);
+
+MJ.cards(document.getElementById("k-luck"), [{ t: "Ippatsu", tag: "1 han", p: "Win within one go-around after riichi, with no calls in between.", f: [ { hand: "234m 567m 345p 99s 78s", river: "4z", say: "Turn 7: riichi, waiting on 6s, 9s" }, { hand: "234m 567m 345p 99s 78s", river: "4z", in: "6s", good: "6s", say: "Within that go-around someone cuts 6s. Ippatsu!" } ] },
+  { t: "Double riichi", tag: "2 han", p: "Riichi on your very first turn, before any call. Replaces the normal 1-han riichi.", f: [ { hand: "234m 567m 345p 99s 78s 1z", say: "Just dealt, and already tenpai" }, { hand: "234m 567m 345p 99s 78s", river: "1z", say: "Cut East on turn 1 and riichi" } ] },
+  { t: "Haitei", tag: "1 han", p: "Draw the winning tile as the <strong>very last tile</strong> of the wall.", l: { in: "Last tile of the wall" }, f: [ { hand: "234m 567m 345p 99s 78s", say: "One tile left in the wall, and it's your turn" }, { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Tsumo on the last tile" } ] },
+  { t: "Houtei", tag: "1 han", p: "Ron on the <strong>very last discard</strong> of the hand. That is why the final discard must be as safe as possible.", l: { in: "Last discard of the hand" }, f: [ { hand: "234m 567m 345p 99s 78s", say: "The wall is empty. The last player must discard" }, { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Ron on that tile" } ] },
+  { t: "Rinshan kaihou", tag: "1 han", p: "Declare a kan and win on the replacement tile.", l: { in: "Replacement tile", meld: "Kan" }, f: [ { hand: "234m 567m 99s 78s 5555p", good: "5p", say: "Tenpai, holding all four 5p" }, { hand: "234m 567m 99s 78s", meld: "5555p", say: "Declare kan and draw a replacement" }, { hand: "234m 567m 99s 78s", meld: "5555p", in: "6s", good: "6s", say: "The replacement is the winning tile" } ] },
+  { t: "Chankan", tag: "1 han", p: "An opponent has called pon and now adds the fourth tile for a kan. If that is your winning tile, you can ron it, even though it isn't a discard.", l: { meld: "Opponent's pon", in: "They try to add" }, f: [ { hand: "234m 567m 345p 99s 78s", meld: "666s", say: "You wait on 6s, but they hold three" }, { hand: "234m 567m 345p 99s 78s", meld: "666s", in: "6s", good: "6s", say: "They draw the fourth and call kan. Ron!" } ] }]);
+
+MJ.cards(document.getElementById("k-sign"), [{ t: "Sanshoku, ittsu", p: "When 2 of the 3 runs are there and the third has started.", f: [ { hand: "345m 345p 35s 678m 22p", good: "345m345p35s", say: "Two 345 runs done, 4s missing" }, { hand: "345m 345p 345s 678m 22p", good: "345m345p345s", say: "Sanshoku" } ] },
+  { t: "Honitsu", p: "One suit plus honors make up about 9–10 tiles, and you have a yakuhai pair.", f: [ { hand: "1134678s 55z 2z 4m 9p 7p", good: "1134678s55z2z", say: "10 sou and honor tiles" }, { hand: "11s 345s 678s 555z 2z 9s", good: "5z", say: "A few turns later: honitsu + Haku" } ] },
+  { t: "Chiitoitsu", p: "When you have 5 or more pairs and the rest is scattered.", f: [ { hand: "11m 44m 77p 99p 33s 6s 2z 5z", good: "14m79p3s", say: "Five pairs, three lone tiles" } ] },
+  { t: "Toitoi", p: "When you have many pairs and have already called pon once or twice.", f: [ { hand: "88p 444s 33s", meld: "222m 777z", good: "8p3s", say: "Two pairs left: either one wins" } ] }]);
+
+MJ.cards(document.getElementById("k-wind"), [{ t: "East round, you are South", p: "The round wind is East (for everyone), your seat wind is South (just you). West and North are worthless for you.", f: [ { hand: "111z 222z", good: "1z2z", say: "1 han per triplet" }, { hand: "333z 444z", dim: "34z", say: "0 han" } ] },
+  { t: "East round, you are the dealer", p: "East is both the round wind and your seat wind.", f: [ { hand: "111z", good: "1z", say: "One triplet, 2 han (double)" } ] }], { small: true });
+
+MJ.cards(document.getElementById("k-noyaku"), [{ t: "3 dora, 0 yaku", tag: "can't ron", p: "Closed but no riichi, with 1m and 9p and a kanchan wait. When someone cuts 7s you can only watch.", f: [ { hand: "123m 789p 340p 55s 68s", good: "0p5s", say: "Dora 5s: three han, no yaku at all" }, { hand: "123m 789p 340p 55s 68s", in: "7s", hot: "7s", say: "Can't ron", l: { in: "Someone cuts" } } ] },
+  { t: "0 dora, 1 yaku", tag: "can ron", p: "The cheapest hand can still win, as long as it has a yaku.", f: [ { hand: "234m 678p 99s 45s", meld: "666z", say: "Hatsu already called" }, { hand: "234m 678p 99s 45s", meld: "666z", in: "3s", good: "3s6z", say: "Ron, 1000 points", l: { in: "Someone cuts" } } ] }]);
+
+MJ.yakuMorph(document.getElementById("morph"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Your hand has 3 han. What does 1 more han do to the score (non-dealer)?",
+    opts: ["From 3900 to 8000", "From 3900 to 5200"], answer: 0, why: "1–4 han: each han nearly doubles the score. Hololive Mahjong also rounds 4 han 30 fu up to 8000 (lesson 6)." },
+  { q: "A cheap hand, still 2-shanten with kanchan after the call. Should you pon?",
+    opts: ["No: cheap and slow", "Yes: calling is faster"], answer: 0, why: "No-call rule 1 (lesson 5)." },
+  { q: "Two lone honors with equal ukeire: Haku and North (you are South, East round). A pinfu hand with no pair yet. Which do you cut?",
+    opts: ["Haku, it can't be a pinfu pair", "North, because it has no value"], answer: 0,
+    why: "A pinfu pair can't be a valued one (lesson 6, RB1 §5.3)." }
+]);
+
+MJ.mcq(document.getElementById("identify"), [
+  { q: 'Closed hand, riichi declared, ron on <span data-tile="2m"></span> (waiting with 34m).<span data-hand="234m 567p 345s 678s 99p" data-small></span>',
+    opts: ["Riichi + pinfu", "Riichi + pinfu + tanyao"], answer: 0,
+    why: "Pinfu holds: 4 runs, a valueless 99p pair, a ryanmen win. No tanyao because the pair is 9p." },
+  { q: 'Haku called, ron.<span data-hand="234m 678p 345s 33s 555z" data-small></span>',
+    opts: ["Only yakuhai (Haku)", "Yakuhai + tanyao"], answer: 0,
+    why: "With a Haku triplet there can't be tanyao. 1 han." },
+  { q: 'Chii on 345m, ron.<span data-hand="678p 234s 666s 55m 345m" data-small></span>',
+    opts: ["Tanyao (open), 1 han", "No yaku at all"], answer: 0,
+    why: "Every tile is 2–8: tanyao. Hololive Mahjong allows open tanyao (喰いタン あり)." },
+  { q: 'Closed hand, no riichi, draws <span data-tile="2p"></span> (single wait on 2p).<span data-hand="123m 456m 789m 345s 22p" data-small></span>',
+    opts: ["Ittsu + menzen tsumo, 3 han", "Only ittsu, 2 han"], answer: 0,
+    why: "Closed ittsu 2 han + menzen tsumo 1 han. No pinfu because of the single wait (tanki)." },
+  { q: 'Chii on 234p, ron. How many han?<span data-hand="234m 234s 678m 11z 234p" data-small></span>',
+    opts: ["1 han (open sanshoku)", "2 han (sanshoku)"], answer: 0,
+    why: "Sanshoku loses 1 han when open. The pair of East is the round wind, but only a yakuhai <em>triplet</em> gives han, not a pair." },
+  { q: 'Hatsu called, ron.<span data-hand="234p 567p 999p 11p 666z" data-small></span>',
+    opts: ["Honitsu + Hatsu, 3 han", "Chinitsu + Hatsu, 6 han"], answer: 0,
+    why: "One suit (pinzu) + honors (Hatsu) is honitsu, 2 han when open, plus 1 han for Hatsu. Chinitsu can't contain honors." },
+  { q: 'Closed hand, riichi declared, ron.<span data-hand="11m 33m 55p 77p 22s 66s 44z" data-small></span>',
+    opts: ["Riichi + chiitoitsu", "Riichi with no other yaku"], answer: 0,
+    why: "Seven different pairs: chiitoitsu, 2 han. The one regular exception to 4 sets + 1 pair." },
+  { q: 'Closed hand, damaten (no riichi), 3 dora. Someone cuts <span data-tile="5s"></span>.<span data-hand="123m 789p 46s 678s 99s" data-small></span>',
+    opts: ["You can't ron: there is no yaku", "You can ron: 3 dora is 3 han"], answer: 0,
+    why: "Dora is not a yaku. Closed without riichi, no tanyao (1m, 9p), no pinfu (kanchan wait): no yaku. Tsumo would work (menzen tsumo)." },
+  { q: 'Pon on 2m and 8p, ron on <span data-tile="4s"></span> (3s/4s shanpon wait).<span data-hand="444s 777z 33s 222m 888p" data-small></span>',
+    opts: ["Toitoi + Chun, 3 han", "Only Chun, 1 han"], answer: 0,
+    why: "Four triplets: toitoi, 2 han even when open. The closed Chun triplet is yakuhai, +1 han." }
+]);
+
+MJ.mcq(document.getElementById("direction"), [
+  { q: 'Early in the hand, which direction?<span data-hand="23m 567m 34p 678p 45s 77s" data-small></span>',
+    opts: ["Stay closed: riichi + tanyao/pinfu", "Open early for a fast tenpai"], answer: 0,
+    why: "All 2–8 ryanmen: a natural riichi + tanyao + pinfu hand. Opening loses pinfu and riichi and leaves a 1-han tanyao." },
+  { q: 'Which direction for this hand?<span data-hand="55z 66z 234p 57p 9p 2m 8m 1s 4z" data-small></span>',
+    opts: ["Pon dragons, pinzu honitsu", "Stay closed, wait to riichi"], answer: 0,
+    why: "Two dragon pairs are two yakuhai tickets. Pinzu already has 234p, 57p, 9p: honitsu + yakuhai easily reaches mangan. Drop 2m, 8m, 1s, 4z over time." },
+  { q: 'Which direction for this hand?<span data-hand="11m 44m 77p 99p 33s 6s 2z 3z 8m" data-small></span>',
+    opts: ["Chiitoitsu", "Standard hand, keep 6s 8m"], answer: 0,
+    why: "You have 5 pairs and the rest is scattered: chiitoitsu is only 1-shanten. When choosing a single wait, honors are usually good because opponents tend to discard them." }
+]);
+</script>
+</body>
+</html>

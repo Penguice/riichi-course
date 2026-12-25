@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 14 · Self-review</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/calls.js?v=61"></script>
+<script src="../assets/defense.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0013-advanced-efficiency.html">Lesson 13</a> · <a href="../reference/self-review.html">Reference: Reviewing a game</a></div>
+
+<h1>Lesson 14 · Self-review</h1>
+<p class="subtitle">The last lesson. From here on, your own games are the textbook.</p>
+<p class="meta">~40 minutes · Hand analyzer → how to review a game → Mortal AI → mistake journal → 16-question final test</p>
+
+<div id="ana" class="stage-slot"></div>
+
+<h2>Review a game in 10 minutes</h2>
+<p>Don't review the whole game. Don't review hands you lost to bad luck. Stop only at <strong>decisions</strong>:</p>
+<ol>
+<li><strong>While playing:</strong> take a screenshot whenever you think for more than 5 seconds. That is exactly where your knowledge has a gap.</li>
+<li><strong>After the game:</strong> open each screenshot, hide the result, and answer the question in the table below.</li>
+<li><strong>Check with the machine:</strong> enter the hand in the analyzer above. If you were off by more than 4 ukeire tiles with no reason in han or safety, it is a mistake.</li>
+<li><strong>Write it down:</strong> at most 3 mistakes per game. More than that won't stick.</li>
+</ol>
+<table>
+<tr><th>Situation</th><th>Ask yourself</th><th>Lesson</th></tr>
+<tr><td>A normal discard</td><td>How many blocks do I have? Which block is this tile in?</td><td><a href="0001-five-block-method.html">1</a>, <a href="0002-complex-shapes.html">2</a>, <a href="0013-advanced-efficiency.html">13</a></td></tr>
+<tr><td>Just reached tenpai</td><td>Do I meet 1 of the 3 riichi conditions?</td><td><a href="0003-riichi-judgement.html">3</a></td></tr>
+<tr><td>Someone riichis</td><td>Do I meet 2 of the 3 push conditions? How far down may I cut?</td><td><a href="0004-defense-basics.html">4</a>, <a href="0008-defense-2.html">8</a></td></tr>
+<tr><td>A pon/chii button appears</td><td>Where is my yaku? What do I cut afterwards?</td><td><a href="0005-calling.html">5</a></td></tr>
+<tr><td>Turns 1–3</td><td>Run, value or defend?</td><td><a href="0010-hand-direction.html">10</a>, <a href="0011-bad-hands.html">11</a></td></tr>
+<tr><td>The last two hands</td><td>How far am I from the players above and below?</td><td><a href="0012-placement.html">12</a></td></tr>
+</table>
+<div class="rule-box"><strong>Separate decisions from results.</strong> Pushing correctly by 2-out-of-3 and still dealing in is a good decision. Cutting a rank D tile at 2-shanten and getting away with it is a bad one. Only the second kind goes in the journal.</div>
+
+<h2>Your mistake journal</h2>
+<div id="log" class="stage-slot"></div>
+
+<h2>Mortal AI: what it can and can't review</h2>
+<p>At <a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a>, the Mortal AI grades every discard you made, free, in under 10 seconds. It accepts four-player games from <strong>Tenhou, Mahjong Soul, Riichi City and Hime Mahjong</strong>.</p>
+<div class="aside"><strong>Hololive Mahjong is not on the list</strong> (checked December 2026). To use Mortal, play one extra <strong>hanchan</strong> a week in Mahjong Soul or Tenhou and paste the link. Mortal only grades hanchan, not tonpuu. Discards, riichi and defense are the same skills in every game.</div>
+<p>Results look roughly like this (a made-up example). The first row deserves your attention, not the second:</p>
+<table><tr><th>You cut</th><th>AI chose</th><th>AI confidence</th><th>What to do</th></tr>
+<tr class="isbest"><td><span data-tile="5s"></span> 1%</td><td><span data-tile="9m"></span> 97%</td><td>Very sure</td><td>Stop and find the reason</td></tr>
+<tr><td><span data-tile="1p"></span> 41%</td><td><span data-tile="4z"></span> 52%</td><td>Undecided</td><td>Skip</td></tr>
+<tr><td><span data-tile="8p"></span> 88%</td><td><span data-tile="8p"></span> 88%</td><td>Same choice</td><td>Skip</td></tr></table>
+<p>How to read the results without getting lost:</p>
+<ul>
+<li>Start where <strong>you and the AI differ and the AI is very sure</strong> (its choice has π near 100%, yours near 0). Skip the places where the AI hesitates too.</li>
+<li>The AI can't explain itself. When you find a difference, look for the reason using the question table above. If you can't find it, send it to me.</li>
+<li><strong>Ignore the rating</strong> of a single game. The author says that number swings a lot and isn't a reliable measure of skill.<a class="cite" href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">[mjai-reviewer FAQ]</a></li>
+<li>The AI is trained on Tenhou's rank points, where 4th is punished very hard. In Holojan's Bronze room you may play a little more aggressively than it does.</li>
+</ul>
+
+<h2>A 3–5 hour weekly schedule</h2>
+<table>
+<tr><th>Task</th><th>Time</th></tr>
+<tr><td>Play ranked, screenshot when unsure</td><td>2–3 hours</td></tr>
+<tr><td>Review 2 games, fill in the journal</td><td>30 minutes</td></tr>
+<tr><td>Redo the exercises for the longest bar in your journal</td><td>30 minutes</td></tr>
+<tr><td>The practice table on the <a href="../index.html">index</a>, X-ray off, 5 minutes a day</td><td>30 minutes</td></tr>
+</table>
+
+<h2>Final test A · Decisions</h2>
+<p>Sixteen questions mixed from all 13 lessons. 13 or more correct means you have mastered the course. Below that, review the lessons you missed.</p>
+<div id="ex1" class="quiz"></div>
+
+<h2>Final test B · Which tile do you cut?</h2>
+<div id="ex2" class="drill"></div>
+
+<h2>Final test C · Folding properly</h2>
+<div id="ex3" class="drill"></div>
+
+<h2>Final test D · Call or not?</h2>
+<div id="ex4" class="drill"></div>
+
+<div class="callout ask"><strong>You have finished the course.</strong> Go to the index, press "Copy results to send to your teacher" and paste them into the chat, with your mistake journal if you have one. From there I'll write lessons for your exact weak spots, based on real games instead of a book.</div>
+
+<div class="source"><strong>Sources</strong> <a href="https://mjai.ekyu.moe/">mjai.ekyu.moe</a> · <a href="https://github.com/Equim-chan/mjai-reviewer/blob/master/faq.md">mjai-reviewer FAQ</a>. <br><span class="meta">Where to go next: the rest of <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a> (§7.3 dama exceptions, §9.3 kan) and <a href="https://pathofhouou.blogspot.com/">Path of Houou</a>.</span></div>
+
+<footer>
+Previous: <a href="0013-advanced-efficiency.html">Lesson 13 · Advanced efficiency</a> · <a href="../reference/self-review.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.analyzer(document.getElementById("ana"));
+MJ.mistakes(document.getElementById("log"));
+MJ.mcq(document.getElementById("ex1"), [
+  { q: "Non-dealer, tenpai on a kanchan, riichi only, no dora.", opts: ["Dama, look to improve", "Riichi"], answer: 0, why: "The one case for no riichi (lesson 3)." },
+  { q: "Facing riichi. You are tenpai on a ryanmen with a 2000-point hand.", opts: ["Push", "Fold"], answer: 0, why: "Tenpai + good wait: 2 out of 3 (lesson 4)." },
+  { q: 'All 4 copies of <span data-tile="4s"></span> are visible. Which tiles are no-chance?', opts: ["2s and 3s", "3s and 5s"], answer: 0, why: "A 4 wall saves 2 and 3 (lesson 8)." },
+  { q: "An opponent chiis 678p, then cuts 4s from the hand. Which area is dangerous?", opts: ["Quanh 4s", "Quanh 7p"], answer: 0, why: "Chii then a different suit: the wait is next to that tile (lesson 8)." },
+  { q: "A 3-han hand gets 1 more han in Hololive Mahjong. From 3900 to what?", opts: ["8000", "5200"], answer: 0, why: "4 han 30 fu is mangan thanks to kiriage (lesson 6)." },
+  { q: 'South 4, you are 2nd, 9800 behind 1st (a non-dealer). What do you need to ron someone else?', opts: ["Haneman", "Mangan"], answer: 0, why: "8000 doesn't cover 9800. A mangan tsumo would: it closes 10000 (lesson 12)." },
+  { q: "Turn 1, 5-shanten, no pairs, no suit.", opts: ["Middle tiles first, keep honors", "Honors first, as usual"], answer: 0, why: "The Defend plan (lesson 11)." }
+]);
+MJ.discardDrill(document.getElementById("ex2"), [
+  { hand: "24567m3455p23478s", accept: "2m", explain: "<p>567m, 345p, 234s are done. 78s is a ryanmen, 24m a kanchan, and one 5p is spare. The machine cuts 5p to accept 27 tiles, but only 17 lead to good waits. Cut <span data-tile=\"2m\"></span>: 20 tiles, all 20 leading to good waits, because 4m connects to 567m and 5p can still become the pair (lesson 13).</p>" },
+  { hand: "566778m2467p1123s", accept: "2p4p", explain: "<p>567m, 678m, 123s are done. 67p is a ryanmen, 24p a kanchan. Cutting 1s accepts 24 tiles but only 10 lead to good waits. Break 24p: cutting 2p accepts 20, with 17 leading to good waits (lesson 13).</p>" },
+  { hand: "4456m678p3445s99s2z", explain: "<p>Five full blocks: 4456m, 678p, 3445s, 99s. The lone honor goes first while the hand can still grow in so many ways: 38 tiles accepted (lesson 1).</p>" },
+  { hand: "12334m5677p34588s", explain: "<p>123m, 567p, 345s, 88s and 34m: you are already tenpai. Cut <span data-tile=\"7p\"></span> to wait on 2m and 5m. Don't miss tenpai while staring at blocks (lessons 1, 3).</p>" }
+], { key: "0014" });
+MJ.safetyDrill(document.getElementById("ex3"), [
+  { river: "9m1z1s4p2m7z", others: "7s7s3z", dora: "1p", hand: "77s9s5p34m678m2s5z56p8p", kabe: true, ctx: "Turn 7.", explain: "<p>Two 7s on the table, two in your hand: a 7 wall. <span data-tile=\"9s\"></span> only fears a 78s ryanmen, which is now impossible. Cutting from your 7s pair, on the other hand, is very dangerous (lesson 8).</p>" },
+  { river: "1p9s4z6m3p8p", others: "5z5z2s", dora: "9m", hand: "33m5z456s67p24p1s7s9p8s", kabe: true, ctx: "Turn 7.", explain: "<p>Two Haku are out and yours is the third: only Thirteen Orphans can win on it (lesson 4). 3m is suji of 6m, in second place.</p>" }
+], { key: "0014" });
+MJ.callDrill(document.getElementById("ex4"), [
+  { hand: "234m46p678s22s77z9m", tile: "7z", from: "opposite", ctx: "Turn 6, no riichi.", answer: "pon", explain: "A guaranteed yaku, and cutting 9m makes you tenpai on 5p right away. The call finishes a block and reaches tenpai together." },
+  { hand: "234m56m34p678p455s", tile: "4m", from: "left", ctx: "Turn 6. The dora is 8p and you have one. Closed hand.", answer: "pass", explain: "Closed, you have riichi, pinfu, tanyao and dora: about 8000. Chii leaves 2000. That is no-call rule 2 from lesson 5." },
+  { hand: "123m99p46s789s4z55p", tile: "5p", from: "right", ctx: "Turn 8. No yakuhai pairs.", answer: "pass", explain: "After the pon there is no yaku: 1s and 9s rule out tanyao, and the runs rule out toitoi." }
+], { key: "0014" });
+</script>
+</body>
+</html>

@@ -124,6 +124,7 @@
         hand.querySelectorAll(".tile").forEach(function (x) {
           if (bestIds.indexOf(+x.dataset.id) >= 0) x.classList.add("best");
         });
+        MJ.rings(hand);
         var mine = res.filter(function (r) { return r.discard === id; })[0];
         var html = '<span class="verdict ' + (ok ? "ok" : "no") + '">' + (ok ? "Đúng." : "Chưa tối ưu.") + "</span> ";
         html += "Bạn đánh " + MJ.tileName(id) + " → " + SH(mine.shanten) + ", ukeire " + mine.total + " lá. ";

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 3 · Riichi or damaten</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0002-complex-shapes.html">Lesson 2</a> · <a href="../reference/riichi-judgement.html">Reference: Riichi</a></div>
+
+<h1>Lesson 3 · Riichi or damaten</h1>
+<p class="subtitle">You are tenpai. Which wait do you choose, and do you call riichi?</p>
+<p class="meta">~25 minutes · Review lessons 1–2 → theory → 8 wait choices → 6 riichi decisions</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Why it matters</h2>
+<p>Riichi Book 1 calls riichi a <strong>"low-risk, high-return"</strong> attack, and counts pointless damaten as one of the two biggest sins in riichi mahjong.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.1, §7.3]</a> When you riichi, opponents must slow down or fold. They reach tenpai less often, so you get more draws and deal in less. At low ranks online, beginners often make both mistakes: riichi with worthless hands on terrible waits, and dama with hands that deserve riichi.</p>
+
+<h2>Terms</h2>
+
+<div id="k-terms"></div>
+
+
+<h2>Step 1: good wait or bad wait?</h2>
+<p>A wait is <strong>good</strong> when it has at least 2 kinds and more than 4 winning tiles.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 table 7.1]</a></p>
+<table>
+<tr><th>Wait</th><th>Example</th><th>Wins on</th><th>Tiles</th><th></th></tr>
+<tr><td>Three-sided</td><td><div data-hand="34567m" data-small></div></td><td>2m 5m 8m</td><td>up to 11</td><td>good</td></tr>
+<tr><td>Ryanmen</td><td><div data-hand="45s" data-small></div></td><td>3s 6s</td><td>8</td><td>good</td></tr>
+<tr><td>Nobetan</td><td><div data-hand="3456m" data-small></div></td><td>3m 6m</td><td>6</td><td>good</td></tr>
+<tr><td>Shanpon (2 pairs)</td><td><div data-hand="55m 99p" data-small></div></td><td>5m 9p</td><td>4</td><td>bad</td></tr>
+<tr><td>Kanchan / Penchan</td><td><div data-hand="46s" data-small></div></td><td>5s</td><td>4</td><td>bad</td></tr>
+<tr><td>Tanki (single wait)</td><td><div data-hand="1z" data-small></div></td><td>1z</td><td>3</td><td>bad</td></tr>
+</table>
+<p class="aside">Those are theoretical counts. In play, subtract tiles you can see (in the discards and in called sets). A 6–9s ryanmen with all four 9s gone is really just a penchan.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.3.1]</a></p>
+
+
+<div id="race" class="stage-slot"></div>
+<p>Examples of "subtract what you can see":</p>
+<div id="k-dead"></div>
+
+<h2>Step 2: riichi or not?</h2>
+<div class="rule-box">
+<h3>The riichi rule <span class="meta">(RB1 §7.1)</span></h3>
+<p>Call riichi if <strong>at least one</strong> of these three is true:</p>
+<ol>
+<li>Your hand has at least <strong>1 han besides riichi</strong> (dora and red fives count).</li>
+<li>Your hand has a <strong>good wait</strong>.</li>
+<li>You are the <strong>dealer</strong>.</li>
+</ol>
+<p style="margin-bottom:0">The only case for no riichi: <em>non-dealer + riichi only (0 other han) + bad wait</em>. Then stay dama and look for improvement. If you do riichi, <strong>riichi immediately</strong>.</p>
+</div>
+
+
+<div id="rule" class="stage-slot"></div>
+<h2>Step 3: good wait or higher value?</h2>
+<p>Sometimes you can choose between a good wait on a cheap hand and a bad wait on a more expensive one.</p>
+<div class="rule-box">
+<p><strong>Minimum</strong> hand value (on ron) <strong>under 5200</strong> → prefer <strong>value</strong>.<br><strong>5200 or more</strong> → prefer the <strong>good wait</strong>.</p>
+<p class="meta" style="margin-bottom:0">Why: under 5200, one more han nearly doubles your points, while a bad wait rarely cuts your winning chance by more than half.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §7.2.2]</a></p>
+</div>
+
+<h3>Good reasons to dama <span class="meta">(more in a later lesson)</span></h3>
+<p>RB1 §7.3 lists five cases. The two most common: (a) the hand is <strong>already expensive, 7700 or more</strong> without riichi (with red fives, as in Hololive Mahjong) and has a yaku to ron with; (b) you are <strong>far ahead in the last hand</strong> and riichi would give others a chance to pass you.</p>
+<div id="k-dama"></div>
+
+
+<h2>Practice A: choosing a wait at tenpai</h2>
+<p>Every hand can reach tenpai in several ways. Click the discard that leaves the most winning tiles. Graded by the calculator; "ukeire" here means winning tiles. Two hands review lessons 1–2.</p>
+<div id="drill" class="drill"></div>
+
+<h2>Practice B: riichi or damaten?</h2>
+<p>All situations are turns 6–8 of East 1 unless stated otherwise.</p>
+<div id="scen" class="quiz"></div>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chapter 7: Riichi judgement</em> (pages 163–188). Especially §7.1 (three-condition rule), §7.2.2 (good wait or high value) and §7.3 (five reasons to dama). It also has special rules for chiitoitsu not covered here.
+</div>
+
+<div class="callout ask">
+<strong>Something unclear? Ask.</strong> For example "does my hand have pinfu?", "how do I know what this hand is worth?", or paste a tenpai situation from your game. Please share your scores: they decide whether to move on to <em>defense</em> or review tile efficiency.
+</div>
+
+<footer>
+Previous: <a href="0002-complex-shapes.html">Lesson 2 · Complex shapes</a> · Next: <a href="0004-defense-basics.html">Lesson 4 · Push or fold</a> · <a href="../reference/riichi-judgement.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-dama"), [{ t: "Already expensive, has a yaku", tag: "dama", p: "Tanyao + pinfu + 1 red five + 2 dora = 5 han, already mangan. Riichi adds 1 han but it is still 8000, and it only scares people off the tiles you need.", f: [ { hand: "234m 340p 678p 55s 67s", good: "0p5s", say: "Dora 5s. Waiting on 5s, 8s", in: "4s", l: { in: "Dora indicator" } } ] },
+  { t: "Expensive but no yaku", tag: "must riichi", p: "Lots of dora here too, but 1m and 9p rule out tanyao and the kanchan wait rules out pinfu. In dama you can't ron.", f: [ { hand: "123m 789p 340p 55s 68s", hot: "1m9p68s", good: "0p5s", say: "No yaku" } ] }]);
+
+MJ.cards(document.getElementById("k-dead"), [{ t: "Ryanmen in name only", p: "78s waits on 6s and 9s, 8 tiles in theory. With all four 9s gone only the four 6s remain, just like a penchan.", f: [ { hand: "234m 567m 345p 66p 78s", in: "6s 9s", good: "69s", say: "8 winning tiles", l: { in: "Wait" } }, { hand: "234m 567m 345p 66p 78s", in: "6s", river: "9999s", hot: "9s", say: "4 winning tiles left: bad wait", l: { in: "Wait", river: "Visible on the table" } } ] },
+  { t: "A kanchan that hits", p: "The reverse: a narrow wait on a tile nobody needs is better than it looks.", f: [ { hand: "234m 567m 345p 66p 79s", in: "8s", good: "8s", river: "99s7s", say: "Many 7s and 9s are gone: few people still keep 8s", l: { in: "Wait", river: "Visible on the table" } } ] }]);
+
+MJ.cards(document.getElementById("k-terms"), [{ t: "Damaten (dama)", p: "Tenpai with a closed hand, without calling riichi. You can only ron if the hand already has a yaku.", f: [ { hand: "234m 567m 345p 66s 78s", say: "Tenpai on 6s, 9s. Say nothing." } ] },
+  { t: "Immediate riichi (insta-riichi)", p: "Call riichi on the very turn you reach tenpai, without waiting for a \"nice\" moment.", f: [ { hand: "234m 56m 345p 66s 78s 1z", in: "7m", good: "7m", say: "Draw 7m, just reached tenpai" }, { hand: "234m 567m 345p 66s 78s", river: "1z", say: "Turn East sideways and put down 1000 this very turn" } ] },
+  { t: "Han, dora, red fives", p: "Han is the unit of hand value. Each dora and each red five adds 1 han. Four-player rooms have 3 red fives, one per suit.", f: [ { in: "7s", hand: "234m 067m 340p 66s 78s", good: "0m0p", say: "Indicator 7s means the dora is 8s", l: { in: "Dora indicator" } }, { hand: "234m 067m 340p 66s 78s", good: "0m0p8s", say: "2 red fives + 1 dora = 3 extra han" } ] }]);
+
+MJ.waitRace(document.getElementById("race"));
+MJ.riichiRule(document.getElementById("rule"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "You have 7 blocks, including the penchan 89m and the kanchan 46m. Which goes first?",
+    opts: ["Drop the penchan 89m first", "Drop the kanchan 46m first", "Keep both and drop a pair", "Don't drop any of the blocks"], answer: 0,
+    why: "Penchan is the weakest block. Cut 9m and the 8m still joins 46m (lesson 2, hand 3)." },
+  { q: "3445m nakabukure: keep it until when?",
+    opts: ["Until the hand is 1-shanten", "Until the hand is tenpai", "Break it straight away", "Keep it to the very end"], answer: 0,
+    why: "Keep it at 2-shanten or more; break it at 1-shanten, because if it survives to tenpai the wait is terrible." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "457m234p678s345s11z",
+    explain: '<p>Cut <span data-tile="7m"></span> to keep the ryanmen <span data-tile="4m"></span><span data-tile="5m"></span> (3m, 6m = 8 tiles). Cutting 4m leaves the kanchan 57m, only 4 tiles.</p>' },
+  { hand: "556m99p234p678s345s",
+    explain: '<p>Cut <span data-tile="5m"></span>: the ryanmen 56m stays (4m, 7m = 8 tiles) with 99p as the pair. Cutting 6m gives a 55m + 99p shanpon, only 4 tiles.</p>' },
+  { hand: "12m34m567p2p88p345s6z",
+    explain: '<p><em>Review of lesson 1.</em> 5 blocks. The lone 2p can replace the penchan 12m; the lone Hatsu can\'t. Cut <span data-tile="6z"></span>.</p>' },
+  { hand: "3456m234p678s345s1z",
+    explain: '<p>Cut <span data-tile="1z"></span>: the nobetan <span data-tile="3m"></span><span data-tile="4m"></span><span data-tile="5m"></span><span data-tile="6m"></span> waits on 3m and 6m (6 tiles). Keeping 1z is a single wait on 1z (3 tiles).</p>' },
+  { hand: "34567m234p678s11z9p",
+    explain: '<p>Cut <span data-tile="9p"></span>: <span data-tile="3m"></span>…<span data-tile="7m"></span> is a <strong>three-sided</strong> wait: 2m, 5m, 8m (11 tiles).</p>' },
+  { hand: "2445p68m345s11z789s",
+    explain: '<p><em>Review of lesson 2.</em> Cut 2p, leaving 445p (ryanmen + 1). The hand keeps exactly 2 pairs.</p>' },
+  { hand: "1113m234p678s345s5z",
+    explain: '<p>Cut <span data-tile="5z"></span>. The shape <span data-tile="1m"></span><span data-tile="1m"></span><span data-tile="1m"></span><span data-tile="3m"></span> waits on <strong>2 kinds</strong>: 2m (11m pair + run 123m) and 3m (triplet 111m + 33m pair). 7 tiles in total, versus 3 for a single wait on Haku. Easy to miss!</p>' },
+  { hand: "4566m234p678s345s1z",
+    explain: '<p>Cut <span data-tile="1z"></span>. <span data-tile="4m"></span><span data-tile="5m"></span><span data-tile="6m"></span><span data-tile="6m"></span> waits on 3m and 6m: either 45m + the 66m pair, or 456m + a single 6m. 6 tiles in total.</p>' }
+], { key: "0003" });
+
+MJ.mcq(document.getElementById("scen"), [
+  { q: 'You are a non-dealer with no dora. You just reached tenpai: <div data-hand="234m567p34s678s99s"></div>Waiting on 2s–5s, the hand has pinfu.',
+    opts: ["Riichi this very turn", "Damaten, no riichi"], answer: 0,
+    why: "Pinfu (1 han) and a ryanmen wait: conditions 1 and 2 both hold. Riichi now; don't wait to upgrade to tanyao." },
+  { q: 'You are a non-dealer with no dora. You just reached tenpai: <div data-hand="234m567p46s678s99p"></div>Kanchan wait on 5s, no yaku.',
+    opts: ["Riichi this very turn", "Damaten, no riichi"], answer: 1,
+    why: "This is the one case where RB1 says no riichi: non-dealer + riichi only + bad wait. Stay dama and hope for 3s or 7s to switch to a ryanmen." },
+  { q: 'The same hand, but now <strong>you are the dealer</strong>: <div data-hand="234m567p46s678s99p"></div>',
+    opts: ["Riichi this very turn", "Damaten, no riichi"], answer: 0,
+    why: "Condition 3: the dealer scores 1.5 times as much and keeps the deal after a win. Riichi." },
+  { q: 'You are a non-dealer. Same hand, but the 5p is a <strong>red five</strong>: <div data-hand="234m067p46s678s99p"></div>',
+    opts: ["Riichi this very turn", "Damaten, no riichi"], answer: 0,
+    why: "Red five = 1 han besides riichi (condition 1). If you riichi, riichi now, even on a kanchan." },
+  { q: 'Non-dealer, no dora. Either discard gives tenpai: <div data-hand="234m567p678p455s55z"></div>Cut 5s → ryanmen 3s–6s (8 tiles), riichi only. Cut 4s → shanpon 5s + Haku (4 tiles); winning on Haku adds yakuhai.',
+    opts: ["Riichi, cut 5s, wait on 3s–6s", "Riichi, cut 4s, shanpon wait"], answer: 1,
+    why: "The minimum hand (riichi, 1 han ≈ 1300) is far below 5200, so prefer value: winning on Haku doubles your points. This is the kind of example in RB1 §7.2.2. You riichi either way." },
+  { q: 'South 4 (last hand), you are the dealer and leading: <strong>You 39000</strong>, South 22900, West 13000, North 25100. You are tenpai with a good ryanmen wait and a yaku.',
+    opts: ["Riichi this very turn", "Damaten, no riichi"], answer: 1,
+    why: "Dama is already safe enough: nobody can pass you with a single mangan. Riichi costs 1000 points and your ability to defend, letting North pass you with a mangan tsumo. This is the example in RB1 §7.3.2." }
+]);
+</script>
+</body>
+</html>

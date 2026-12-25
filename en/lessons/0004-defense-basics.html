@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 4 · Push or fold</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/defense.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0003-riichi-judgement.html">Lesson 3</a> · <a href="../reference/defense.html">Reference: Defense</a></div>
+
+<h1>Lesson 4 · Push or fold</h1>
+<p class="subtitle">Somebody calls riichi. Do you keep going or run, and if you run, which tile do you cut?</p>
+<p class="meta">~25 minutes · Review lessons 2–3 → theory → 6 push/fold situations → 6 safe-tile situations</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Why it matters</h2>
+<p>In Hololive Mahjong, 4th place loses 15 placement points (uma) on top of the points lost, and the game ends at once when someone drops below zero. Online riichi games usually punish 4th hardest at high ranks. There, the fastest way to lose points is dealing into somebody's expensive hand. Defense is also required before learning <strong>calling</strong> and <strong>playing bad hands</strong>: open hands and bad hands are both weak against riichi, so you must know when and how to run.</p>
+
+<h2>Terms</h2>
+<div id="k-terms"></div>
+<p class="meta">Genbutsu is 100% safe against the riichi player because of the furiten rule.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.1]</a></p>
+
+<h2>Step 1: push or fold?</h2>
+<div class="rule-box">
+<h3>The 2-out-of-3 rule <span class="meta">(RB1 §8.1)</span></h3>
+<p>When an opponent is tenpai (usually after riichi):</p>
+<p><strong>Push</strong> if your hand meets ≥ 2 of: <strong>tenpai</strong> · <strong>expensive</strong> (at least 7700) · <strong>good wait</strong>.<br> <strong>Fold</strong> if your hand has ≥ 2 of: <strong>not tenpai</strong> · <strong>cheap</strong> · <strong>bad wait</strong>.</p>
+<p class="meta" style="margin-bottom:0">For a hand that isn't tenpai, "good wait" means: even if you reach tenpai in the worst way, you still get a good wait. Chiitoitsu always ends in a bad wait (tanki), so a chiitoitsu that isn't tenpai almost always folds to riichi, even with 2 dora.</p>
+</div>
+
+<h2>Step 2: you fold. Which tile?</h2>
+
+<h3>Suji</h3>
+<div id="suji" class="stage-slot"></div>
+
+<p>About <strong>two thirds</strong> of riichi hands wait on a ryanmen or better.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.2]</a> A ryanmen always waits on two tiles three apart: 1–4, 2–5, 3–6, 4–7, 5–8, 6–9. Such a pair is a <strong>suji</strong>. If the riichi player has discarded <span data-tile="4m"></span>, they can't ron on a 1–4m ryanmen (furiten), so <span data-tile="1m"></span> is safer.</p>
+<table>
+<tr><th>Tile</th><th>Is suji (safer) when the riichi player has discarded</th></tr>
+<tr><td>1 · 2 · 3</td><td>4 · 5 · 6 (one is enough)</td></tr>
+<tr><td>7 · 8 · 9</td><td>4 · 5 · 6 (one is enough)</td></tr>
+<tr><td>4 · 5 · 6</td><td><strong>both</strong> sides: 4 needs 1 <em>and</em> 7; 5 needs 2 <em>and</em> 8; 6 needs 3 <em>and</em> 9</td></tr>
+</table>
+<p class="aside">A common trap: the riichi player has discarded <span data-tile="1p"></span>, so you think <span data-tile="4p"></span> is safe. In fact 4p can still be the winning tile of a 5-6p ryanmen (waiting 4–7p). Also, suji only blocks <em>ryanmen</em> waits. Kanchan, penchan, shanpon and tanki can still win on a suji tile. And the suji of the riichi tile itself is as dangerous as any normal tile.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.2.2]</a></p>
+
+<h3>Safety ranking (condensed from RB1 table 8.5)</h3>
+<table>
+<tr><th>Rank</th><th>Tile type</th></tr>
+<tr><td>100%</td><td>Genbutsu</td></tr>
+<tr><td>AAA</td><td>Honor with ≥ 2 already discarded</td></tr>
+<tr><td>AA</td><td>Suji 1/9</td></tr>
+<tr><td>A+</td><td>Honor with 1 already discarded</td></tr>
+<tr><td>A</td><td>Suji 4/5/6 (both sides)</td></tr>
+<tr><td>BBB · BB+</td><td>Suji 2/8 · Suji 3/7</td></tr>
+<tr><td>BB-</td><td>Honor nobody has discarded</td></tr>
+<tr><td>B</td><td>Non-suji 1/9</td></tr>
+<tr><td>C · DDD</td><td>Non-suji 2/8 · non-suji 3/7</td></tr>
+<tr><td>DD</td><td>Non-suji 4/5/6: the most dangerous</td></tr>
+</table>
+<p class="meta">Why are non-suji 4/5/6 the most dangerous? Two ryanmen can win on them (4 is hit by both 1–4 and 4–7). 3/7 is worse than 2/8 because a penchan can hit it too. This table leaves out <em>kabe</em> (tiles blocked because all 4 copies are visible), which comes in a later lesson.</p>
+
+<h2>Safety map</h2>
+<p>This is the ranking above applied to all 34 tiles. Try the "4m out" button, then add 1m and 7m and watch 4m change color.</p>
+<div id="smap" class="stage-slot"></div>
+<h2>Practice A: push or fold?</h2>
+<p>In every situation: one opponent just called riichi, it is mid-hand, and you are not leading.</p>
+<div id="push" class="quiz"></div>
+
+<h2>Practice B: choose the safest tile</h2>
+<p>You have decided to fold. Read the riichi player's discards and click the safest tile in your hand. Graded automatically using the ranking above (<a href="../assets/defense.js">defense.js</a>).</p>
+<div id="safety" class="drill"></div>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>Chapter 8: Defense judgement</em>, §8.1–8.3 (pages 189–207). Read table 8.5 closely, and §8.3 "Defense against riichi" (which ranks you may cut at 1-shanten and 2-shanten). <br><span class="meta">With data: <a href="https://pathofhouou.blogspot.com/2020/05/analysis-tile-deal-in-rates-by-live-suji.html">Path of Houou — Tile Deal-in Rates by Live Suji</a> (about 1.2 million games from Tenhou's Houou room). The author finds the second honor slightly safer than suji 1/9, the opposite of RB1, but the gap is tiny.</span>
+</div>
+
+<div class="callout ask">
+<strong>Something unclear? Ask.</strong> For example "why is the suji of the riichi tile dangerous?", or send a screenshot of a riichi situation from your Hololive Mahjong game. And please share your scores for lessons 1–4. Lesson 5 is <strong>calling (pon/chii)</strong>, the topic you wanted from the start.
+</div>
+
+<footer>
+Previous: <a href="0003-riichi-judgement.html">Lesson 3 · Riichi or damaten</a> · Next: <a href="0005-calling.html">Lesson 5 · Calling</a> · <a href="../reference/defense.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-terms"), [{ t: "Dealing in", tag: "deal-in, hōjū", p: "Discarding exactly the tile an opponent needs. You alone pay all the points.", f: [ { hand: "234m 678m 99s 567s 34p", say: "Opponent's hand, waiting on 2p and 5p", l: { hand: "Opponent" } }, { hand: "234m 678m 99s 567s 34p", in: "5p", hot: "5p", say: "You cut 5p. Ron.", l: { hand: "Opponent", in: "You cut" } } ] },
+  { t: "Genbutsu", tag: "現物", p: "Tiles the riichi player discarded themselves, plus every tile others discarded after the riichi that they didn't ron.", f: [ { river: "1z9s4m2p", hand: "4m 6m 7p", say: "They have discarded 4m", l: { river: "Riichi player's discards", hand: "Your hand" } }, { river: "1z9s4m2p", hand: "4m 6m 7p", good: "4m", say: "The 4m in your hand is 100% safe", l: { river: "Riichi player's discards", hand: "Your hand" } } ] },
+  { t: "Push", tag: "push, zentsu", p: "Keep attacking and accept dangerous discards. This hand deserves it: tenpai with a good wait.", f: [ { hand: "234m 567m 99p 345p 67s", in: "5p", hot: "5p", say: "You draw a dangerous 5p" }, { hand: "234m 567m 99p 345p 67s", river: "5p", say: "Cut it anyway and keep the 5s, 8s wait" } ] },
+  { t: "Fold", tag: "fold, betaori", p: "Stop building and cut only safe tiles, even if it wrecks the hand. This hand should fold: not tenpai, cheap, all bad waits.", f: [ { hand: "13m 46p 79p 24s 556s 3z 4m", hot: "13m46p79p24s", say: "All kanchan" }, { hand: "13m 46p 79p 24s 556s 3z", river: "4m", good: "4m", say: "Cut the genbutsu 4m first, no regrets" } ] }]);
+
+MJ.scene(document.getElementById("suji"), {
+  title: "Why is suji safer?", labels: { pool: "Blocks in the opponent's hand", river: "Riichi player's discards" },
+  steps: [
+    { t: "A ryanmen waits on both ends", p: "The opponent holds 23m. They win on 1m <em>or</em> 4m.", pool: "1m 23m 4m", good: "14m" },
+    { t: "But they discarded 4m", p: "4m is sitting in their own discards.", pool: "1m 23m", river: "4m", hot: "4m" },
+    { t: "Furiten locks both ends", p: "Once a winning tile is in their own discards, they can't ron on anything, not even 1m. So 1m is safe against this ryanmen.", pool: "1m 23m", river: "4m", good: "1m" },
+    { t: "Trap: 4, 5 and 6 have two sides", p: "They discarded 1p, so 23p is locked. But 56p still wins on 4p. For 4p to be suji you need to see both 1p and 7p.", pool: "4p 56p 7p", river: "1p", hot: "4p" },
+    { t: "Pick the suji tile", p: "The riichi player discarded 4s. Which tile in your hand is suji?", hand: "5m 1s 6s 8p", river: "4s", ask: { tile: "1s", no: "Suji tiles are exactly 3 apart and in the same suit." } },
+    { t: "Correct: 1s", p: "4 and 1 share a suji. It can't block kanchan, penchan, shanpon or tanki, so this is \"safer\", not perfectly safe.", hand: "5m 1s 6s 8p", good: "1s", river: "4s" }
+  ]
+});
+MJ.safetyMap(document.getElementById("smap"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "Non-dealer, tenpai on a kanchan, no yaku and no dora. What do you do?",
+    opts: ["Damaten, wait for a better wait", "Riichi this very turn"], answer: 0,
+    why: "The one case where RB1 says no riichi: non-dealer + riichi only + bad wait (lesson 3)." },
+  { q: "Minimum hand value under 5200. What do you prioritize when choosing a wait?",
+    opts: ["Prioritize the hand's value", "Prioritize the wider wait"], answer: 0,
+    why: "Under 5200, one more han nearly doubles the points (lesson 3, RB1 §7.2.2)." },
+  { q: "A 3456p shape while the hand is still 2-shanten: keep or break?",
+    opts: ["Keep, it can become two runs", "Break, take higher ukeire"], answer: 0,
+    why: "Keep a 3456/4567 nobetan until 1-shanten (lesson 2)." }
+]);
+
+var P = ["Push, keep attacking", "Fold, only safe tiles"];
+MJ.mcq(document.getElementById("push"), [
+  { q: "You are tenpai on a ryanmen with a cheap hand (riichi + pinfu, about 2000).", opts: P, answer: 0,
+    why: "Tenpai + good wait = 2 push conditions. A cheap hand alone is not enough reason to fold." },
+  { q: "You are 1-shanten, cheap, and every shape is a kanchan or penchan.", opts: P, answer: 1,
+    why: "Not tenpai + cheap + bad wait: all 3 fold conditions." },
+  { q: "You are 1-shanten with a guaranteed mangan (8000), and any way you reach tenpai gives a ryanmen.", opts: P, answer: 0,
+    why: "Expensive + good wait = 2 push conditions, even though you aren't tenpai. RB1's example of a full push (zentsu)." },
+  { q: "You are tenpai on a kanchan with a cheap hand (about 1000–2000).", opts: P, answer: 1,
+    why: "Only 1 push condition (tenpai) versus 2 fold conditions (cheap, bad wait)." },
+  { q: "You are tenpai on a kanchan with a dama mangan (tanyao + 3 dora).", opts: P, answer: 0,
+    why: "Tenpai + expensive = 2 push conditions. The bad wait doesn't change the answer." },
+  { q: "You have a 1-shanten chiitoitsu (5 pairs) with 2 dora.", opts: P, answer: 1,
+    why: "Chiitoitsu always ends in a tanki (bad), and you aren't tenpai: 2 fold conditions. RB1 says to fold even with 2 dora." }
+]);
+
+MJ.safetyDrill(document.getElementById("safety"), [
+  { river: "1z9m2s8p4m6p", hand: "4568m237p34566s35z",
+    explain: '<p><span data-tile="4m"></span> is in the riichi player\'s discards, so it is genbutsu: perfectly safe. Always look for genbutsu first.</p>' },
+  { river: "7z8m2p1s6m9p", hand: "234m568p345789s11z",
+    explain: '<p>No genbutsu. The riichi player discarded <span data-tile="6m"></span>, so <span data-tile="3m"></span> is suji 3/7 (BB+), slightly safer than an East nobody has discarded (BB-). The two ranks are very close.</p>' },
+  { river: "2z9m1p8s4p3s", others: "6z6z", hand: "145678m579p2467s6z",
+    explain: '<p>Two Hatsu are already out, so your <span data-tile="6z"></span> can only lose to Thirteen Orphans: rank AAA.</p>' },
+  { river: "1z1p9m5s2z6m", hand: "345m456779p2389s7z",
+    explain: '<p>The trap is <span data-tile="4p"></span>: 1p was discarded, but 4p can still lose to a 5-6p ryanmen (4–7p), because 7p isn\'t out. This is <strong>half suji</strong> and still ranks DD. The safest tiles are suji 2/8: 5s is out, so <span data-tile="2s"></span> and <span data-tile="8s"></span> are both suji.</p>' },
+  { river: "7z4s9m2p6p3z", others: "1z", hand: "1s1z34567m45778p23s",
+    explain: '<p>4s is in the discards, so <span data-tile="1s"></span> is suji 1/9 (AA): it only loses to tanki or shanpon. East (1 already out) comes right after.</p>' },
+  { river: "1z9s1m8p5s7m", others: "3z", hand: "345m123677p2678s3z",
+    explain: '<p>1m and 7m are both out, so <span data-tile="4m"></span> is suji <em>on both sides</em> (A). But one West is already out, so your second <span data-tile="3z"></span> (A+) is even safer.</p>' }
+], { key: "0004" });
+</script>
+</body>
+</html>

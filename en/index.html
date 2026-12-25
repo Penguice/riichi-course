@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riichi: climb the ranks</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="assets/course.css?v=61">
+<script src="assets/glossary.js?v=61"></script>
+<script src="assets/shanten.js?v=61"></script>
+<script src="assets/tiles.js?v=61"></script>
+<script src="assets/stage.js?v=61"></script>
+<script src="assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<h1 class="wide">One tile per turn.<br>Cut the right one, climb the ranks.</h1>
+<p class="subtitle wide">A personal riichi course for Hololive Mahjong (ホロじゃん). The tiles are already dealt, so go ahead and play.</p>
+
+<div id="lab" class="stage-slot"></div>
+
+<h2 class="wide">Lessons</h2>
+<div id="path" class="path wide"></div>
+<p class="meta wide"><span id="sum"></span> <button type="button" id="copy" class="btn" style="font-size:.84rem;padding:.4rem .8rem">Copy results to send to your teacher</button></p>
+
+<h2>What order should I study in?</h2>
+<p>Go from 1 to 14; each lesson opens with a few review questions. One or two lessons a week fits a 3–5 hour schedule, mixed with real games. Already playing ranked? Read <a href="lessons/0012-placement.html">Lesson 12</a> first: it changes results fastest.</p>
+<p>When you finish, use <a href="lessons/0014-self-review.html">Lesson 14</a> as a weekly tool: the hand analyzer and mistake journal live there.</p>
+
+<h2>Reference sheets</h2>
+<ul><li><a href="reference/five-block.html">Five blocks &amp; mpsz notation</a></li><li><a href="reference/complex-shapes.html">Complex shapes</a></li><li><a href="reference/riichi-judgement.html">Riichi or damaten</a></li><li><a href="reference/defense.html">Defense</a></li><li><a href="reference/calling.html">Calling</a></li><li><a href="reference/hand-value.html">Hand value</a></li><li><a href="reference/yaku.html">All yaku</a></li><li><a href="reference/reading.html">Reading discards</a></li><li><a href="reference/hand-plan.html">Hand direction and bad hands</a></li><li><a href="reference/placement.html">Placement and the last hand</a></li><li><a href="reference/one-shanten.html">Types of 1-shanten</a></li><li><a href="reference/self-review.html">Reviewing a game</a></li></ul>
+</main>
+<script>
+MJ.lab(document.getElementById("lab"), { hand: "234m56m345p77p3568s", title: "Practice table" });
+(function () {
+  var prog = MJ.getProgress(), path = document.getElementById("path"), lines = [], n = 0;
+  MJ.lessons.forEach(function (l, i) {
+    var p = prog[l[0].slice(0, 4)], ok = 0, done = 0, total = 0;
+    Object.keys(p || {}).forEach(function (k) { ok += p[k].ok; done += p[k].done; total += p[k].total; });
+    var a = document.createElement("a"); a.href = "lessons/" + l[0] + ".html";
+    a.innerHTML = '<div class="hand" data-hand="' + l[3] + '"></div><strong>' + (i + 1) + ". " + l[1] + "</strong><small>" + l[2] + "</small><div><small>" +
+      (done ? "Correct: " + ok + " / " + done + " answered" : "No exercises done yet") + '</small><div class="bar"><i style="width:' + (done ? Math.round(ok / Math.max(total, 1) * 100) : 0) + '%"></i></div></div>';
+    path.appendChild(a);
+    if (done) { n++; lines.push("Lesson " + (i + 1) + ": " + Object.keys(p).map(function (k) { return k + " " + p[k].ok + "/" + p[k].done; }).join(", ")); }
+  });
+  document.getElementById("sum").textContent = n ? "Exercises done in " + n + " / " + MJ.lessons.length + " lessons." : "Finish some exercises and your results will appear here.";
+  var c = document.getElementById("copy"); c.style.display = n ? "" : "none";
+  c.onclick = function () {
+    var t = "Riichi course results\n" + lines.join("\n");
+    navigator.clipboard.writeText(t).then(function () { c.textContent = "Copied"; }, function () { prompt("Copy this text:", t); });
+  };
+})();
+</script>
+</body>
+</html>

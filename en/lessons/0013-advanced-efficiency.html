@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 13 · Advanced efficiency</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0012-placement.html">Lesson 12</a> · <a href="../reference/one-shanten.html">Reference: Types of 1-shanten</a></div>
+
+<h1>Lesson 13 · Advanced efficiency</h1>
+<p class="subtitle">A fast tenpai isn't enough. You need a tenpai whose wait can win.</p>
+<p class="meta">~30 minutes · Review lessons 10–12 → seven types of 1-shanten → pairs, safe tiles → 6 questions → 7 hands</p>
+
+<div id="one" class="stage-slot"></div>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>Two numbers, not one</h2>
+<p>Since Lesson 1 you have chosen discards by ukeire: how many tiles the hand accepts. At 1-shanten there is a second number that matters just as much: <strong>how many of those lead to a good wait</strong>.</p>
+<table>
+<tr><th>Type of 1-shanten</th><th>Accepts</th><th>Good waits</th></tr>
+<tr class="isbest"><td>Perfect (ryanmen + supported ryanmen, one pair)</td><td>19</td><td>100%</td></tr>
+<tr><td>Two ryanmen + a safe tile</td><td>15</td><td>100%</td></tr>
+<tr><td>Floaters (3 sets, 1 pair, 2 middle lone tiles)</td><td>43</td><td>37%</td></tr>
+<tr><td>No pair (3 sets, 1 ryanmen, 2 edge lone tiles)</td><td>14</td><td>43%</td></tr>
+<tr><td>Ryanmen + kanchan</td><td>12</td><td>33%</td></tr>
+<tr><td>Two kanchan</td><td>8</td><td>0%</td></tr>
+<tr><td>Chiitoitsu</td><td>9</td><td>0%</td></tr>
+</table>
+<p class="meta">Computed exactly for the hands in the tool above. "Good wait" = at least 2 kinds and 5 tiles left. Your own hands will differ by a few tiles.</p>
+<div class="rule-box"><strong>At 1-shanten:</strong> when ukeire differs by a few tiles, choose the side with more good waits. A ryanmen hits nearly twice as often as a kanchan (see the race in <a href="0003-riichi-judgement.html">Lesson 3</a>), so giving up 4 ukeire tiles to avoid a kanchan almost always pays.</div>
+<div id="qual" class="stage-slot"></div>
+
+<h2>Two pairs is best</h2>
+<p>RB1 rates pairs by how many are in the hand:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.2.6]</a></p>
+
+<div id="k-pair"></div>
+
+
+<h2>No pair yet? Don't worry</h2>
+<p>The pair is the easiest block to make: any lone tile becomes one when it meets its twin. With 3 sets and no pair:</p>
+<ul>
+<li>Keep lone tiles that <strong>connect to an existing set</strong> (a 4 next to 567 makes 4567, waiting on both ends).</li>
+<li>A tanki tenpai doesn't mean you must riichi at once. Many tiles turn it into a ryanmen or a three-sided wait. RB1 shows a tenpai hand with only 3 winning tiles, but 12 kinds and 41 tiles that improve the wait a lot.</li>
+</ul>
+<div id="tan" class="stage-slot"></div>
+
+<h2>When do you start keeping a safe tile?</h2>
+<div class="rule-box"><p><strong>Once you are 1-shanten with two ryanmen</strong>, the 14th tile no longer needs to help. Trade it for a safe tile (an honor already out, or genbutsu of the scariest player).<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §5.3]</a></p>
+<p><strong>Exception:</strong> if that lone tile can add 3 han or more, keep it.</p></div>
+<p>Why is it worth it? If you keep the spare, you still have to cut it when you reach tenpai, maybe right after someone's riichi. With a safe tile you cut something harmless, then chase with your own riichi.</p>
+<div id="k-safe"></div>
+
+<p>At 2-shanten or more: good hands should stay greedy for ukeire. Bad hands keep a safe tile earlier (Lesson 11).</p>
+
+<h2>Don't step back unless it's really worth it</h2>
+<p>Going from 1-shanten back to 2-shanten only makes sense when the current 1-shanten is too narrow (two kanchan, a thin chiitoitsu) <em>and</em> it is early. You saw one example in Lesson 10: giving up a 9-tile chiitoitsu for a 39-tile hand.</p>
+
+<h2>Practice A · Principles</h2>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · Which tile do you cut?</h2>
+<p>Turn 7, no riichi yet. On some hands the course disagrees with the machine, which only counts ukeire. Ask yourself: "once I'm tenpai, what am I waiting on?".</p>
+<div id="drill" class="drill"></div>
+
+<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §3.2.5–3.2.7 (the pair, perfect 1-shanten, pages 58–62) and §5.3 (safe tiles, pages 125–127). <br><span class="meta">Daily practice: <a href="https://euophrys.itch.io/mahjong-efficiency-trainer">Mahjong Efficiency Trainer</a>.</span></div>
+
+<div class="callout ask"><strong>Something unclear? Ask.</strong> Paste your 1-shanten hand in mpsz and I'll compute both numbers. Or enter it yourself in the analyzer in Lesson 14.</div>
+
+<footer>
+Previous: <a href="0012-placement.html">Lesson 12 · Placement strategy</a> · Next: <a href="0014-self-review.html">Lesson 14 · Self-review</a> · <a href="../reference/one-shanten.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-safe"), [{ t: "Keeping the spare", tag: "it hurts at riichi time", p: "You accept a few more tiles, but at tenpai you have to cut 7p.", f: [ { hand: "123m 4567p 67s 34p 99m", say: "1-shanten, holding an extra 7p" }, { hand: "123m 4567p 67s 34p 99m", in: "2p", good: "2p", say: "Draw 2p: tenpai! But someone just riichi'd" }, { hand: "123m 456p 234p 67s 99m", river: "7p", hot: "7p", say: "You have to throw 7p right at them" } ] },
+  { t: "Keeping a safe tile", tag: "do this", p: "A few tiles fewer, but the exit is always clean.", f: [ { hand: "123m 456p 67s 34p 99m 4z", good: "4z", say: "1-shanten, holding North with 2 out" }, { hand: "123m 456p 67s 34p 99m 4z", in: "2p", good: "2p", say: "Draw 2p: tenpai, and someone just riichi'd" }, { hand: "123m 456p 234p 67s 99m", river: "4z", good: "4z", say: "Cut North and chase with riichi. Nothing lost" } ] }]);
+
+MJ.cards(document.getElementById("k-pair"), [{ t: "One pair", tag: "acceptable", p: "This pair has to be the head, so it can't complete a set.", f: [ { hand: "234m 67m 34p 68p 55s 78s", good: "5s", say: "The pair adds 0 accepted tiles" } ] },
+  { t: "Two pairs", tag: "best", p: "One pair becomes a triplet, the other becomes the head. 4 more tiles accepted.", f: [ { hand: "234m 67m 345p 88p 55s 8s", good: "8p5s", say: "8p or 5s both move you forward" } ] },
+  { t: "Three pairs, closed hand", tag: "weakest", p: "Keeping a third pair costs a ryanmen: 8 tiles traded for 2. Break one, or with four pairs go for chiitoitsu.", f: [ { hand: "234m 67m 34p 88p 55s 99s 7s", hot: "9s", say: "Which pair is worst? 99s" }, { hand: "234m 67m 34p 88p 55s 9s 7s", river: "9s", say: "Two pairs and two ryanmen left" } ] },
+  { t: "Three pairs, about to pon", tag: "good again", p: "After the pon you have exactly two pairs.", f: [ { hand: "77z 234m 67m 88p 55s 46s", in: "7z", good: "7z8p5s", say: "Chun, 8p, 5s" }, { hand: "234m 67m 88p 55s 4s", meld: "777z", river: "6s", good: "8p5s", say: "Pon Chun: still two pairs" } ] }]);
+
+MJ.oneShanten(document.getElementById("one"));
+MJ.scene(document.getElementById("qual"), {
+  title: "24 tiles or 20 tiles?",
+  steps: [
+    { t: "No pair yet, two taatsu", p: "Three sets are done: 234m, 456s, 567s. Left over: 78m, 68p and one 5m.", hand: "234m 578m 68p 456s 567s", g: { "Shanten": 1 } },
+    { t: "The machine's way: cut 5m", p: "Keep both taatsu and accept 24 tiles. But only 6 of them give a good wait: most of the time you will sit on a kanchan or tanki.", hand: "234m 78m 68p 456s 567s", river: "5m", hot: "68p", g: { "Shanten": 1, "Ukeire": 24, "Good waits": 6 } },
+    { t: "A better way?", p: "Which block is dragging the quality down?", hand: "234m 578m 68p 456s 567s", g: { "Shanten": 1 }, ask: { tile: "68p", no: "78m is a ryanmen, keep it. Find the weakest block." } },
+    { t: "Cut 6p", p: "Only 20 tiles, but 17 lead to a good wait. The remaining 8p can still become the pair.", hand: "234m 578m 8p 456s 567s", river: "6p", good: "78m", g: { "Shanten": 1, "Ukeire": 20, "Good waits": 17 } }
+  ]
+});
+MJ.scene(document.getElementById("tan"), {
+  title: "A tanki grows into a ryanmen", labels: { pool: "Waiting on", river: "Your discards" },
+  steps: [
+    { t: "Tenpai on a single tile", p: "Four sets done, tanki wait on 5p. Only 3 tiles.", hand: "123m 678m 234s 567s 5p", pool: "5p", good: "5p", g: { "Winning tiles": 3 } },
+    { t: "Draw 6p", p: "Still a tanki: 5p or 6p, 3 tiles either way. No help yet.", hand: "123m 678m 234s 567s 5p 6p", good: "6p", g: { "Winning tiles": 3 } },
+    { t: "Draw 8s instead of 6p", p: "567s becomes 5678s: a nobetan waiting on both ends, 5s and 8s.", hand: "123m 678m 234s 5678s 5p", good: "8s", ask: { tile: "5p", no: "Which tile is loneliest now?" }, g: { "Winning tiles": 3 } },
+    { t: "From 3 to 9 winning tiles", p: "Cut 5p. You wait on 5s and 8s, plus 2s thanks to the 234s next to it.", hand: "123m 678m 234s 5678s", pool: "2s 5s 8s", river: "5p", good: "258s", g: { "Winning tiles": 9 } }
+  ]
+});
+MJ.mcq(document.getElementById("review"), [
+  { q: "You are 3rd, 1800 behind 2nd in South 4. A 1-han hand with a good wait, or 2 han with a bad wait?", opts: ["2 han with a bad wait", "1 han with a good wait"], answer: 0, why: "1000 points doesn't change your place (lesson 12)." },
+  { q: "Five pairs, but three ryanmen. Which direction?", opts: ["Standard hand", "Chiitoitsu"], answer: 0, why: "With many ryanmen, build runs, even one step back (lesson 10)." },
+  { q: "4-shanten on turn 9. What is the goal?", opts: ["Not dealing in", "Tenpai at all costs"], answer: 0, why: "9 draws left: only about 17% reach tenpai (lesson 11)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: "Which 1-shanten ends in a ryanmen no matter what you draw?", opts: ["Perfect", "Ryanmen + kanchan"], answer: 0, why: "Two ryanmen, one with support. Whatever comes, one ryanmen remains." },
+  { q: "A closed hand with three pairs. What should you do?", opts: ["Break one of the pairs", "Keep all three"], answer: 0, why: "Three pairs is the weakest shape when you don't plan to pon (RB1 §3.2.6)." },
+  { q: "You have a Chun pair and two other pairs, and will certainly pon Chun. How many pairs do you keep?", opts: ["All three", "Only two"], answer: 0, why: "After the pon two pairs remain, the best shape." },
+  { q: "1-shanten with two ryanmen. You draw North (2 already out) and hold a lone 1s.", opts: ["Keep North, cut 1s", "Cut North, keep 1s"], answer: 0, why: "The hand needs nothing more. North is a safe tile for when someone riichis." },
+  { q: "The same, but the lone tile is dora and opens up sanshoku.", opts: ["Keep that lone tile", "Still trade it for safety"], answer: 0, why: "If it can add 3 han or more, keep it. The exception in RB1 §5.3." },
+  { q: "24 accepted tiles that mostly end in a kanchan, or 20 that mostly end in a ryanmen?", opts: ["20 tiles", "24 tiles"], answer: 0, why: "Lose 4 tiles at this step, gain twice the wait at the next." }
+]);
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "12356m3456678p35s", accept: "3s5s", explain: "<p>Blocks: 123m, 56m, 345p and 678p (with a spare 6p), 35s. 56m is a ryanmen, 35s a kanchan. Drop the kanchan: 20 tiles, all leading to good waits. The machine's choice (24 tiles) leads to a good wait with only 6.</p>" },
+  { hand: "123m456p67s34p99m4z1s", accept: "1s", explain: "<p>Two ryanmen, a pair, two sets: the hand needs nothing else. 1s and North are equally spare. Keep <span data-tile=\"4z\"></span> as a safe tile.</p>" },
+  { hand: "3457m22346789p45s", explain: "<p>345m, 234p and 6789p. <span data-tile=\"7m\"></span> stands alone, while 2p, 6p and 9p can all become the pair. Cutting 7m accepts 20 tiles, and all 20 lead to good waits.</p>" },
+  { hand: "1238m1123569p123s", accept: "8m9p", explain: "<p>123m, 123p, 123s are done, plus a spare 1p and the ryanmen 56p. Cutting 1p accepts 1 more tile, but more than half of them end in a tanki. Cut <span data-tile=\"8m\"></span> or <span data-tile=\"9p\"></span>: 13 tiles, all leading to good waits, because 1p helps make the pair. It is also sanshoku 123.</p>" },
+  { hand: "222678m56899p357s", explain: "<p>222m and 678m are done, 99p is the pair. 568p and 357s remain. Cut <span data-tile=\"8p\"></span> to keep the ryanmen 56p, and leave 357s alone: a ryankan that takes both 4s and 6s.</p>" },
+  { hand: "234578m68p455667s", accept: "6p8p", explain: "<p>The hand from \"24 tiles or 20 tiles\". Cut one tile of the 68p kanchan.</p>" },
+  { hand: "1225789m3467899p", explain: "<p>Review of lesson 1. 789m and 678p are done, 99p is the pair, 34p is a ryanmen, 122m is the fifth block. <span data-tile=\"5m\"></span> belongs to none of them.</p>" }
+], { key: "0013" });
+</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 2 · Complex shapes</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0001-five-block-method.html">Lesson 1</a> · <a href="../reference/complex-shapes.html">Reference: Complex shapes</a></div>
+
+<h1>Lesson 2 · Complex shapes</h1>
+<p class="subtitle">When counting tiles in front of you isn't enough: spotting 3–4 tile shapes worth keeping.</p>
+<p class="meta">~25 minutes · Review lesson 1 → theory → 8 hands</p>
+
+<h2>Review of lesson 1</h2>
+<p>Answer from memory before reading on.</p>
+<div id="review" class="quiz"></div>
+
+<h2>Why this lesson matters</h2>
+<p>In <a href="0001-five-block-method.html">lesson 1</a>, the answer was always the tile with the highest ukeire. But ukeire only looks at <em>one</em> draw. Some shapes don't take many tiles right now, yet later they produce <strong>ryanmen waits</strong>. Strong players keep them. Riichi Book 1 calls breaking them for a slightly bigger count "<em>too myopic</em>".<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.2]</a></p>
+<p>This matters for climbing because the quality of your wait decides how many hands you win after riichi.</p>
+
+<h2>Four shapes to recognize</h2>
+<div id="shapes" class="stage-slot"></div>
+
+
+<h3>1. Taatsu + 1</h3>
+<p>A taatsu plus a duplicate tile, such as <span data-tile="3m"></span><span data-tile="4m"></span><span data-tile="4m"></span> (ryanmen + 1) or <span data-tile="5p"></span><span data-tile="5p"></span><span data-tile="7p"></span> (kanchan + 1). It can become a run or a triplet, so it accepts more tiles.</p>
+<table>
+<tr><th>Shape</th><th>Example</th><th>Tiles accepted</th></tr>
+<tr><td>Ryanmen + 1</td><td><div data-hand="344m" data-small></div></td><td>3 kinds · 10 tiles</td></tr>
+<tr><td>Kanchan + 1</td><td><div data-hand="557p" data-small></div></td><td>2 kinds · 6 tiles</td></tr>
+<tr><td>Penchan + 1</td><td><div data-hand="122s" data-small></div></td><td>2 kinds · 6 tiles</td></tr>
+</table>
+<div class="rule-box"><strong>Must you break one of two +1 shapes?</strong> Break the one with the <em>strong</em> taatsu (a ryanmen stands well on its own) by cutting its "+1" tile. Keep the support tile for the <em>weak</em> taatsu.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.1]</a></div>
+<div id="k-plus"></div>
+
+
+<h3>2. Nobetan: four tiles in a row</h3>
+<div data-hand="3456p"></div>
+<p>This shape is a candidate for <strong>two runs</strong>: draw <span data-tile="4p"></span> and you get 345 + 46… The two middle shapes, 3456 and 4567, accept up to <strong>8 kinds · 28 tiles</strong>, the most of any 4-tile shape. 2345 and 5678 take 7 kinds · 24 tiles; 1234 and 6789 take 6 kinds · 20 tiles.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 table 3.3]</a></p>
+<div class="rule-box"><strong>Keep 3456 / 4567 until your hand is 1-shanten.</strong> Don't break it just for slightly higher ukeire now.</div>
+
+<h3>3. Nakabukure: a run with a bulge in the middle</h3>
+<div data-hand="3445m"></div>
+<p>A 345 run with an extra 4 in the middle. Every shape from 2334 to 6778 has <strong>4 kinds of tiles</strong> that turn it into a complete run + a ryanmen. For 3445: draw 2, 3, 5 or 6.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §3.3.2]</a></p>
+<div class="rule-box"><strong>Keep the nakabukure until your hand is 1-shanten.</strong> If it is still there at tenpai, the wait is terrible (waiting on a 4 when you hold two of them), so at 1-shanten you may break it.</div>
+
+<h3>4. Skip shape: a tile two steps from a run</h3>
+<div data-hand="3457p"></div>
+<p>The <span data-tile="7p"></span> here is worth more than a lone 7p, because it can combine with the run to make another taatsu or a three-sided wait. Between a skip tile and a true lone tile, cut the lone tile.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 table 3.4]</a></p>
+
+<h2>Quick check</h2>
+<div id="mcq" class="quiz"></div>
+
+<h2>Practice: 8 hands</h2>
+<p>Two hands review lesson 1, mixed with new ones. In some hands the calculator ties two tiles but the course accepts only one: the tile that keeps the good shape. That is the point of this lesson. Name the shape in your head before you click.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, <em>§3.3 Complex shapes</em> (pages 65–75) and <em>§3.4 Waits</em> (pages 76–81). Tables 3.3 and 3.4 list the tiles accepted by every nobetan and skip shape. <br><span class="meta">More practice: <a href="https://euophrys.itch.io/mahjong-efficiency-trainer">Mahjong Efficiency Trainer</a>. The trainer grades by ukeire, so it will sometimes "punish" you for keeping a nobetan. That is when you are right.</span>
+</div>
+
+<div class="callout ask">
+<strong>Something unclear? Ask.</strong> For example "why does 3456 count as two runs?" or "what about this hand from my game?". When you finish, share both scores (review + hands) so I know whether to reinforce or move on to <em>riichi judgement</em>.
+</div>
+
+<footer>
+Previous: <a href="0001-five-block-method.html">Lesson 1 · Five blocks</a> · Next: <a href="0003-riichi-judgement.html">Lesson 3 · Riichi or damaten</a> · <a href="../reference/complex-shapes.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-plus"), [{ t: "Two +1 shapes, one tile must go", p: "344m and 557p both have a support tile. 34m stands on its own because it is a ryanmen, so cut its support.", f: [
+    { hand: "123s 789s 344m 557p", say: "Two +1 shapes" }, { hand: "123s 789s 344m 557p", hot: "4m", good: "557p", say: "Cut 4m: 34m still waits on 2m and 5m" }, { hand: "123s 789s 34m 557p", river: "4m", say: "557p keeps both 6p and 5p" } ] }]);
+
+MJ.shapeLab(document.getElementById("shapes"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "How many blocks does a standard hand have, and what is rule 2 of five blocks?",
+    opts: ["5 blocks; at most three tiles per block", "5 blocks; at least three tiles per block", "6 blocks; at most three tiles per block", "4 blocks; at most four tiles per block"], answer: 0,
+    why: "4 sets + 1 pair = 5 blocks. A 4-tile block usually holds a spare tile." },
+  { q: "What does 1-shanten mean?",
+    opts: ["One useful tile away from tenpai", "One useful tile away from winning", "Exactly one block is unfinished", "You already have a full triplet"], answer: 0,
+    why: "Tenpai = 0-shanten (one tile from winning). 1-shanten needs one more useful tile to reach tenpai." }
+]);
+
+MJ.mcq(document.getElementById("mcq"), [
+  { q: "How long should you keep a 3456 nobetan?",
+    opts: ["Until the hand is 1-shanten", "Until the hand is 3-shanten", "Until somebody calls riichi", "Until the wall has run out"], answer: 0,
+    why: "RB1: keep 3456/4567 until 1-shanten or tenpai, because they produce two runs and ryanmen waits." },
+  { q: "You hold 344m and 557p and must break one. What do you cut?",
+    opts: ["Cut 4m, keep 34m", "Cut 5p, keep 57p", "Cut 7p, keep 55p", "Cut 3m, keep 44m"], answer: 0,
+    why: "The ryanmen 34m is strong enough without support; the kanchan 57p is weak, so keep the extra 5p for a possible triplet." },
+  { q: "In 3457p, how does the 7p compare with a lone 7p?",
+    opts: ["Worth more than a lone tile", "Worth less than a lone tile", "Worth the same as a lone tile", "The two can't be compared"], answer: 0,
+    why: "A skip tile combines with the run next to it, so it accepts more kinds than a lone tile." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "344m557p234s678s99m", accept: "4m",
+    explain: '<p>Split into blocks:</p><div data-hand="344m 557p 234s 678s 99m" data-small></div><p>Two +1 shapes and three pairs (44m, 55p, 99m), so one must break. Cutting 4m or 5p both accept 16 tiles. But the ryanmen <span data-tile="3m"></span><span data-tile="4m"></span> is strong alone while the kanchan <span data-tile="5p"></span><span data-tile="7p"></span> is weak. Cut <span data-tile="4m"></span> and keep the support for 557p.</p>' },
+  { hand: "345m3p5p7p678s99s23s9m",
+    explain: '<p><em>Review of lesson 1.</em> Split into blocks:</p><div data-hand="345m 357p 678s 99s 23s 9m" data-small></div><p>5 blocks (357p is a ryankan, counted as one 3-tile block), plus the lone <span data-tile="9m"></span>. Cut 9m.</p>' },
+  { hand: "3456p46m79s12s55z89m", accept: "9m",
+    explain: '<p>Split into blocks:</p><div data-hand="3456p 46m 89m 79s 12s 55z" data-small></div><p>Too many blocks: the 3456p nobetan counts as two, plus 4 taatsu and a pair. Cutting 9m, 3p or 6p all accept 16 tiles. But 3p/6p breaks the nobetan for a single run and leaves only kanchan/penchan. Cutting <span data-tile="9m"></span> drops the penchan, and 8m still joins 46m as the ryankan 468m.</p>' },
+  { hand: "3457p23m678s46m99s2s",
+    explain: '<p>Split into blocks:</p><div data-hand="345p 7p 23m 678s 46m 99s 2s" data-small></div><p>5 blocks and two "lone" tiles: <span data-tile="7p"></span> and <span data-tile="2s"></span>. But 7p is the skip tile of 3457p, so it is worth more. Cut <span data-tile="2s"></span> (46 tiles accepted versus 39).</p>' },
+  { hand: "3445m13p57s79p11z2s9s", accept: "2s",
+    explain: '<p>Split into blocks:</p><div data-hand="3445m 13p 79p 57s 11z 2s 9s" data-small></div><p>2-shanten, all kanchan. Cutting 4m (leaving the run 345m) and cutting 2s both accept 16 tiles. But 4m is the bulge of the 3445m nakabukure. Keep it, and 2m/3m/5m/6m gives a run + ryanmen, exactly what this hand lacks. Cut the lone <span data-tile="2s"></span>. (9s makes a ryankan with 57s, so keep it.)</p>' },
+  { hand: "234m678p45s99s19m5p2z", ctx: "East round, you are North → South (2z) is not yakuhai.",
+    explain: '<p><em>Review of lesson 1.</em> Split into blocks:</p><div data-hand="234m 678p 45s 99s 1m 9m 5p 2z" data-small></div><p>Only 4 blocks, so you need the lone tile that connects best. Cut the lone South <span data-tile="2z"></span>. Do you remember this hand from lesson 1?</p>' },
+  { hand: "2445p68m345s11z789s",
+    explain: '<p>Split into blocks:</p><div data-hand="2445p 68m 345s 789s 11z" data-small></div><p>The pin block has 4 tiles. Cut <span data-tile="2p"></span> to leave <span data-tile="4p"></span><span data-tile="4p"></span><span data-tile="5p"></span>: ryanmen + 1, taking 3p, 6p and 4p, while the hand keeps exactly 2 pairs. Cutting 4p or 5p leaves only 12 tiles.</p>' },
+  { hand: "3445m79p13s678s11z9p",
+    explain: '<p>Split into blocks:</p><div data-hand="3445m 799p 13s 678s 11z" data-small></div><p>The hand is already <strong>1-shanten</strong>, exactly when RB1 allows breaking the nakabukure. Keeping 3445m until tenpai gives a terrible wait. Cut <span data-tile="4m"></span>: a clean 345m run remains, 12 tiles accepted. Compare hand 5: same 3445m shape, but at 2-shanten you keep it and at 1-shanten you break it.</p>' }
+], { key: "0002" });
+</script>
+</body>
+</html>

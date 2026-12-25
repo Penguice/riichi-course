@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 9 · Reading discards</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0008-defense-2.html">Lesson 8</a> · <a href="../reference/reading.html">Reference: Reading discards</a></div>
+
+<h1>Lesson 9 · Reading discards</h1>
+<p class="subtitle">Your opponent's hand is face down, but every tile they don't need is face up on the table.</p>
+<p class="meta">~30 minutes · Review lessons 6–8 → guess 6 hands → tedashi, tsumogiri → 9 questions</p>
+
+<div id="read" class="stage-slot"></div>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>The first question: what is missing?</h2>
+<p>Beginners look at discards for safe tiles. Strong players also ask: "What should I have seen by now, but haven't?" Most hands throw honors and 1s and 9s first, then middle tiles. A hand that breaks this order has a plan.</p>
+<table>
+<tr><th>You see</th><th>Think of</th><th>Avoid</th></tr>
+<tr><td>One suit missing entirely, even middle tiles thrown from the other two<br><span data-hand="5m6p4m5p3m7p" data-small></span></td><td>Honitsu, chinitsu</td><td>The missing suit, live honors</td></tr>
+<tr><td>Many pons, good ryanmen thrown away<br><span data-hand="222m 999s" data-small></span><span data-hand="9p1z6s7s" data-small></span></td><td>Toitoi</td><td>Tiles nobody has seen, especially yakuhai</td></tr>
+<tr><td>Open, no dragon/wind sets, every exposed tile is 2–8<br><span data-hand="1z9m4z1p9s2z" data-small></span></td><td>Tanyao</td><td>Tiles 2–8. 1s, 9s and honors are safe</td></tr>
+<tr><td>4, 5, 6 thrown right away, no 1s, 9s or honors<br><span data-hand="5m4p6s5p4m6m" data-small></span></td><td>Chanta, junchan, or Thirteen Orphans if nothing was called</td><td>Edge tiles and honors</td></tr>
+<tr><td>Honors, 1s and 9s, then middle tiles. Nothing missing<br><span data-hand="3z9s1p4z8m3s" data-small></span></td><td>Standard hand</td><td>Use genbutsu, suji and kabe as usual</td></tr>
+</table>
+<p class="aside">Reading discards gives you <em>probabilities</em>, not truth. One sign is a hint; only two signs pointing the same way are worth changing your discard. Don't skip a genbutsu to follow a hunch.</p>
+
+<h2>Tedashi and tsumogiri</h2>
+<ul>
+<li><strong>Tedashi</strong> (手出し): discarding a tile from inside the hand. The drawn tile was kept, so <strong>the hand just changed</strong>.</li>
+<li><strong>Tsumogiri</strong> (ツモ切り): discarding the tile just drawn. The hand stays the same.</li>
+</ul>
+<div id="teda" class="stage-slot"></div>
+<p>That gives three readings:</p>
+<ol>
+<li><strong>A long run of tsumogiri, including middle tiles:</strong> the hand needs nothing but its winning tile, or it is stuck. RB1 counts this as one of three signs that an open hand is tenpai.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §8.4.1]</a></li>
+<li><strong>A middle-tile tedashi after several quiet turns:</strong> the hand just moved forward. Data from Tenhou's Houou room also shows middle-tile tedashi with the highest tenpai chance of all tedashi.<a class="cite" href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">[Path of Houou]</a></li>
+<li><strong>A late honor tedashi:</strong> usually a safe tile held for a long time. This player is being careful, or no longer needs it.</li>
+</ol>
+<p class="aside">Tenhou dims tsumogiri tiles. I haven't confirmed whether Hololive Mahjong marks them. If not, watch where the tile leaves the hand: the one set apart at the right edge is the tile just drawn.</p>
+
+<h2>What does breaking a taatsu say?</h2>
+<p>Two nearby tiles of one suit thrown back to back are an abandoned block. The better the abandoned block, the better what remains:</p>
+
+<div id="k-taa"></div>
+<p class="meta">Data on the order:<a class="cite" href="https://pathofhouou.blogspot.com/2025/11/analysis-taatsu-otoshi.html">[Path of Houou]</a></p>
+
+<h2>Count the points before you panic</h2>
+<p>Once you have read the direction, estimate the price. There are 3 red fives and 4 of each dora tile. How many can you see? If an open tanyao faces you while you hold two reds and see all the dora, it is about 1000: push. The same hand with no reds in sight could be 8000.</p>
+<div id="k-cnt"></div>
+
+<div class="rule-box"><strong>Three questions per opponent, in order:</strong> 1. Which suit or tile type is missing? 2. Is their hand still changing? 3. How many red fives and dora are unseen?</div>
+
+<h2>Practice A · From discards to hand</h2>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · You've read it. Now what do you cut?</h2>
+<div id="b" class="quiz"></div>
+
+<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, §8.1.2 (guessing tenpai) and §8.4 (open hands, pages 208–214). <br><span class="meta">With data: <a href="https://pathofhouou.blogspot.com/2021/04/analysis-tenpai-chance-by-tedashis-and.html">Tenpai chance by tedashis</a>, <a href="https://pathofhouou.blogspot.com/2025/11/analysis-taatsu-otoshi.html">Taatsu otoshi</a>. The six cases at the top were built for this course to show each sign clearly; real hands are rarely that clear.</span></div>
+
+<div class="callout ask"><strong>Bring a real game.</strong> Screenshot a set of discards that puzzled you and write down your guess. We will read it together.</div>
+
+<footer>
+Previous: <a href="0008-defense-2.html">Lesson 8 · Defense 2</a> · Next: <a href="0010-hand-direction.html">Lesson 10 · Choosing a direction</a> · <a href="../reference/reading.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-cnt"), [{ t: "You hold all the good stuff", tag: "just push", p: "Two reds and three dora accounted for: that tanyao is about 1000.", l: { meld: "They called", hand: "In your hand", in: "Dora indicator" }, f: [ { meld: "456p 555s", hand: "0m0p88m8m", in: "7m", good: "0m0p8m", say: "Only 0s and one dora unseen" } ] },
+  { t: "None seen yet", tag: "could be 8000", p: "The same two called sets, but every red five and dora is still hidden.", l: { meld: "They called", hand: "In your hand", in: "Dora indicator" }, f: [ { meld: "456p 555s", hand: "2m7p1s9s", in: "7m", hot: "", say: "3 red fives and 4 dora are out there somewhere" } ] }]);
+
+MJ.cards(document.getElementById("k-taa"), [{ t: "1 first, then 3", p: "Clearing a kanchan from the outside in. The data suggests a more developed hand.", l: { river: "Their discards" }, f: [ { river: "4z9m1s", good: "1s", say: "First the 1s" }, { river: "4z9m1s3s", good: "1s3s", say: "Then 3s: the 13s block is gone" } ] },
+  { t: "3 first, then 1", p: "The same block, from the inside out. It suggests the remaining wait is wider.", l: { river: "Their discards" }, f: [ { river: "4z9m3s", good: "3s", say: "3s goes first" }, { river: "4z9m3s1s", good: "1s3s", say: "1s follows" } ] },
+  { t: "Breaking a ryanmen mid-hand", p: "The hand already has five good blocks, or isn't building runs (toitoi, chiitoitsu, another suit's honitsu), or is folding. Check whether the next tile is somebody's genbutsu to tell them apart.", l: { river: "Their discards" }, f: [ { river: "1z9p4z2m6p7p", hot: "67p", say: "6p, 7p back to back: unusual" }, { river: "1z9p4z2m6p7p9m", hot: "67p", good: "9m", say: "The next tile is the riichi player's genbutsu: they are folding" } ] }], { small: true });
+
+MJ.riverRead(document.getElementById("read"));
+MJ.scene(document.getElementById("teda"), {
+  title: "Two draws, two stories", intro: "The opponent's hand turned face up, so you can see what happens inside.", labels: { pool: "Tile drawn", river: "Tile discarded" },
+  steps: [
+    { t: "1-shanten", p: "One of the tiles this hand needs is 6s, to finish the 578s block.", hand: "234m 678m 99s 578s 34p", g: { "Shanten": 1 } },
+    { t: "Draw 1z", p: "No help.", hand: "234m 678m 99s 578s 34p", pool: "1z", g: { "Shanten": 1 } },
+    { t: "Tsumogiri", p: "They throw the same tile back. Now you know: the hand is exactly what it was last turn.", hand: "234m 678m 99s 578s 34p", river: "1z", g: { "Shanten": 1 } },
+    { t: "Draw 6s", p: "The tile they needed. You don't see it, you only see that they didn't throw it.", hand: "234m 678m 99s 578s 34p", pool: "6s", river: "1z", good: "6s", g: { "Shanten": 1 } },
+    { t: "Tedashi 8s", p: "8s comes out of the middle of the hand. A middle-tile tedashi after a quiet turn: the hand moved forward, and here it is tenpai.", hand: "234m 678m 99s 567s 34p", river: "1z8s", hot: "8s", g: { "Shanten": "Tenpai" } }
+  ]
+});
+MJ.mcq(document.getElementById("review"), [
+  { q: 'All 4 copies of <span data-tile="7p"></span> are visible. Which tiles are no-chance?', opts: ["8p and 9p", "5p and 6p"], answer: 0, why: "A kabe protects the two tiles outside it (lesson 8)." },
+  { q: "You are 1-shanten, about 2000 points, facing riichi. The spare is a non-suji 5s. Cut it?", opts: ["No, switch to a safe tile", "Yes, there is still a chance"], answer: 0, why: "1-shanten may only go down to rank C unless mangan is guaranteed (lesson 8)." },
+  { q: "Open honitsu with a yakuhai triplet and 1 dora. How many points in Hololive Mahjong for a non-dealer?", opts: ["8000", "3900"], answer: 0, why: "2 + 1 + 1 = 4 han 30 fu, and kiriage makes it mangan (lesson 6)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: 'Turn 6, nothing called. Discards:<span data-hand="5m6p4m5p3m7p" data-small></span>', opts: ["Collecting sou", "A fast standard hand"], answer: 0, why: "Even middle man and pin tiles were thrown from the start, and not one sou. The hand is closed, so this could be an expensive honitsu." },
+  { q: 'Turn 6. Discards:<span data-hand="4z1p9s3z9m1s" data-small></span>', opts: ["Tells you nothing yet", "Collecting man"], answer: 0, why: "Honors and 1s and 9s first is the order of almost every hand. Nothing to read yet." },
+  { q: 'Pon on <span data-hand="888m" data-small></span> and pon on <span data-hand="333p" data-small></span>, then 5s and 6s straight from the hand.', opts: ["Toitoi", "Honitsu"], answer: 0, why: "Breaking a 56s ryanmen with pons in two suits: no runs, no flush. Tanyao is possible, but a tanyao hand would keep 56s." },
+  { q: "An opponent with 2 called sets has thrown four tsumogiri in a row, including 5m and 4p.", opts: ["Treat them as tenpai", "Still far, the hand is stuck"], answer: 0, why: "The easiest tiles to use, thrown the moment they are drawn, four times in a row. RB1 says to treat it as tenpai." },
+  { q: "What does a tile from the hand (tedashi) tell you for certain?", opts: ["The drawn tile was kept", "They just reached tenpai"], answer: 0, why: "All you know is that the hand changed. Tenpai needs other signs." }
+]);
+MJ.mcq(document.getElementById("b"), [
+  { q: 'An opponent has pon Hatsu and chii <span data-hand="345p" data-small></span>, with only man and sou in the discards. You are 2-shanten and cheap. Which tile do you cut?', opts: ['<span data-tile="6m"></span>, nobody has cut it', '<span data-tile="9p"></span>, suji of 6p'], answer: 0, why: "Against pin honitsu, any man tile is safer than a pin tile. Suji won't save you when their whole hand is pin." },
+  { q: 'An opponent has open tanyao (chii 456p, pon 5s) and is probably tenpai. You want safety. Which tile?', opts: ['<span data-tile="9m"></span>', '<span data-tile="2m"></span>, suji of 5m'], answer: 0, why: "Tanyao never wins on 1s, 9s or honors. 9m is completely safe against this hand." },
+  { q: "An opponent has open tanyao. You hold 2 red fives and have seen 3 dora. You are 1-shanten with good waits.", opts: ["Keep attacking", "Fold"], answer: 0, why: "Their hand is almost certainly just 1000–2000. Worth racing." },
+  { q: 'Three pons in three suits. Which tile is the most dangerous?', opts: ['<span data-tile="7z"></span>, nobody has seen one', '<span data-tile="5m"></span>, 2 already out'], answer: 0, why: "Toitoi waits on shanpon or tanki. With two 5m out they can't have a pair of 5m. A live Chun is quite possible." }
+]);
+</script>
+</body>
+</html>

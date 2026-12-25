@@ -118,6 +118,7 @@
             var r = res.filter(function (r) { return r.id === +x.dataset.id; })[0];
             if (r.score === best) x.classList.add("best");
           });
+          MJ.rings(hand);
           var html = '<span class="verdict ' + (ok ? "ok" : "no") + '">' + (ok ? "Đúng." : "Chưa an toàn nhất.") + "</span> " +
             MJ.tileName(t.id) + ": " + mine.label + ".";
           html += '<table class="uk-table"><tr><th>Lá</th><th>Hạng</th><th>Lý do</th></tr>';

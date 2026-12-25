@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reference · Five blocks</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · Taught in: <a href="../lessons/0001-five-block-method.html">Lesson 1</a></div>
+<h1>Five blocks: reference</h1>
+<p class="subtitle">Print it and keep it by the screen while playing Hololive Mahjong.</p>
+
+<h2>mpsz notation</h2>
+<p><code>m</code> = man (萬), <code>p</code> = pin (●), <code>s</code> = sou (索), <code>z</code> = honors. <code>0</code> = red five.</p>
+<table>
+<tr><th>1z</th><th>2z</th><th>3z</th><th>4z</th><th>5z</th><th>6z</th><th>7z</th></tr>
+<tr><td><span data-tile="1z"></span> East</td><td><span data-tile="2z"></span> South</td><td><span data-tile="3z"></span> West</td><td><span data-tile="4z"></span> North</td><td><span data-tile="5z"></span> Haku</td><td><span data-tile="6z"></span> Hatsu</td><td><span data-tile="7z"></span> Chun</td></tr>
+</table>
+<p class="meta">Example: <code>234m56m345p77p3568s</code> =</p>
+<div data-hand="234m56m345p77p3568s" data-small></div>
+
+<h2>Blocks and tiles accepted</h2>
+<table>
+<tr><th>Block</th><th>Example</th><th>Accepts</th><th>Notes</th></tr>
+<tr><td>Ryanmen</td><td><div data-hand="45m" data-small></div></td><td>8</td><td>The standard for a "strong enough" block</td></tr>
+<tr><td>Ryankan</td><td><div data-hand="246p" data-small></div></td><td>8</td><td>3 tiles; good far from tenpai, weaker as tenpai gets closer</td></tr>
+<tr><td>Ryanmen + 1</td><td><div data-hand="344m" data-small></div></td><td>10</td><td>Takes 2m, 5m, and 4m (pair/triplet), RB1 table 3.2</td></tr>
+<tr><td>Kanchan</td><td><div data-hand="46p" data-small></div></td><td>4</td><td>Can upgrade to a ryanmen</td></tr>
+<tr><td>Penchan</td><td><div data-hand="12s" data-small></div></td><td>4</td><td>The weakest taatsu</td></tr>
+<tr><td>Pair</td><td><div data-hand="77p" data-small></div></td><td>2</td><td>Best with exactly 2 pairs</td></tr>
+</table>
+
+<h2>Every turn</h2>
+<ol>
+<li><strong>Split into blocks and count.</strong></li>
+<li><strong>= 5 blocks:</strong> cut a lone tile, or trim a 4-tile block to 3.</li>
+<li><strong>&gt; 5 blocks:</strong> if there is a useless lone tile, cut it and keep 6 blocks. If not, drop the weakest block (penchan, third pair). When dropping a 12 penchan, keep the tile that connects to another block.</li>
+<li><strong>&lt; 5 blocks:</strong> keep lone tiles that connect (3–7), cut those that don't (worthless lone honors, then 1s and 9s).</li>
+</ol>
+<div class="rule-box">
+<h3>Two rules</h3>
+<ol><li>No block needlessly weaker than a ryanmen.</li><li>At most 3 tiles per block.</li></ol>
+</div>
+
+<h2>How to choose the block to drop</h2>
+<p>In this order (RB1 §4.3): <strong>1.</strong> tile efficiency · <strong>2.</strong> hand value (dora, red fives, yaku) · <strong>3.</strong> safety of the tiles you will cut.</p>
+
+<footer>Source: Daina Chiba, <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1</a>, ch.3–4 (based on Fukuchi Makoto, <em>Haikouritsu Nyumon Doriru 76</em>).</footer>
+</main>
+</body>
+</html>

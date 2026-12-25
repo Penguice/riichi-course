@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 6 · Raising hand value</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0005-calling.html">Lesson 5</a> · <a href="../reference/hand-value.html">Reference: Hand value</a></div>
+
+<h1>Lesson 6 · Raising hand value</h1>
+<p class="subtitle">When to slow down a little for a bigger hand, and when not to.</p>
+<p class="meta">~35 minutes · Review lessons 4–5 → score table (5 steps + calculator) → adding han → 5 score questions → 3 honitsu questions → 6 hands</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>The score table you need</h2>
+<p>You don't have to calculate scores; the game does it. But you need a <em>feel</em> for what a hand is worth, to decide between slowing down and speeding up. We go step by step.</p>
+
+
+<div id="hans" class="stage-slot"></div>
+<h3>Step 1 · Reading the table</h3>
+<p>Each row is a hand with that many <strong>han</strong> (yaku + dora). The two middle columns show what you <strong>receive on ron</strong> (winning on someone's discard; the discarder pays everything):</p>
+<ul>
+<li><strong>Non-dealer</strong>: you are not the dealer (3 hands out of 4).</li>
+<li><strong>Dealer</strong>: you are the dealer (East seat). You receive <strong>1.5 times</strong> as much; in return, you pay double when someone else wins by tsumo.</li>
+</ul>
+<p>Example: you are a non-dealer with riichi + pinfu + 1 dora = 3 han and ron the player opposite → they pay you <strong>3900</strong>.</p>
+<table>
+<tr><th>Han</th><th>Non-dealer</th><th>Dealer</th><th>Gain from 1 more han</th></tr>
+<tr><td>1</td><td>1000</td><td>1500</td><td>—</td></tr>
+<tr><td>2</td><td>2000</td><td>2900</td><td>+1000</td></tr>
+<tr><td>3</td><td>3900</td><td>5800</td><td>+1900</td></tr>
+<tr><td>4</td><td>7700</td><td>11600</td><td><strong>+3800</strong></td></tr>
+<tr><td>5 · mangan</td><td>8000</td><td>12000</td><td><em>+300</em></td></tr>
+<tr><td>6–7 · haneman</td><td>12000</td><td>18000</td><td>+4000 (needs a full 6 han)</td></tr>
+<tr><td>8–10 · baiman</td><td>16000</td><td>24000</td><td>+4000 (needs a full 8 han)</td></tr>
+</table>
+<p>The last column is the <strong>difference from the row above</strong>: what exactly one more han gives you. It is the most important column for decisions.</p>
+
+<h3>Step 2 · Why each han doubles, then stops</h3>
+<p>Scores come from a number called <strong>base points</strong>:</p>
+<div class="rule-box" style="text-align:center">
+<strong>base points = fu × 2<sup>(han + 2)</sup></strong>, capped at <strong>2000</strong> (that cap is mangan)<br> Non-dealer ron = base × 4 · Dealer ron = × 6 · rounded up to the next hundred
+</div>
+<p>Han is in the exponent of 2, so <strong>each extra han doubles the base points</strong>. But they are capped at 2000, so once you hit the cap extra han do nothing. With 30 fu:</p>
+<table>
+<tr><th>Han</th><th>30 × 2<sup>(han+2)</sup></th><th>× 4</th><th>Rounded</th></tr>
+<tr><td>1</td><td>30 × 8 = 240</td><td>960</td><td>1000</td></tr>
+<tr><td>2</td><td>30 × 16 = 480</td><td>1920</td><td>2000</td></tr>
+<tr><td>3</td><td>30 × 32 = 960</td><td>3840</td><td>3900</td></tr>
+<tr><td>4</td><td>30 × 64 = 1920</td><td>7680</td><td>7700</td></tr>
+<tr><td>5</td><td>30 × 128 = 3840 → <strong>capped at 2000</strong></td><td>8000</td><td>8000</td></tr>
+</table>
+<p>As a picture (non-dealer, 30 fu):</p>
+<div class="bars" aria-label="Bar chart of points by han">
+<div><span>1 han</span><i style="width:6.25%"></i><b>1000</b></div>
+<div><span>2 han</span><i style="width:12.5%"></i><b>2000</b></div>
+<div><span>3 han</span><i style="width:24.4%"></i><b>3900</b></div>
+<div><span>4 han</span><i style="width:48.1%"></i><b>7700</b></div>
+<div><span>5 han</span><i style="width:50%"></i><b>8000</b></div>
+<div><span>6 han</span><i style="width:75%"></i><b>12000</b></div>
+<div><span>8 han</span><i style="width:100%"></i><b>16000</b></div>
+</div>
+<div class="aside"><strong>In Hololive Mahjong (your game):</strong> ranked rooms use <em>切り上げ満貫</em> (kiriage mangan): 4 han 30 fu and 3 han 60 fu are <strong>rounded up to mangan</strong>. Non-dealers get 8000 instead of 7700, dealers 12000 instead of 11600. So going from 3 to 4 han adds +4100, and from 4 to 5 han adds <strong>nothing</strong>. The table and chart above use the standard rule (no rounding, as in Mahjong Soul) to show the doubling clearly; in Holojan, read 7700 as 8000 and 11600 as 12000.</div>
+<p class="meta">The bar doubles with each han from 1 to 4, then barely moves from 4 to 5. After mangan, scores climb in fixed steps (haneman, baiman…) instead of doubling.</p>
+
+<h3>Step 3 · What is fu, and where does 5200 come from?</h3>
+<p><strong>Fu</strong> are small points for the shape of the hand and how you won. Three common levels are enough:</p>
+
+<div id="k-fu"></div>
+<p>The 40 fu row: 1300 · 2600 · <strong>5200</strong> · mangan. That is where the "5200 rule" of lesson 3 comes from.</p>
+<p>Note: 4 han 40 fu = 40 × 64 = 2560, over 2000, so it is already mangan. Hands with more fu hit the cap sooner.</p>
+
+<h3>Step 4 · What about tsumo?</h3>
+<p>On tsumo the other three share the payment, for a total close to ron:</p>
+<ul>
+<li><strong>Non-dealer tsumo:</strong> the dealer pays base × 2, each non-dealer × 1. For 2 han 30 fu: dealer 1000, two non-dealers 500 each → 2000 in total.</li>
+<li><strong>Dealer tsumo:</strong> everyone pays base × 2. For 2 han 30 fu: 1000 each → 3000 in total.</li>
+</ul>
+<p>The winner also collects the riichi sticks on the table (1000 each) and 300 per honba (repeat counter).</p>
+<div id="pay" class="stage-slot"></div>
+
+
+<h3>Step 5 · Using the table to decide</h3>
+<div class="rule-box">
+<p><strong>1–3 han:</strong> +1 han ≈ ×2 points. Worth losing a few ukeire tiles for (keep reds, aim for tanyao, riichi instead of dama).</p>
+<p><strong>4 han (7700):</strong> +1 han is only +300. Go for speed, don't slow down for han; calling for tenpai is fine too (lesson 5).</p>
+<p style="margin-bottom:0"><strong>5 han (mangan):</strong> you need a 6th han for +4000. Only worth it if it costs almost no speed.</p>
+</div>
+
+<h3>Try it: score calculator</h3>
+<p class="meta">Change the rule, han, fu, seat and win type to see the score and how it is computed. Try 4 han 30 fu under both rules.</p>
+<div class="calc">
+<label>Rule <select id="c-rule"><option value="kiri">Hololive Mahjong (切り上げ満貫)</option><option value="ms">No rounding (Mahjong Soul)</option></select></label>
+<label>Han <select id="c-han"></select></label>
+<label>Fu <select id="c-fu"><option value="25">25 (chiitoitsu)</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option></select></label>
+<label>You are <select id="c-seat"><option value="0">non-dealer</option><option value="1">dealer</option></select></label>
+<label>Wins on <select id="c-win"><option value="ron">ron</option><option value="tsumo">tsumo</option></select></label>
+<div id="c-out" class="fb show"></div>
+</div>
+
+<h2>Where do extra han come from?</h2>
+<p>RB1 says it plainly: with red fives, chasing difficult yaku is no longer worth what it was. Riichi + dora + 1 red five already equals ryanpeikou (3 han) and is far easier.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 ch.5]</a> From easiest to hardest:</p>
+
+<div id="k-han"></div>
+
+
+<div class="rule-box">
+<h3>Which block to drop <span class="meta">(RB1 §4.3)</span></h3>
+<p>With 6 blocks and one to drop, weigh 3 criteria together: <strong>efficiency</strong> (ukeire), <strong>value</strong> (han), <strong>safety</strong> (how dangerous the discards are).</p>
+<p style="margin-bottom:0">If ukeire is equal, value decides. If it differs by a few tiles, choose value while the hand is cheap. If it differs a lot, choose speed.</p>
+</div>
+
+
+<div id="k-block"></div>
+
+<h3>Honitsu: when to go for it</h3>
+<p>Honitsu is valuable because it is still 2 han when open and combines with yakuhai, toitoi and chanta. RB1 sets 2 conditions:<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §5.4.1]</a></p>
+
+<div id="k-hon"></div>
+
+<p>Conversely, if the hand is <em>already</em> ≥ 5200 without honitsu, keep efficiency and don't change direction.</p>
+
+<h2>Practice A: points</h2>
+<div id="points" class="quiz"></div>
+
+<h2>Practice B: go for honitsu?</h2>
+<p>East 1, you are South, turn 6.</p>
+<div id="honitsu" class="quiz"></div>
+
+<h2>Practice C: which tile do you cut?</h2>
+<p>East 1, you are South, turn 5, nobody has riichi'd. The first five hands are about value: the ukeire calculator may rate tiles equal, or lean slightly to another, but the course answer counts han too. The last hand reviews lesson 1 and is graded purely on ukeire.</p>
+<div id="drill" class="drill"></div>
+
+<div class="source">
+<strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>: §4.3 <em>Selecting tile blocks</em> (pages 97–104) and chapter 5 <em>Pursuing yaku</em>, especially §5.3 (pinfu) and §5.4.1 (conditions for honitsu). Full score tables: chapter 6, §6.4. <br><span class="meta">To practice reading scores quickly: <a href="https://scoringtrainer.konbamwa.net/">Scoring Trainer</a>.</span>
+</div>
+
+<div class="callout ask">
+<strong>Something unclear? Ask.</strong> For example "why does 4 to 5 han add almost nothing?" or "when can I cut a red five?". Please share your score, even one line like "A 4/5, B 3/3, C 4/6". Lesson 7 is the <strong>Yaku map</strong>, then Lesson 8 is <strong>Defense 2</strong>.
+</div>
+
+<footer>
+Previous: <a href="0005-calling.html">Lesson 5 · Calling</a> · Next: <a href="0007-yaku-map.html">Lesson 7 · Yaku map</a> · <a href="../reference/hand-value.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-hon"), [{ t: "Both conditions met", tag: "go", p: "<strong>1. Five blocks</strong> in one suit plus honors (or nearly). <strong>2. Another yaku alongside</strong>, usually a yakuhai pair.", f: [ { hand: "23p 678p 99p 55z 66z 4m 2s", good: "5566z", say: "23p, 678p, 99p, Haku, Hatsu: five blocks" }, { hand: "23p 678p 99p 55z 66z", river: "4m2s", say: "Honitsu + two yakuhai: reaches mangan" } ] },
+  { t: "Honitsu alone", tag: "don't go", p: "About 2000–2600, not worth the lost efficiency. Stay closed and riichi.", f: [ { hand: "23p 678p 99p 33z 44z 67m", hot: "3344z", say: "West and North are worthless for you" } ] }]);
+
+MJ.cards(document.getElementById("k-block"), [{ t: "Equal ukeire: look at value and safety", p: "Six blocks, one of two kanchan is spare. 57p keeps tanyao, 13p doesn't. And 1p is safer to discard later.", f: [ { hand: "234m 67m 456s 88s 13p 57p", say: "Two kanchan, 4 tiles each" }, { hand: "234m 67m 456s 88s 57p", river: "13p", good: "57p", say: "Drop 13p: tanyao stays, and a 1 passes more easily" } ] }]);
+
+MJ.cards(document.getElementById("k-han"), [{ t: "1. Riichi", tag: "+1, maybe more", p: "A guaranteed han, plus chances for ippatsu, tsumo and ura-dora. That is why reaching tenpai usually matters more than chasing yaku.", f: [ { hand: "123m 678m 345p 99s 78s", say: "A plain hand waiting on 6s, 9s" }, { hand: "123m 678m 345p 99s 78s", in: "6s", good: "6s", say: "Riichi + pinfu + tsumo = 3 han out of nothing" } ] },
+  { t: "2. Dora and red fives", tag: "+1 per tile", p: "Keep them when ukeire is equal or only slightly worse.", f: [ { hand: "234m 3450p 678s 99s 67m", say: "Two 5p, one of them red. Which do you cut?" }, { hand: "234m 340p 678s 99s 67m", river: "5p", good: "0p", say: "Always cut the plain one and keep the red" } ] },
+  { t: "3. Tanyao and pinfu", tag: "almost free", p: "Between equal blocks, drop the one with a 1 or 9. When choosing a pair, avoid yakuhai: pinfu needs a valueless pair.", f: [ { hand: "234m 567p 88s 67m 23s 78s", good: "67m", say: "Three ryanmen, one too many: 67m, 23s or 78s?" }, { hand: "234m 567p 88s 67m 23s 78s", hot: "23s", say: "23s waits on 1s, 4s; drawing 1s kills tanyao. Drop this one" } ] },
+  { t: "4. Yakuhai", tag: "+1 per triplet", p: "A pair of dragons or a valued wind is a ticket to open your hand (lesson 5).", f: [ { hand: "66z 234m 57p 99s 678s 1m", in: "6z", good: "6z", say: "Someone cuts Hatsu" }, { hand: "234m 57p 99s 678s", meld: "666z", river: "1m", say: "You have a yaku, the hand can run" } ] },
+  { t: "5. Sanshoku, ittsu, honitsu", tag: "only when nearly there", p: "Go for them when about 2/3 of the shape is there. Don't dream too far.", f: [ { hand: "234m 234p 24s 678m 55p", good: "234m234p24s", in: "3s", say: "Exactly 3s away from sanshoku 234: worth waiting" }, { hand: "234m 68p 5s 13s 678m 55p 9p", hot: "68p13s", say: "Only one run so far: don't chase" } ] }]);
+
+MJ.payTable(document.getElementById("pay"));
+
+MJ.cards(document.getElementById("k-fu"), [{ t: "30 fu", tag: "most common", p: "Most open hands, and closed all-run hands with a ryanmen wait.", f: [ { hand: "234m 567m 345p 99s 78s", in: "6s", good: "6s", say: "Runs and a ryanmen: nothing adds fu" } ] },
+  { t: "40 fu", tag: "closed ron", p: "A closed ron with a bad wait (kanchan, penchan, tanki) or with a closed triplet.", f: [ { hand: "234m 567m 345p 99s 79s", in: "8s", hot: "79s", say: "Kanchan wait" }, { hand: "234m 888m 345p 99s 78s", in: "6s", hot: "888m", say: "Or one closed triplet" } ] },
+  { t: "25 fu", tag: "always", p: "Chiitoitsu, however you win.", f: [ { hand: "11m 44m 77p 99p 33s 66s 4z", in: "4z", good: "4z", say: "Seven pairs" } ] }]);
+
+MJ.hanStack(document.getElementById("hans"));
+
+MJ.mcq(document.getElementById("review"), [
+  { q: "You called pon on 5p; the hand isn't all 2–8 and has no yakuhai. At tenpai, can you ron?",
+    opts: ["No, an open hand with no yaku", "Yes, tenpai means you can ron"], answer: 0,
+    why: "A hand without yaku can't win. Dora is not a yaku (lesson 5)." },
+  { q: "Whose tiles can you chii?",
+    opts: ["Only the player on your left", "Whoever discarded the tile"], answer: 0,
+    why: "Chii only takes from kamicha. Pon can take from anyone (lesson 5)." },
+  { q: "An opponent riichis. You are tenpai on a ryanmen with a 1000-point hand. Push or fold?",
+    opts: ["Push: tenpai with a good wait", "Fold: too cheap for the risk"], answer: 0,
+    why: "2-out-of-3: tenpai + good wait is enough to push (lesson 4)." }
+]);
+
+MJ.mcq(document.getElementById("points"), [
+  { q: "Non-dealer ron with 2 han 30 fu. How much?",
+    opts: ["2000", "2600"], answer: 0, why: "2 han 30 fu = 2000. 2600 is the 40 fu value." },
+  { q: "Riichi + pinfu + 1 red five (3 han). You draw one more dora. What is it worth now?",
+    opts: ["8000, more than double", "5200, about 30% more"], answer: 0,
+    why: "3 han 3900 → 4 han 30 fu: 7700 under standard rules, rounded up to an 8000 mangan in Hololive Mahjong. One han at this level more than doubles the score." },
+  { q: "In Hololive Mahjong your hand is 4 han 30 fu. What does one more han do?",
+    opts: ["Still 8000, nothing added", "It becomes 16000, doubled"], answer: 0,
+    why: "4 han 30 fu is already rounded up to mangan, and 5 han is mangan too. The extra han is useless, so go for speed." },
+  { q: "Dealer ron with 3 han 30 fu. How much?",
+    opts: ["5800", "3900"], answer: 0, why: "The dealer gets about 1.5 times the non-dealer score: 3900 × 1.5 ≈ 5800." },
+  { q: "A 1-han hand (riichi only). Give up 2 ukeire tiles to keep a chance at tanyao. Worth it?",
+    opts: ["Yes: 1000 becomes 2000", "No: speed is everything"], answer: 0,
+    why: "At 1–2 han, one more han doubles the points, while 2 ukeire tiles slow you down very little." }
+]);
+
+MJ.mcq(document.getElementById("honitsu"), [
+  { q: 'West and North have no value for you. Go for honitsu with this hand?<span data-hand="23p45p67p78p1m9s33z44z" data-small></span>',
+    opts: ["No: it ends as plain honitsu", "Yes: five pinzu blocks already"], answer: 0,
+    why: "Enough blocks but no other yaku: it easily ends as plain honitsu, about 2000–2600. Stay closed and riichi (RB1 §5.4.1, example Honitsu 2)." },
+  { q: 'Go for honitsu with this hand?<span data-hand="234p67p99p55z66z2m7s1s" data-small></span>',
+    opts: ["Yes: blocks and two dragon pairs", "No: there are man and sou tiles"], answer: 0,
+    why: "Two dragon pairs are two valuable blocks, and with 234p, 67p, 99p that makes five. Honitsu + yakuhai easily reaches mangan. Drop 2m, 7s, 1s over time." },
+  { q: "You already have seat wind + Hatsu + 1 red five (about 5200), 1-shanten with two ryanmen. Break the off-suit ryanmen for honitsu?",
+    opts: ["No: it is expensive enough", "Yes: honitsu adds 2–3 han"], answer: 0,
+    why: "At ≥ 5200, keep efficiency. RB1 §5.4.1, example Honitsu 3." }
+]);
+
+MJ.discardDrill(document.getElementById("drill"), [
+  { hand: "12m567m46p56s888s22p", accept: "1m2m",
+    ctx: "No dora in hand.",
+    explain: "<p>Six blocks: drop 12m or 46p, and both have equal ukeire (12 tiles). Drop 12m: the hand becomes <strong>tanyao</strong> (+1 han), and the 46p kanchan can still become a ryanmen with 3p or 7p, which the 12m penchan can't.</p>" },
+  { hand: "13m345m88m07p24s678s", accept: "1m3m",
+    ctx: "You have 1 red five, 5p.",
+    explain: "<p>Three kanchan, and all five discards have equal ukeire. Keep 57p for the <strong>red five</strong>. Between 13m and 24s, drop 13m because of the 1m, keeping <strong>tanyao</strong>. Same ukeire, 2 more han.</p>" },
+  { hand: "456m207899p22567s", accept: "9p",
+    ctx: "You have 1 red five, 5p.",
+    explain: "<p>The calculator prefers cutting <span data-tile=\"0p\"></span> (29 tiles) because <span data-tile=\"9p\"></span> connects with 789p. But cutting 9p loses only 2 tiles (27) and keeps <strong>a guaranteed han</strong>, and a 5 is a good lone tile for building a block. For a cheap hand, 2 tiles for 1 han is worth it.</p>" },
+  { hand: "234m567m34p67p45s4z5z", accept: "5z",
+    ctx: "You are South in the East round: <span data-tile=\"4z\"></span> North has no value, <span data-tile=\"5z\"></span> Haku does.",
+    explain: "<p>The two honors have equal ukeire. All ryanmen, clearly a <strong>pinfu</strong> hand, but with no pair yet. A pair of North works for pinfu; a pair of Haku doesn't (a yakuhai pair kills pinfu). Cut Haku (RB1 §5.3, example Pinfu 4).</p>" },
+  { hand: "567m57p66s22p56s99s9m", accept: "9m",
+    ctx: "No dora.",
+    explain: "<p>Cutting <span data-tile=\"9m\"></span> or <span data-tile=\"5s\"></span> both leave 8 tiles. Keep 56s for <strong>sanshoku 567</strong> (you have 567m, and 57p waiting on 6p). Sanshoku adds 2 han to a closed hand.</p>" },
+  { hand: "234m56m345p77p3568s",
+    ctx: "Review of lesson 1.",
+    explain: "<p>Five blocks: 234m, 56m, 345p, 77p, and 3568s, the fifth block with one spare. Cut 3s or 8s and keep the 56s ryanmen. There is no value choice here, so just maximize ukeire.</p>" }
+], { key: "0006" });
+
+
+(function () {
+  var hanSel = document.getElementById("c-han");
+  for (var h = 1; h <= 13; h++) {
+    var o = document.createElement("option"); o.value = h;
+    o.textContent = h + (h >= 13 ? "+ (yakuman)" : "");
+    if (h === 3) o.selected = true;
+    hanSel.appendChild(o);
+  }
+  var up = function (x) { return Math.ceil(x / 100) * 100; };
+  function calc() {
+    var han = +hanSel.value, fu = +document.getElementById("c-fu").value;
+    var dealer = document.getElementById("c-seat").value === "1";
+    var win = document.getElementById("c-win").value;
+    var kiri = document.getElementById("c-rule").value === "kiri";
+    var out = document.getElementById("c-out");
+    if (fu === 25 && han < 2) { out.innerHTML = "<p style=\"margin:0\">Chiitoitsu is already 2 han. Choose 2 han or more.</p>"; return; }
+    var raw = fu * Math.pow(2, han + 2), base, tier = "";
+    if (han >= 13) { base = 8000; tier = "yakuman"; }
+    else if (han >= 11) { base = 6000; tier = "sanbaiman"; }
+    else if (han >= 8) { base = 4000; tier = "baiman"; }
+    else if (han >= 6) { base = 3000; tier = "haneman"; }
+    else if (han === 5 || raw >= 2000) { base = 2000; tier = "mangan"; }
+    else if (kiri && raw >= 1920) { base = 2000; tier = "mangan"; }
+    else base = raw;
+    var how = tier
+      ? "Reaches <strong>" + tier + "</strong>: fixed base points " + base + "." +
+        (han < 5 ? " (" + fu + " × 2<sup>" + (han + 2) + "</sup> = " + raw + (raw >= 2000 ? ", above the 2000 cap.)" : ", and 切り上げ満貫 rounds it up to mangan.)") : "")
+      : "Base points = " + fu + " × 2<sup>" + (han + 2) + "</sup> = " + raw + ".";
+    var res;
+    if (win === "ron") {
+      var k = dealer ? 6 : 4, t = up(base * k);
+      res = "Ron: the discarder pays <strong>" + t + "</strong> (" + base + " × " + k + " = " + base * k + ", rounded up to the hundred).";
+    } else if (dealer) {
+      var e = up(base * 2);
+      res = "Tsumo: everyone pays " + e + " → total <strong>" + 3 * e + "</strong>.";
+    } else {
+      var d = up(base * 2), n = up(base);
+      res = "Tsumo: the dealer pays " + d + ", each non-dealer pays " + n + " → total <strong>" + (d + 2 * n) + "</strong>.";
+    }
+    out.innerHTML = "<p>" + how + "</p><p style=\"margin-bottom:0\">" + res + "</p>";
+  }
+  document.querySelectorAll(".calc select").forEach(function (el) { el.onchange = calc; });
+  calc();
+})();
+</script>
+</body>
+</html>

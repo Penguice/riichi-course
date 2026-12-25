@@ -59,6 +59,16 @@
   }
   var BLOCK_VI = { run: "dãy", set: "bộ ba", ryanmen: "ryanmen", kanchan: "kanchan", penchan: "penchan", pair: "đôi", float: "lá lẻ" };
 
+  /* ---------- Gộp viền của các lá cùng dấu nằm cạnh nhau ---------- */
+  function mark(e) { return !e || !e.classList || !e.classList.contains("tile") ? "" : e.classList.contains("hot") ? "hot" : e.classList.contains("best") ? "best" : e.classList.contains("good") ? "good" : ""; }
+  function rings(root) {
+    [].forEach.call(root.querySelectorAll(".tile"), function (e) {
+      var m = mark(e), same = function (x) { return !!m && mark(x) === m && x.offsetTop === e.offsetTop; };
+      e.classList.toggle("jl", same(e.previousElementSibling)); e.classList.toggle("jr", same(e.nextElementSibling));
+    });
+  }
+  var rt; addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { rings(document); }, 150); });
+
   /* ---------- Board: lá giữ nguyên danh tính, di chuyển bằng FLIP ---------- */
   function Board() { this.els = {}; }
   function inList(str) { var m = {}; if (str) MJ.parse(str.replace(/\s/g, "")).forEach(function (t) { m[t.id] = 1; }); return m; }
@@ -85,7 +95,7 @@
         });
       });
     });
-    this.els = next;
+    this.els = next; zones.forEach(function (z) { rings(z.zone); });
     if (reduce || opt.still) return;
     var fresh = 0;
     order.forEach(function (k) {
@@ -229,7 +239,11 @@
     var pop = h("div", "tools-pop"), more = h("button", "more", "Tuỳ chọn"); more.type = "button"; more.setAttribute("aria-expanded", false);
     more.onclick = function (e) { e.stopPropagation(); more.setAttribute("aria-expanded", pop.classList.toggle("open")); };
     document.addEventListener("click", function (e) { if (!pop.contains(e.target)) { pop.classList.remove("open"); more.setAttribute("aria-expanded", false); } });
-    in_.appendChild(more); in_.appendChild(pop);
+    // Đổi ngôn ngữ, giữ nguyên bài và phần đang đọc
+    var en = document.documentElement.lang === "en", rel = (location.pathname.match(/((?:lessons|reference)\/[^/]*)$/) || [0, "index.html"])[1], lg = h("a", "lang", en ? "VI" : "EN");
+    lg.href = base + (en ? "../" : "en/") + rel; lg.lang = en ? "vi" : "en"; lg.title = en ? "Ti\u1ebfng Vi\u1ec7t" : "English"; lg.setAttribute("aria-label", lg.title);
+    lg.onclick = function () { var k = -1; [].forEach.call(document.querySelectorAll(".part"), function (x, j) { if (x.getBoundingClientRect().top < 140) k = j; }); if (k >= 0) lg.href = lg.href.replace(/#.*/, "") + "#part-" + (k + 1); };
+    in_.appendChild(lg); in_.appendChild(more); in_.appendChild(pop);
     function tool(label, on, fn) { var b = h("button", "opt-tool", label); b.type = "button"; if (on != null) b.setAttribute("aria-pressed", on); b.onclick = function () { fn(b); }; pop.appendChild(b); }
     var root = document.documentElement;
     function save(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} }
@@ -238,11 +252,24 @@
     tool("Sáng / tối", null, function () { var d = root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); root.dataset.theme = d === "dark" ? "light" : "dark"; save("mj-theme", root.dataset.theme); });
     document.body.insertBefore(bar, document.body.firstChild);
 
-    var hs = [].slice.call(document.querySelectorAll("main > h2"));
+    // Đóng khung: mỗi h2 thành một .part có tiêu đề bám theo khi cuộn, mỗi h3 trong đó thành một .sub
+    var KIND = { review: "Ôn bài", practice: "Luyện tập", lab: "Thử nghiệm", learn: "Kiến thức" };
+    var hs = [].slice.call(document.querySelectorAll("main > h2:not(.wide)")), inLesson = /lessons\//.test(location.pathname);
+    hs = hs.map(function (x, n) {
+      var t = x.textContent, k = /^(Ôn |Review( of|$))/.test(t) ? "review" : /^(Luyện tập|Kiểm tra|Practice|Quick check|Final)/.test(t) ? "practice" : /^(Bàn tập|Thử |Bản đồ an toàn|Sổ lỗi|Free practice|Try |Safety map|Your mistake)/.test(t) ? "lab" : "learn";
+      var sec = h("section", "part " + k); sec.id = "part-" + (n + 1); var hd = h("div", "part-h"), cur_ = sec, e = x.nextSibling; x.parentNode.insertBefore(sec, x);
+      if (inLesson) hd.appendChild(h("span", "kind", KIND[k])); hd.appendChild(x); if (inLesson) hd.appendChild(h("span", "pos", n + 1 + "/" + hs.length)); sec.appendChild(hd);
+      while (e && !(e.nodeType === 1 && (e.tagName === "H2" || e.tagName === "FOOTER" || /^(source|callout ask)$/.test(e.className)))) {
+        var nx_ = e.nextSibling; if (e.tagName === "H3") { cur_ = h("div", "sub"); sec.appendChild(cur_); } cur_.appendChild(e); e = nx_;
+      }
+      return sec;
+    });
+    rings(document); if (/^#part-/.test(location.hash)) { var tg = document.querySelector(location.hash); if (tg) setTimeout(function () { tg.scrollIntoView({ behavior: "auto" }); }, 60); }
     if (!cur || !/lessons\//.test(location.pathname) || hs.length < 3) return;
-    var pb = h("div", "partbar"), pi = h("div"), dots = h("div", "dots"), nx = btn("", "part"), now = -1; pb.appendChild(pi); pi.appendChild(dots); pi.appendChild(nx); document.body.appendChild(pb);
+    var name = function (s) { return s.querySelector("h2").textContent; };
+    var pb = h("div", "partbar"), pi = h("div"), dots = h("div", "dots"), nx = btn("", "nextpart"), now = -1; pb.appendChild(pi); pi.appendChild(dots); pi.appendChild(nx); document.body.appendChild(pb);
     function to(k) { hs[k].scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); }
-    hs.forEach(function (x, k) { var d = h("button"); d.type = "button"; d.title = x.textContent; d.setAttribute("aria-label", "Đến phần " + x.textContent); d.onclick = function () { to(k); }; dots.appendChild(d); });
+    hs.forEach(function (x, k) { var d = h("button"); d.type = "button"; d.title = name(x); d.setAttribute("aria-label", "Đến phần " + name(x)); d.onclick = function () { to(k); }; dots.appendChild(d); });
     var li = LESSONS.map(function (l) { return l[0]; }).indexOf(cur), nl = LESSONS[li + 1];
     nx.onclick = function () { if (now + 1 < hs.length) to(now + 1); else location.href = base + (nl ? "lessons/" + nl[0] + ".html" : "index.html"); };
     function spy() {
@@ -250,13 +277,13 @@
       if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) k = hs.length - 1;
       if (k === now && nx.textContent) return; now = k;
       [].forEach.call(dots.children, function (d, j) { d.className = j < k ? "past" : j === k ? "now" : ""; });
-      nx.textContent = k + 1 < hs.length ? "Tiếp: " + hs[k + 1].textContent.replace(/^Luyện tập ([A-C])\W.*/, "Luyện tập $1").slice(0, 34) : nl ? "Sang bài " + (li + 2) + ": " + nl[1] : "Về mục lục";
+      nx.textContent = k + 1 < hs.length ? "Tiếp: " + name(hs[k + 1]).replace(/^(Luyện tập|Kiểm tra tổng hợp|Practice|Final test) ([A-D])\W.*/, "$1 $2").slice(0, 34) : nl ? "Sang bài " + (li + 2) + ": " + nl[1] : "Về mục lục";
     }
     addEventListener("scroll", spy, { passive: true }); spy();
   }
   document.addEventListener("DOMContentLoaded", chrome);
   // Học offline: chỉ bật trên trang đã đăng (https)
-  if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", function () { navigator.serviceWorker.register(base + "sw.js").catch(function () {}); });
+  if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", function () { navigator.serviceWorker.register(base + (document.documentElement.lang === "en" ? "../" : "") + "sw.js").catch(function () {}); });
 
-  window.MJ = Object.assign(window.MJ || {}, { split: split, BLOCK_VI: BLOCK_VI, Board: Board, scene: scene, cards: cards, gauges: gauges, countUp: countUp, clack: clack, lessons: LESSONS, getProgress: getProg, ui: { h: h, btn: btn, reduce: reduce } });
+  window.MJ = Object.assign(window.MJ || {}, { split: split, BLOCK_VI: BLOCK_VI, Board: Board, scene: scene, cards: cards, rings: rings, gauges: gauges, countUp: countUp, clack: clack, lessons: LESSONS, getProgress: getProg, ui: { h: h, btn: btn, reduce: reduce } });
 })();

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lesson 12 · Placement strategy</title>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="theme-color" content="#0e1715">
+<link rel="stylesheet" href="../assets/course.css?v=61">
+<script src="../assets/glossary.js?v=61"></script>
+<script src="../assets/shanten.js?v=61"></script>
+<script src="../assets/tiles.js?v=61"></script>
+<script src="../assets/stage.js?v=61"></script>
+<script src="../assets/quiz.js?v=61"></script>
+<script src="../assets/widgets.js?v=61"></script>
+<script src="../assets/widgets2.js?v=61"></script>
+</head>
+<body>
+<main>
+<div class="crumbs"><a href="../index.html">← Course</a> · <a href="0011-bad-hands.html">Lesson 11</a> · <a href="../reference/placement.html">Reference: Placement and the last hand</a></div>
+
+<h1>Lesson 12 · Placement strategy</h1>
+<p class="subtitle">Rank doesn't count how many hands you win. It counts where you stand when the game ends.</p>
+<p class="meta">~35 minutes · Review lessons 9–11 → Holojan rank points → what you need in South 4 → when leading → 12 questions</p>
+
+<h2>Review</h2>
+<div id="review" class="quiz"></div>
+
+<h2>How ranking works in Hololive Mahjong</h2>
+<p>Ranks go <strong>D, D+, D++, C, C+, C++, B … S, S+, S++</strong>, with <strong>L1</strong> at the top. Four-player and three-player are separate. The Bronze room covers D to C++, so from B you move to a higher room.<a class="cite" href="https://holojong.com/guide/rank">[holojong.com]</a></p>
+<p>The in-game table shows "base rank points" (from your screenshot): tonpuu +20 / +10 / 0 / −5 to −20, hanchan double. But the real result adds two more parts. holojong.com lists four real tonpuu results, and all four fit one formula:</p>
+<div class="rule-box" style="text-align:center"><strong>rank points = base + uma + (final score − 25000) ÷ 1000</strong>, rounded up<br><span class="meta">uma: +15 / +5 / −5 / −15</span></div>
+<table>
+<tr><th>Place</th><th>Final score</th><th>Base + uma + score</th><th>Game gave</th></tr>
+<tr><td>1</td><td>37100</td><td>20 + 15 + 13 = 48</td><td>+48</td></tr>
+<tr><td>2</td><td>26000</td><td>10 + 5 + 1 = 16</td><td>+16</td></tr>
+<tr><td>3</td><td>19800</td><td>0 − 5 − 5 = −10</td><td>−10</td></tr>
+<tr><td>4</td><td>17100</td><td>−10 − 15 − 7 = −32</td><td>−32</td></tr>
+</table>
+<p class="aside">This formula was worked out for this course from four results of a single game; the game doesn't publish it. After your next game, compare it with what you received. If it differs, send a screenshot so it can be fixed.</p>
+<div id="pt" class="stage-slot"></div>
+<p>Three takeaways:</p>
+<ol>
+<li><strong>Moving up one place is worth about 20,000 table points.</strong> 3rd to 2nd, or 2nd to 1st, is +20 rank points in tonpuu. A mangan is only +8. In the last hand, a 1000-point hand that changes your place beats a haneman that changes nothing.</li>
+<li><strong>4th gets more expensive as you climb.</strong> The gap between 3rd and 4th is 15 at the mildest penalty and 30 at the harshest. The higher you go, the more avoiding last matters compared with chasing first.</li>
+<li><strong>Hanchan isn't quite double.</strong> Only the base part doubles; uma and score stay the same. Per hour played, tonpuu gives you more uma, for better and for worse.</li>
+</ol>
+
+<h2>South 4: three ways to pass</h2>
+<p>Before the last hand is dealt, work out the gap to the player just above you. There are three ways to pass, and each needs a different hand:</p>
+<ul>
+<li><strong>Ron on someone else:</strong> you only gain the hand's value. It asks for the most expensive hand but is the most realistic. RB1 recommends using it as your benchmark.</li>
+<li><strong>Tsumo:</strong> your rival pays too, so the gap closes by more than you receive.</li>
+<li><strong>Ron on that very player:</strong> the gap closes by double. Don't count on it, because they will be defending.</li>
+</ul>
+<div id="gap" class="stage-slot"></div>
+<div id="last" class="stage-slot"></div>
+<p>Numbers worth memorizing, as a non-dealer:</p>
+<table>
+<tr><th>Tsumo</th><th>Gap closed vs non-dealer</th><th>Gap closed vs dealer</th></tr>
+<tr><td>2 han (500–1000)</td><td>2500</td><td>3000</td></tr>
+<tr><td>3 han (1000–2000)</td><td>5000</td><td>6000</td></tr>
+<tr><td>3 han 40 fu (1300–2600)</td><td>6500</td><td>7800</td></tr>
+<tr class="isbest"><td>Mangan (2000–4000)</td><td>10000</td><td>12000</td></tr>
+<tr><td>Haneman (3000–6000)</td><td>15000</td><td>18000</td></tr>
+</table>
+<p class="meta">Each honba adds 400. Based on RB1 tables 10.1–10.4; in Hololive Mahjong 4 han 30 fu is already mangan.</p>
+
+<h2>Before that: South 3 is when you fix the gap</h2>
+<div class="rule-box"><p><strong>Behind:</strong> bring the gap <strong>under 10000</strong> before South 4. That is one mangan tsumo.</p>
+<p><strong>Ahead:</strong> push the gap <strong>over 10000</strong>, or over 12000 if you will be the dealer in South 4.<a class="cite" href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">[RB1 §10.2]</a></p></div>
+<p>So in South 3, leading by 1000 and tenpai, just riichi. Winning in dama to lead by 3600 is as fragile as leading by 1000. In tonpuu, read "South 3" as "East 3".</p>
+
+<h2>When you lead in the last hand</h2>
+<ol>
+<li><strong>Check the 30000 line first.</strong> If nobody has 30000, play continues after South 4, and the game stops when someone reaches 30000. Leading with 28500, you need one more win, not to sit still.</li>
+<li><strong>Cheap and fast.</strong> Pon yakuhai, open tanyao, 1000 points is enough. This is where Lesson 5's "don't open cheap hands" doesn't apply.</li>
+<li><strong>Don't riichi unless you need to.</strong> Riichi costs a 1000 stick and locks your hand just when you may need to defend.</li>
+<li><strong>Know who can hurt you.</strong> Leading by 15200, not even a non-dealer haneman tsumo passes you. The only real danger is dealing a mangan to them yourself.</li>
+<li><strong>Let others win for you.</strong> A small win by 3rd or 4th also ends the game. Feeding them easy calls is a real strategy.</li>
+</ol>
+
+<div id="k-lead"></div>
+
+<h2>When you are last</h2>
+<ul>
+<li>Riichi with every hand that can. Losing a few more points is cheap (−1 rank point per 1000); a place is expensive.</li>
+<li>But watch your score: tobi ends the game at once with you in 4th.</li>
+<li>If one hand can't close the gap, keep it from growing and try to keep the deal.</li>
+</ul>
+
+<h2>Practice A · What hand do you need?</h2>
+<p>South 4, you are a non-dealer. Work it out first, then check with the tool above.</p>
+<div id="a" class="quiz"></div>
+
+<h2>Practice B · Decisions by placement</h2>
+<div id="b" class="quiz"></div>
+
+<div class="source"><strong>Main source</strong> <a href="https://github.com/dainachiba/RiichiBooks/raw/master/RiichiBook1.pdf">Riichi Book 1 — Daina Chiba</a>, chapter 10 (pages 235–247). Short, and the chapter that changes results fastest. <br><span class="meta">Holojan ranks: <a href="https://holojong.com/guide/rank">holojong.com — ランク一覧</a> (a fan site, updated 2026-12-24; points for Silver and above aren't available yet), and your screenshots of the in-game rules.</span></div>
+
+<div class="callout ask"><strong>Help me finish this lesson.</strong> When you unlock the Silver room, screenshot its ランクポイント変動 table. And tell me which rank you are aiming for: B, A or S?</div>
+
+<footer>
+Previous: <a href="0011-bad-hands.html">Lesson 11 · Bad hands</a> · Next: <a href="0013-advanced-efficiency.html">Lesson 13 · Advanced efficiency</a> · <a href="../reference/placement.html">Reference</a> · <a href="../index.html">Index</a>
+</footer>
+</main>
+
+<script>
+MJ.cards(document.getElementById("k-lead"), [{ t: "Leading, with a yakuhai pair", tag: "pon ngay", p: "In the first hand this is cheap and slow. In the last hand while you are first, 1000 points is the most beautiful hand in the world.", f: [ { hand: "77z 246m 88p 5678s 3p 9m", in: "7z", good: "7z", say: "South 4, you are first with 38000" }, { hand: "246m 88p 5678s 3p", meld: "777z", river: "9m", say: "Any win keeps first place" } ] },
+  { t: "Leading, and someone riichis", tag: "break the hand", p: "You lead 2nd by 15200: even a haneman tsumo can't pass you. Only dealing in costs you the place.", l: { river: "Riichi player's discards" }, f: [ { hand: "234m 678m 45p 99p 57s 2s", river: "9p4z2m8p", say: "A fairly good 1-shanten" }, { hand: "234m 678m 45p 9p 57s 2s", river: "9p4z2m8p", good: "9p2m", say: "Break the 9p pair, then 2m: both are genbutsu" } ] }]);
+
+MJ.gapBars(document.getElementById("gap"));
+
+MJ.rankPt(document.getElementById("pt"));
+MJ.lastHand(document.getElementById("last"));
+MJ.mcq(document.getElementById("review"), [
+  { q: "A cheap, slow hand with no yakuhai. Your plan?", opts: ["Defend, stay closed", "Open it to go faster"], answer: 0, why: "Opening a cheap, slow hand is forbidden (lessons 5, 11)." },
+  { q: "5 pairs, one of them dead. You just got a triplet. Which way?", opts: ["Chiitoitsu", "Toitoi"], answer: 0, why: "With a dead pair, only chiitoitsu is left (lesson 10)." },
+  { q: "An opponent has thrown all their man and sou. Which tile is safer?", opts: ["A man tile nobody has cut", "A pin tile that is suji"], answer: 0, why: "They collect pin: suji won't save you (lesson 9)." }
+]);
+MJ.mcq(document.getElementById("a"), [
+  { q: "The player above you leads by 1800 and is a non-dealer. What is the smallest hand that passes them by ron on someone else?", opts: ["2 han (2000)", "1 han (1000)"], answer: 0, why: "You need more than 1800. One extra han buys a whole place." },
+  { q: "A 9500 gap, non-dealer. Which tsumo passes them?", opts: ["Mangan", "3 han 40 fu"], answer: 0, why: "A mangan tsumo closes 8000 + 2000 = 10000. A 5200 tsumo closes only 6500." },
+  { q: "An 11000 gap, and that player is the dealer. Is a mangan tsumo enough?", opts: ["Yes, enough", "Not enough"], answer: 0, why: "The dealer pays 4000: 8000 + 4000 = 12000." },
+  { q: "A 15200 gap, non-dealer. What do you need for a direct ron?", opts: ["Mangan", "Haneman"], answer: 0, why: "A direct ron closes double: 8000 × 2 = 16000." },
+  { q: "You are 2nd, 3300 behind 1st. Tenpai with pinfu and a good wait, worth 1000 in dama. What do you do?", opts: ["Riichi", "Dama"], answer: 0, why: "1000 changes nothing. Riichi + pinfu + tsumo is 700–1300, closing 3400: just enough. This example is from RB1 §10.1." }
+]);
+MJ.mcq(document.getElementById("b"), [
+  { q: "South 4 ends. You lead with 29000 and nobody has 30000. What happens?", opts: ["Play goes on into West", "You finish in first place"], answer: 0, why: "Holojan rule: 30000 is needed to finish. The game stops when someone reaches it." },
+  { q: "South 4, you are 1st, 15200 ahead of 2nd, both non-dealers. Someone riichis and you are 1-shanten.", opts: ["Fold completely", "Push until tenpai"], answer: 0, why: "Even a haneman tsumo can't pass you. Only dealing in costs you first." },
+  { q: "South 3, you lead 2nd by 1000. Tenpai with a good wait, and dama has a yaku.", opts: ["Riichi", "Dama to be safe"], answer: 0, why: "The goal is to enter South 4 more than 10000 ahead. A 3600 lead is still easy to pass (RB1 §10.2)." },
+  { q: "South 4, you are 1st with 38000, 6000 ahead of 2nd. You have a pair of Chun and a messy hand. Someone cuts Chun.", opts: ["Pon", "Pass, the hand is too cheap"], answer: 0, why: "Any win ends the game with you in 1st. Hand value no longer matters." },
+  { q: "South 4, you are 3rd, 14000 behind 2nd and 900 ahead of last. A cheap hand, nearly tenpai.", opts: ["Win cheap, hold 3rd place", "Break it, chase haneman"], answer: 0, why: "Dropping from 3rd to 4th costs 15–30 rank points. Hold on to what you have." },
+  { q: "In tonpuu, which win is worth more for your rank?", opts: ["1000 points, one place higher", "8000 points, same place"], answer: 0, why: "One place is about +20, plus +1 for the score, versus +8." },
+  { q: "South 4, you are 1st and the dealer, 5000 ahead of 2nd. The wall runs out and you are tenpai, which nobody knows.", opts: ["Hand down, take noten", "Reveal your tenpai hand"], answer: 0, why: "Noten shrinks your lead by at most 4000 and the game ends. Showing tenpai keeps the deal, so another hand must be played (RB1 §10.2). Do check that you still have 30000 after paying." }
+]);
+</script>
+</body>
+</html>
