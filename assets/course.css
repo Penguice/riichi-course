@@ -68,16 +68,19 @@ footer { margin-top: 3rem; font-size: .88rem; color: var(--muted); padding-top: 
 :root[data-theme="light"] .part.learn .kind { color: #fff; }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .part.learn .kind { color: #fff; } }
 
+.part > table:has(.hand), .sub > table:has(.hand) { max-width: none; }
+
 /* ---------- Thanh trên + thanh phần học (stage.js chèn) ---------- */
 .topbar { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
 .topbar > div { max-width: 1040px; margin: 0 auto; padding: .5rem 16px; display: flex; align-items: center; gap: 10px; }
 .topbar .home { font-family: var(--display); font-weight: 800; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 9px; margin-right: auto; white-space: nowrap; }
 .topbar .home .tile { --tw: 22px; }
-.topbar nav { display: flex; gap: 2px; min-width: 0; overflow-x: auto; scrollbar-width: none; position: relative; }
-.topbar nav a { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: .86rem; color: var(--muted); position: relative; }
-.topbar nav a:hover { background: var(--panel); color: var(--ink); }
-.topbar nav a.on { background: var(--ink); color: var(--bg); }
-.topbar nav a.did::after { content: ""; position: absolute; bottom: 2px; width: 5px; height: 5px; border-radius: 50%; background: var(--back); }
+/* số bài = lá bài: mặt ngà, lưng hổ phách; bài đang mở nhô lên với số đỏ */
+.topbar nav { display: flex; gap: 4px; min-width: 0; overflow-x: auto; scrollbar-width: none; position: relative; padding: 6px 3px 8px; margin: -6px 0 -8px; }
+.topbar nav a { flex: none; width: 26px; height: 32px; display: grid; place-items: center; position: relative; border-radius: 5px; text-decoration: none; font: 800 .9rem/1 var(--display); color: #14231f; background: linear-gradient(170deg, #fffefa, var(--ivory) 60%, #f1ecda); box-shadow: inset 0 0 0 1px rgba(90, 80, 40, .18), 0 2px 0 var(--ivory-side), 0 4px 0 var(--back), 0 5px 0 var(--back-deep); transition: translate .16s var(--spring); }
+@media (hover: hover) { .topbar nav a:hover { translate: 0 -3px; } }
+.topbar nav a.on { translate: 0 -3px; color: #c2332c; box-shadow: inset 0 0 0 2px var(--back), 0 2px 0 var(--ivory-side), 0 4px 0 var(--back), 0 5px 0 var(--back-deep), 0 9px 7px rgba(0, 0, 0, .35); }
+.topbar nav a.did::after { content: ""; position: absolute; bottom: 3px; width: 5px; height: 5px; border-radius: 50%; background: #1d7a4f; }
 .topbar button { font: 600 .8rem var(--body); color: var(--muted); background: none; border: 1px solid var(--rule); border-radius: 8px; height: 30px; padding: 0 9px; cursor: pointer; white-space: nowrap; }
 .topbar button:hover { color: var(--ink); border-color: var(--muted); }
 .topbar button[aria-pressed="true"] { color: var(--ink); background: var(--panel); }
@@ -315,12 +318,12 @@ p > .tile.sm, li > .tile.sm { margin-left: 1px; margin-right: 1px; }
   .topbar .home span.nm { display: none; } .topbar > div { position: relative; }
   .topbar .lang { height: 36px; line-height: 34px; } .topbar button.more { display: block; height: 36px; } .topbar button { height: 40px; font-size: .9rem; }
   .tools-pop { display: none; position: absolute; right: 12px; top: calc(100% + 6px); flex-direction: column; padding: 10px; background: var(--panel); border-radius: 12px; box-shadow: 0 0 0 1px var(--rule), 0 10px 26px rgba(0, 0, 0, .35); } .tools-pop.open { display: flex; }
-  .topbar nav a { height: 40px; }
+  .topbar nav a { height: 38px; font-size: 1rem; }
   .card-h { flex-wrap: wrap; } .seat.pay { min-width: 0; padding: 8px 4px; } .seat.pay b { font-size: 1.1rem; } .table4 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
   .card-b { padding: 9px 6px; font-size: .84rem; } .steps button { height: 40px; }
   .stage input[type=number], .stage input.mp, .stage select, .calc select { font-size: 16px; }
   .stage input[type=range] { width: min(240px, 100%); height: 32px; }
-  .topbar nav { gap: 1px; } .topbar nav a { width: 32px; }
+  .topbar nav { gap: 6px; } .topbar nav a { width: 31px; }
   .stage { padding: 20px 16px; border-radius: 16px; --tw: 33px; }
   .stage .btn { padding: .5rem .75rem; font-size: .86rem; }
   .gauge b { font-size: 1.4rem; }
@@ -330,6 +333,14 @@ p > .tile.sm, li > .tile.sm { margin-left: 1px; margin-right: 1px; }
   .table4 { grid-template-columns: 1fr 1fr 1fr; } .seat .zone { --tw: 28px; }
   .wallrow { --tw: 14px; }
   table { display: block; overflow-x: auto; }
+  td .tile.sm { --tw: 21px; }
+  /* bảng 4 cột có tay ví dụ: tay bài xuống hàng riêng, rộng hết bảng */
+  table:has(td:nth-child(4):last-child > .hand) :is(thead, tbody) { display: block; }
+  table:has(td:nth-child(4):last-child > .hand) tr { display: grid; grid-template-columns: 1fr .9fr 1.7fr; border-bottom: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); }
+  table:has(td:nth-child(4):last-child > .hand) :is(th, td) { border-bottom: 0; min-width: 0; }
+  table:has(td:nth-child(4):last-child > .hand) th:nth-child(4), table:has(td:nth-child(4):last-child > .hand) td:nth-child(4):not(:has(.hand)) { display: none; }
+  table:has(td:nth-child(4):last-child > .hand) td:nth-child(4) { grid-column: 1 / -1; padding-top: 0; }
+  table:has(td:nth-child(4):last-child > .hand) td .tile.sm { --tw: clamp(14px, 4.9vw, 21px); }
   .smap { gap: 10px 2px; }
 }
 @media (prefers-reduced-motion: reduce) {

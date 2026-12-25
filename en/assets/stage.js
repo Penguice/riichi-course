@@ -218,7 +218,7 @@
   function chrome() {
     var cur = (location.pathname.match(/(\d{4}-[^/.]*)/) || [])[1], prog = getProg();
     var bar = h("div", "topbar"), in_ = h("div"); bar.appendChild(in_);
-    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Course index"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi ranks")); in_.appendChild(home);
+    var home = h("a", "home"); home.href = base + "index.html"; home.setAttribute("aria-label", "Course index"); home.appendChild(MJ.tileEl(32)); home.appendChild(h("span", "nm", "Riichi rank-up")); in_.appendChild(home);
     var nav = h("nav"); nav.setAttribute("aria-label", "Lessons");
     LESSONS.forEach(function (l, i) {
       var a = h("a", (l[0] === cur ? "on " : "") + (prog[l[0].slice(0, 4)] ? "did" : ""), i + 1); a.href = base + "lessons/" + l[0] + ".html"; a.title = "Lesson " + (i + 1) + ": " + l[1]; nav.appendChild(a);
